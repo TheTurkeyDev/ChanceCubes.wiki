@@ -1,7 +1,7 @@
 Welcome to the ChanceCubes wiki!
 
 # Creating Custom Rewards
-* [https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward](Custom Reward Setup)
+* [Custom Reward Setup](https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward)
 * Adding A Custom Block Reward
 * Adding A Custom Command Reward
 * Adding A Custom Entity Reward
