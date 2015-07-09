@@ -12,6 +12,7 @@ So now that the file is created and set up we can move onto adding our own custo
 The last step in setting up the essentials to your custom reward is giving your reward a chance value. This value can range from -100 to 100 based upon how good, or bad the reward is with -100 being the worst and 100 the best. To add this to your file simply add "chance":(chance amount), in between the 2 brackets that you made after your reward name. Again your reward file should look something like this:
 
 ![](http://puu.sh/iTmvN.png)
+
 The comma after the chance value is very key as it is a separator between the keys and values of the file.
 
 That's it! you have successfully set up the basics of your custom reward! Now you can move on to adding the different rewards to your custom reward!
