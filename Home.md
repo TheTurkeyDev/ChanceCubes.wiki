@@ -13,7 +13,7 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * Adding A Custom Schematic Reward
 
 
-# In-Game Items, Blocks and Features.
+# In-Game Items, Blocks, and Features.
 * [Chance Cube](https://github.com/wyldmods/ChanceCubes/wiki/Chance-Cube)
 * Chance Icosahedron
 * Tier 1 Chance Pendant
