@@ -7,3 +7,6 @@
 * One can also Increase the chance of Chance Cubes by simply have a Tiered Chance Pendant in their inventory.
 * A Chance Cubes Scanner can also be used to reveal the chance of Chance Cubes currently in the world.
 * In order to pick up a chance cube, without causing it to spawn in a reward, one has to use a Silk Touch Chance Pendant. Simply break the Chance Cube with this pendant and the block with drop its self.
+
+### Crafting:
+To craft a Chance Cube. One must surround a lapis block with individual lapis pieces to obtain one Chance Cube.
