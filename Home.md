@@ -21,5 +21,5 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Tier 3 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-3-Chance-Pendant)
 * [Tier 4 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-4-Chance-Pendant)
 * [Silk Touch Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Silk-Touch-Chance-Pendant)
-* Chance Cube Scanner
+* [Chance Cube Scanner](https://github.com/wyldmods/ChanceCubes/wiki/Chance-Cube-Scanner)
 * Creative Chance Pendant
