@@ -1,4 +1,4 @@
-# Chance Cube Info:
+### Chance Cube Info:
 * The Chance Cube is the main feature of Chance Cubes and it is the main block in which spawns in the random rewards. 
 * Chance Cubes can be set to spawn naturally in the world, on both the surface and in caves. 
 * Alternatively the Chance Cube can be crafting with a fair amount of lapis.
