@@ -18,7 +18,7 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Chance Icosahedron](https://github.com/wyldmods/ChanceCubes/wiki/Chance-Icosahedron)
 * [Tier 1 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-1-Chance-Pendant)
 * [Tier 2 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-2-Chance-Pendant)
-* Tier 3 Chance Pendant
+* [Tier 3 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-3-Chance-Pendant)
 * Tier 4 Chance Pendant
 * Silk Touch Chance Pendant
 * Chance Cube Scanner
