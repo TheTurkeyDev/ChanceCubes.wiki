@@ -11,3 +11,15 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * Adding A Custom Message Reward
 * Adding A Custom Potion Reward
 * Adding A Custom Schematic Reward
+
+
+# In-Game Items, Blocks and Features.
+* Chance Cube
+* Chance Icosahedron
+* Tier 1 Chance Pendant
+* Tier 2 Chance Pendant
+* Tier 3 Chance Pendant
+* Tier 4 Chance Pendant
+* Silk Touch Chance Pendant
+* Chance Cube Scanner
+* Creative Chance Pendant
