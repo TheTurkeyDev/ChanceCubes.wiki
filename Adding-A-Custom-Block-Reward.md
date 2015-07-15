@@ -14,6 +14,7 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 * RelativeToPlayer - Type: Boolean - True makes the block spawn with the offset's based on the players position and not the Chance Cube. False does the opposite.
 
 
+# Config Tutorial:
 
 ### Adding the block to the reward.
 Blocks are one of the most versatile and fun rewards to play around with and add a very cool aspect to the rewards system. There are 5 values that are required with every block reward and 2 optional values as well to provide more functionality. First we will start off with creating the reward and adding the required info.
