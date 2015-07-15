@@ -1,5 +1,19 @@
 Before you add a block reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward) to set up the base for the reward.
 
+# Fields:
+
+## Required Fields:
+* XOffSset - Type: Integer - the offset in the x direction from the location of the Chance Cube/Player for the block to be placed
+* YOffSset - Type: Integer - the offset in the y direction from the location of the Chance Cube/Player for the block to be placed
+* ZOffSset - Type: Integer - the offset in the z direction from the location of the Chance Cube/Player for the block to be placed
+* Block - Type: String - Formated mod:blockName/ID
+* Falling - Type: Boolean - True makes the block spawn slightly overhead and fall into position. False will spawn the block in normally where it is set to.
+
+## Optional Fields:
+* Delay - Type: Integer - The delay for the block to wait after the Chance Cube is broken before spawning in.
+* RelativeToPlayer - Type: Boolean - True makes the block spawn with the offset's based on the players position and not the Chance Cube. False does the opposite.
+
+
 
 ### Adding the block to the reward.
 Blocks are one of the most versatile and fun rewards to play around with and add a very cool aspect to the rewards system. There are 5 values that are required with every block reward and 2 optional values as well to provide more functionality. First we will start off with creating the reward and adding the required info.
