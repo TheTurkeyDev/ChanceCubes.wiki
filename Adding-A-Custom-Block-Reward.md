@@ -2,14 +2,14 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 
 # Fields:
 
-## Required Fields:
+### Required Fields:
 * XOffSset - Type: Integer - the offset in the x direction from the location of the Chance Cube/Player for the block to be placed
 * YOffSset - Type: Integer - the offset in the y direction from the location of the Chance Cube/Player for the block to be placed
 * ZOffSset - Type: Integer - the offset in the z direction from the location of the Chance Cube/Player for the block to be placed
 * Block - Type: String - Formated mod:blockName/ID
 * Falling - Type: Boolean - True makes the block spawn slightly overhead and fall into position. False will spawn the block in normally where it is set to.
 
-## Optional Fields:
+### Optional Fields:
 * Delay - Type: Integer - The delay for the block to wait after the Chance Cube is broken before spawning in.
 * RelativeToPlayer - Type: Boolean - True makes the block spawn with the offset's based on the players position and not the Chance Cube. False does the opposite.
 
