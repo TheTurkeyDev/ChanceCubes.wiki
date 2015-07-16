@@ -5,7 +5,7 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Custom Reward Setup](https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward)
 * [Adding A Custom Block Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Block-Reward)
 * [Adding A Custom Command Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Command-Reward)
-* Adding A Custom Entity Reward
+* [Adding A Custom Entity Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Entity-Reward)
 * Adding A Custom Experience Reward
 * Adding A Custom Item Reward
 * Adding A Custom Message Reward
