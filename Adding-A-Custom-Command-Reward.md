@@ -10,3 +10,5 @@ Before you add a command reward, you need to have the basic reward setup. If you
 
 
 # Config Tutorial:
+
+COMING SOON!
