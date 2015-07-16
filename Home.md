@@ -4,7 +4,7 @@ Welcome to the ChanceCubes wiki!
 Please note, if you are familiar with how the JSON file format works, you are better off referencing the sample custom reward file and looking at each rewards required and optional tags then you are actually reading everything i have written. If you are not familiar with the JSON file format, however, feel free to read what i have written as i have done my best job trying to explain how you can create your own custom reward
 * [Custom Reward Setup](https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward)
 * [Adding A Custom Block Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Block-Reward)
-* Adding A Custom Command Reward
+* [Adding A Custom Command Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Command-Reward)
 * Adding A Custom Entity Reward
 * Adding A Custom Experience Reward
 * Adding A Custom Item Reward
