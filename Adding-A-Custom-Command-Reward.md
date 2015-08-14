@@ -10,5 +10,14 @@ Before you add a command reward, you need to have the basic reward setup. If you
 
 
 # Config Tutorial:
+The command reward is a fairly easy reward to setup. The first step is adding the command reward type identifier of  
+> "Command": [] 
 
-COMING SOON!
+after either the chance value or the last reward that you added. Once that is done simply add 
+
+> {"command":"FullCommand"} 
+
+between the square brackets of the command reward. After that simply replace FullCommand with your desired command and viola! You have added a command reward!
+Here is what an example command reward will look like in the config 
+
+![](http://puu.sh/jAPkt/17ea1b4de7.png)
