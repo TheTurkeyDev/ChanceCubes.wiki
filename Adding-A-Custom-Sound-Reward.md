@@ -11,4 +11,4 @@ Before you add a sound reward, you need to have the basic reward setup. If you h
 
 # Config Tutorial:
 
-COMING SOON!
+The sound reward is a fairly easy reward to setup. The first step is adding this sound reward type identifier of >  "Sound": []
