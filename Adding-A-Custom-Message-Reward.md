@@ -10,7 +10,7 @@ Before you add a message reward, you need to have the basic reward setup. If you
 
 
 # Config Tutorial:
-The sound reward is a fairly easy reward to setup. The first step is adding the message reward type identifier of  
+The message reward is a fairly easy reward to setup. The first step is adding the message reward type identifier of  
 > "Message": [] 
 
 after either the chance value or the last reward that you added. Once that is done simply add 
