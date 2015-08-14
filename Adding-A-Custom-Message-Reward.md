@@ -17,7 +17,7 @@ after either the chance value or the last reward that you added. Once that is do
 
 > {"message":"customMessage"} 
 
-between the square brackets of the sound reward. After that simply replace customMessage with your desired sound and viola! You have added a sound reward!
+between the square brackets of the message reward. After that simply replace customMessage with your desired message and viola! You have added a message reward!
 Here is what an example message reward will look like in the config 
 
 ![](http://puu.sh/jAOQW/f4052321af.png)
