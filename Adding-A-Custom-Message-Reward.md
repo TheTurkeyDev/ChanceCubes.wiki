@@ -10,5 +10,14 @@ Before you add a message reward, you need to have the basic reward setup. If you
 
 
 # Config Tutorial:
+The sound reward is a fairly easy reward to setup. The first step is adding the message reward type identifier of  
+> "Message": [] 
 
-COMING SOON!
+after either the chance value or the last reward that you added. Once that is done simply add 
+
+> {"message":"customMessage"} 
+
+between the square brackets of the sound reward. After that simply replace customMessage with your desired sound and viola! You have added a sound reward!
+Here is what an example message reward will look like in the config 
+
+![](http://puu.sh/jAOQW/f4052321af.png)
