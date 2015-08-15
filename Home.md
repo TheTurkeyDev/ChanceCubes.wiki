@@ -16,7 +16,7 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Adding A Custom Potion Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Potion-Reward)
 * [Adding A Custom Sound Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Sound-Reward)
 * [Adding A Custom Schematic Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Schematic-Reward)
-* [Adding A Custom Chest Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Schematic-Reward)
+* [Adding A Custom Chest Reward](https://github.com/wyldmods/ChanceCubes/wiki/Adding-A-Custom-Chest-Reward)
 
 
 # In-Game Items, Blocks, and Features.
