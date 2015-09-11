@@ -30,3 +30,6 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Chance Cube Scanner](https://github.com/wyldmods/ChanceCubes/wiki/Chance-Cube-Scanner)
 * [Creative Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Creative-Chance-Pendant)
 * [Reward Selector Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Reward-Selector-Pendant)
+
+#For Mod Developers
+* Comming soon!
