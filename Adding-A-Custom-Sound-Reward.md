@@ -6,7 +6,7 @@ Before you add a sound reward, you need to have the basic reward setup. If you h
 * sound- Type: String- The name of the sound to play
 
 ### Optional Fields:
-* None currently
+* delay - Type: Integer - The delay for the sound to wait after the Chance Cube is broken before being played.
 
 
 # Config Tutorial:
