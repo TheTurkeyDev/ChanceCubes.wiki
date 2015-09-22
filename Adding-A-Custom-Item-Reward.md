@@ -3,10 +3,10 @@ Before you add an item reward, you need to have the basic reward setup. If you h
 # Fields:
 
 ### Required Fields:
-* The Item reward follows the standard nbt item format. There are only 2 things you may/ must do. The first being you have to make sure each key have quotes surrounding it. The second, For item ids the format is Mod:ItemName
+* item: Inset nbt data inside this tag. This item data follows all normal minecraft nbt rules There are only 2 things you may/ must do. The first being you have to make sure each key have quotes surrounding it. The second, For item ids the format is Mod:ItemName
 
 ### Optional Fields:
-* N/A
+* delay - Type: Integer - The delay for the itemstack to wait after the Chance Cube is broken before being spawned.
 
 
 # Config Tutorial:
