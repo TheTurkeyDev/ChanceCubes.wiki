@@ -20,7 +20,11 @@ after either the chance value or the last reward that you added. Once that is do
 
 additionally you can add two more optional tags that are listed above for more customization
 
->  {"experienceAmount":amount, "delay":delay, "numberOfOrbs":orbsToSpawn} 
+>  {
+>      "experienceAmount":amount, 
+>      "delay":delay, 
+>      "numberOfOrbs":orbsToSpawn
+>  } 
 
 between the square brackets of the sound reward. After that simply replace amount with your desired experience amount and viola! You have added a sound reward!
 Here is what an example experience reward will look like in the config 
