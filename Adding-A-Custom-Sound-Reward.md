@@ -22,3 +22,6 @@ between the square brackets of the sound reward. After that simply replace sound
 Here is what an example sound reward will look like in the config 
 
 ![](http://puu.sh/jAOk4/08a0d622c7.png)
+
+## Custom Sounds
+Chances Cubes does support a system to allow people to add their own sounds to be triggered when opening a Chance Cube. There are a few things that you need todo, however, before this sound can be added to a reward. First, the sound file needs to be in an ogg file format. Second, the sound needs to be placed in the sounds folder which can be found in Custom Rewards in the Chance Cubes config folder. If this is on a server, then EVERY client needs to have this sound in that same folder or else they will not be able to have the sound played. Lastly, in the reward json file, follow the steps above to add a sound reward, but for the sound name, put "chancecubes:(soundfilename)" and viola! Your custom sound reward should now work!
