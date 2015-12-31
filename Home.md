@@ -22,6 +22,7 @@ Please note, if you are familiar with how the JSON file format works, you are be
 # In-Game Items, Blocks, and Features.
 * [Chance Cube](https://github.com/wyldmods/ChanceCubes/wiki/Chance-Cube)
 * [Chance Icosahedron](https://github.com/wyldmods/ChanceCubes/wiki/Chance-Icosahedron)
+* [Giant Chance Cube](https://github.com/wyldmods/ChanceCubes/wiki/Giant-Chance-Cubes)
 * [Tier 1 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-1-Chance-Pendant)
 * [Tier 2 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-2-Chance-Pendant)
 * [Tier 3 Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Tier-3-Chance-Pendant)
