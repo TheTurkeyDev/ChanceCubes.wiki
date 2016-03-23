@@ -1,24 +1,33 @@
 ### chancecubes:RedstoneDiamond
 * v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
 * v0.1: Renamed from "Test Reward 1" to "chancecubes:RedstoneDiamond".
-* v0.1: Chance value changed from -50 to -75
+* v0.1: Chance value changed from -50 to -75.
+* v0.1: Chance value changed from -75 to 10.
+* v1.4.1: Chance value changed from 10 to 50.
 
 ### chancecubes:Creeper
 * v0.1: The second of the first three Chance Cube rewards and it spawns a creeper.
 * v0.1: Renamed from "Test Reward 2" to "chancecubes:Creeper".
+* v0.1: Chance value changed from 0 to -10.
+* v1.4.1: Chance value changed from -10 to -20.
 
 ### chancecubes:RedstoneZombie
 * v0.1: The third of the first three Chance Cube rewards and it spawns a zombie and a piece of redstone.
 * v0.1: Renamed from "Test Reward 3" to "chancecubes:RedstoneZombie".
 * v0.1: Chance value changed from 50 to 100
+* v0.1: Chance value changed from 100 to 0.
 * v1.0.2: Removed due to it being a test reward and not making much sense.
 
 ### chancecubes:EXP
 * v0.1: Added the first EXP reward that gives a 100 point exp orb
 * v0.1: Changed the chance value from 0 to 25
+* v0.1: Chance value changed from 25 to 75.
+* v1.4.1: Chance value changed from 75 to 35.
 
 ### chancecubes:Potions
 * v0.1: Added the first potion reward that spawns a poision 2 splash potion
+* v0.1: Chance value changed from 0 to -30.
+* v1.4.1: Chance value changed from -30 to -25.
 
 ### chancecubes:ChatMessage
 * v0.1: Added the first chat message reward that says "You have escaped the wrath of the Chance Cubes.........", "For now...."
@@ -42,6 +51,7 @@
 
 ### chancecubes:wool
 * v0.1: Initial addition of the reward at 15 chance that spawns 16 of every color wool block!
+* v1.4.1: Decrease from 16 blocks to 4 blocks per.
 
 ### chancecubes:Beacon
 * v0.1: Initial addition of the reward at 100 chance that drops a beacon!
@@ -50,12 +60,16 @@
 * Reference to the game portal
 * v0.1: Initial addition of the reward at 30 chance that drops a cake and asks "But it is a lie?".
 * v1.0.2: Chance value changed from 30 to 45.
+* v1.4.1: Chance value changed from 45 to 80.
 
 ### chancecubes:Enchanting
 * v0.1: Initial addition of the reward at 80 chance that drops a enchantment table!
+* v1.4.1: Chance value changed from 80 to 95.
 
 ### chancecubes:BookShelves
 * v0.1: Initial addition of the reward at 80 chance that drops 64 book shelves.
+* v1.3.3 Reduced the number of book shelves from 64 to 8
+* v1.4.1: Chance value changed from 80 to 50.
 
 ### chancecubes:OresGolore
 * v0.1: Initial addition of the reward at 65 chance that drops 1 of each vanilla processed ore.
@@ -63,9 +77,11 @@
 ### chancecubes:Roosevelt's_Stick
 * Reference to President Roosevelt's foreign policy: "speak softly, and carry a big stick."
 * v0.1: Initial addition of the reward at 60 chance that drops a stick with sharpness 5 that is named "A Big Stick".
+* v1.4.1: Chance value changed from 60 to 90.
 
 ### chancecubes:Half_Fishingrod
 * v0.1: Initial addition of the reward at -10 chance that drops 1, half-used, fishing rod.
+* v1.4.1: Chance value changed from -10 to 5.
 
 ### chancecubes:Notch
 * Reference to the creator of Minecraft, Notch.
@@ -84,39 +100,48 @@
 
 ### chancecubes:Saplings
 * v0.1: Initial addition of the reward at 10 chance that drops 16 of each sapling.
+* v1.4.1: Chance value changed from 10 to 35.
 
 ### chancecubes:Farmer
 * v0.1: Initial addition of the reward at 35 chance that says "Time to Farm" and drops and iron hoe, a bucket, and 16 wheat seeds.
 
 ### chancecubes:Rancher
 * v0.1: Initial addition of the reward at 55 chance that drops 32 fences, a cow, chicken, and pig spawn egg.
+* v1.4.1: Chance value changed from 55 to 60.
 
 ### chancecubes:Fighter
 * v0.1: Initial addition of the reward at 21 chance that says "SPARTAAA!!!" and drops an iron sword, plus iron armor.
 * v1.0.2: Chance value changed from 21 to 20.
+* v1.4.1: Chance value changed from 20 to 30.
 
 ### chancecubes:Explorer
 * v0.1: Initial addition of the reward at 21 chance that says "Lets go on a journey!" and drops a compass, clock, 64 torches and an iron pickaxe.
 * v1.0.2: Chance value changed from 21 to 25.
+* v1.4.1: Chance value changed from 25 to 45.
 
 ### chancecubes:Mitas
 * Reference to King Mitas
 * v0.1: Initial addition of the reward at 21 chance that drops an assortment of golden items.
 * v1.0.2: Chance value changed from 21 to 60.
+* v1.4.1: Chance value changed from 60 to 75.
 
 ### chancecubes:Horde
 * Reference to any zombie game like l4d2
 * v0.1: Initial addition of the reward at -40 chance that says "Release the horde!" and spawns a horde of zombies!
+* v1.4.1: Chance value changed from -40 to -65.
 
 ### chancecubes:Insta-Damage
 * v0.1: Initial addition of the reward at -50 chance that spawns a few insta-damage potions.
+* v1.4.1: Chance value changed from -50 to -25.
 
 ### chancecubes:Rain
 * v0.1: Initial addition of the reward at -15 chance that makes it rain in the world.
+* v1.4.1: Chance value changed from -5 to 0.
 
 ### chancecubes:Divine
 * v0.1: Initial addition of the reward at 90 chance that drops a diamond sword with 2 durability and sharpness 10, unbreaking 10.
 * v1.0.1: Sword is now named "The Divine Sword".
+* v1.4.1: Chance value changed from 90 to 100.
 
 ### chancecubes:AnvilRain
 * v0.1: Initial addition of the reward at -90 chance that drops anvils from the sky.
@@ -124,6 +149,7 @@
 ### chancecubes:BedRock
 * v0.1:Added the first block reward that replaces the block above the Chance Cube with a piece of Bedrock!
 * v1.1.0: Bedrock block now replaces the Chance Cube.
+* v1.4.1: Chance value changed from -80 to -50.
 
 ### chancecubes:Herobrine
 * v0.1: Initial addition of the reward at -60 chance that has a 2% chance for him to actually spawn in the world.
@@ -161,69 +187,91 @@
 
 ### chancecubes:Lava_Ring
 * v0.1: Initial addition of the reward at -20 chance that places lava surrounding the player at thier feet.
+* v1.4.1: Chance value changed from -20 to -70.
 
 ### chancecubes:One_Shot
 * v0.1: Initial addition of the reward at 85 chance that spawns a bow with 1 durability, power 5, punch 3, flame 2.
+* v1.4.1: Chance value changed from 85 to 100.
 
 ### chancecubes:Silverfish_Surround
 * v0.1: Initial addition of the reward at -15 chance that surrounds the player with silverfish blocks.
+* v1.4.1: Chance value changed from -15 to -35.
 
 ### chancecubes:Fish_Dog
 * v0.1: Initial addition of the reward at 35 chance that spawns raw fish and a spawn wolf egg.
+* v1.4.1: Chance value changed from 35 to 20.
 
 ### chancecubes:Bone_Cat
 * v0.1: Initial addition of the reward at 35 chance that spawns bones and a spawn ozelot egg.
+* v1.4.1: Chance value changed from 35 to 20.
 
 ### chancecubes:Sethbling_Reward
 * Reference to the Youtuber and redstone mecha, SethBling.
 * v0.1: Initial addition of the reward at 40 chance that says "Welcome back, SethBling here :)" and drops redstone related items.
+* v1.4.1: Chance value changed from 40 to 55.
 
 ### chancecubes:pssst
 * v0.1: Initial addition of the reward at 0 chance that says ""Pssssst.... Over here!".
 * v1.0.0: Reward now also spawns a creeper.
+* v1.4.1: Chance value changed from 0 to -5.
 
 ### chancecubes:XP_Crystal
 * v0.1: Initial addition of the reward at -60 chance that spawns an Ender Crystal riding an exp orb.
+* v1.4.1: Chance value changed from -60 to -75.
 
 ### chancecubes:TNT_Cat
 * v0.1: Initial addition of the reward at -30 chance that ozelot with tnt on it.
+* v1.4.1: Chance value changed from -30 to -40.
 
 ### chancecubes:SlimeMan
 * v0.1: Initial addition of the reward at 65 chance that spawns 3 slimes named "SlimeMan" in a snowman configuration.
+* v1.4.1: Chance value changed from 65 to 10.
 
 ### chancecubes:Sail_Away
 * Reference to the song.
 * v0.1: Initial addition of the reward at 0 chance that spawns a boat a top a block of water.
+* v1.4.1: Chance value changed from 0 to 5.
 
 ### chancecubes:Witch
 * v0.1: Initial addition of the reward at -75 chance that spawns an armored witch.
 * v1.0.0: Renamed from "chancecubes:Brutish_Witch" to "chancecubes:Witch" and only spawns a witch
+* v1.4.1: Chance value changed from -75 to -40.
 
 ### chancecubes:Spawn_Cluckington
 * Reference to the streamer Wyld
 * v0.1: Initial addition of the reward at 80 chance that spawns a chicken named Cluckington.
 * v1.0.0: Chance value changed from 80 to 60.
 * v1.0.0: Now spawns a chicken named Cluckington with a baby zombie named Wyld riding it.
+* v1.4.1: Chance value changed from 60 to 40.
 
 ### chancecubes:Spawn_Jerry
 * Reference to the Youtuber Captainsparklez 
 * v0.1: Initial addition of the reward at 80 chance that spawns a slime named Jerry.
 * v1.0.0: Chance value changed from 80 to 60.
+* v1.4.1: Chance value changed from 60 to 40.
 
 ### chancecubes:Spawn_Glenn
 * Reference to the Streamer Sevadus (No not the Walking Dead!!)
 * v0.1: Initial addition of the reward at 80 chance that spawns a zombie named Glenn.
 * v1.0.0: Chance value changed from 80 to 60.
+* v1.4.1: Chance value changed from 60 to 40.
 
 ### chancecubes:Want_To_Build_A_Snowman
 * Reference to the movie Frozen
 * v1.0.0: Initial addition of the reward at 50 chance that drops snow blocks and a pumkpin and says "Do you want to build a snowman?".
+* v1.4.1: Chance value changed from 50 to 45.
+
+### chancecubes:Frozen
+* Reference to the movie Frozen
+* v1.0.0: Initial addition of the reward at -5 chance that Spawns 2 blocks of ice where the player is standing
+* v1.3.6: Removed.
 
 ### chancecubes:You_saw_nothing
 * v1.0.0: Initial addition of the reward at 0 chance that says "You didn't see anything......".
 
 ### chancecubes:Diamond_Block
 * v1.0.0: Initial addition of the reward at 80 chance that spawns a falling diamond block after a delay.
+* v1.4.1: Chance value changed from 80 to 85.
 
 ### chancecubes:Finding_Nemo
 * Reference to the Movie Finding Nemo.
@@ -231,9 +279,11 @@
 
 ### chancecubes:TNT_Diamond
 * v1.0.0: Initial addition of the reward at 75 chance that spawns tnt in the center of blocks of diamond.
+* v1.4.1: Chance value changed from 75 to -35.
 
 ### chancecubes:Anti_Slab
 * v1.0.0: Initial addition of the reward at 30 chance that places a 3x3 of obsidian above the player that can be detrimental if standing on half slabs.
+* v1.4.1: Chance value changed from 30 to -15.
 
 ### chancecubes:Finding_Marlin
 * Reference to the Movie Finding Nemo.
@@ -241,20 +291,98 @@
 
 ### chancecubes:Chance_Cube_Cube
 * v1.0.1: Initial addition of the reward at 15 chance that places a 2x2x2 of chance cubes.
+* v1.4.1: Chance value changed from 15 to -10.
 
 ### chancecubes:TrollTNT
 * v1.0.1: Initial addition of the reward at 0 chance that places a 5x5 of string around the player and a tnt that says BOOM before blowing up.
 
 ### chancecubes:Wither
+* Reference to the streamer KiwiFails
 * v1.0.1: Initial addition of the reward at -100 chance that spawns in a wither named Kiwi with a 4% chance of charging up and staying in the world.
 
 ### chancecubes:Fake_TNT
 * v1.0.1: Initial addition of the reward at 15 chance that plays the sound of tnt being primed.
 * v1.0.2: Chance value changed from 15 to 5.
+* v1.4.1: Chance value changed from 5 to 0.
 
 ### chancecubes:Invisible_Ghasts
 * v1.0.1: Initial addition of the reward at 15 chance that plays sounds of ghasts.
 * v1.0.2: Chance value changed from 15 to 5.
+* v1.4.1: Chance value changed from 5 to 0.
 
 ### chancecubes:No
 * v1.1.1: Initial addition of the reward at -35 chance that replaced the Chance Cube after being broken.
+* v1.4.1: Chance value changed from -35 to 0.
+
+### ExtraUtilities:unstableingot
+* v1.2.1: Initial addition of the reward at -100 chance that places an unstable ingot in the player's inventory.
+
+### ExtraUtilities:Pink_Generator
+* v1.2.1: Initial addition of the reward at 30 chance that gives the player a x64 Pink generator named Useless Generator.
+
+### ExtraUtilities:Broken_Watering_Can
+* v1.2.1: Initial addition of the reward at 15 chance that gives the player a broken watering can.
+
+### ExtraUtilities:Bedrockium_Drum
+* v1.2.1: Initial addition of the reward at 65 chance that gives the player a bedrockium drum.
+
+### ExtraUtilities:Golden_Bag
+* v1.2.1: Initial addition of the reward at 90 chance that gives the player a golden bag of holding.
+
+### ExtraUtilities:Ender_Lilly
+* v1.2.1: Initial addition of the reward at 45 chance that gives the player 3 enderlilies.
+
+### ExtraUtilities:Ender_Flux_Crystal
+* v1.2.1: Initial addition of the reward at 80 chance that gives the player 10 Ender Flux Crystals.
+
+### ExtraUtilities:Deep_Dark
+* v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Deep Dark.
+* v1.3.6: Removed the reward for just being bad and unbalanced.
+
+### ExtraUtilities:Last_Millenium
+* v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Last Millenium.
+* v1.3.6: Removed the reward for just being bad and unbalanced.
+
+### ExtraUtilities:Compressed_Cobble
+* v1.2.1: Initial addition of the reward at 20 chance that gives the player 4 sextuple compressed cobblestone.
+
+### ExtraUtilities:Spikes
+* v1.2.1: Initial addition of the reward at -40 chance that places iron spikes above and below the player.
+
+### chancecubes:Invizible_Creeper
+* v1.2.2: Initial addition of the reward at -10 chance that spawns an invisible creeper.
+* v1.4.1: Chance value changed from -10 to -75.
+
+### chancecubes:Fire_Aspect_Fire
+* v1.2.2: Initial addition of the reward at -10 chance that gives the player fire called "Why not?" with fire aspect 2.
+
+### chancecubes:Surrounded_Creeper
+* v1.2.2: Initial addition of the reward at -70 chance that surrounds the player with Creepers that have a chance to be charged.
+* v1.3.4: Creepers now have a short period of invincibility. 
+
+### chancecubes:Half_Heart
+* v1.2.2: Initial addition of the reward at -30 chance that set's the player to half a heart.
+
+### chancecubes:Wait_For_It
+* v1.3.1: Initial addition of the reward at -85 chance that gives the player a surprise after a long delay.
+
+### chancecubes:Charged_Creeper
+* v1.3.1: Initial addition of the reward at -25 chance that spawns a creeper that gets struck by lightning.
+
+### chancecubes:Ender_Crystal_Timer
+* v1.3.1: Initial addition of the reward at -70 chance that spawns an ender crystal with an arrow falling to hit it.
+
+### chancecubes:Knockback_Zobmie
+* v1.3.3: Initial addition of the reward at -30 chance that spawns a zombie named "Leonidas" with a knockback 100 stick.
+* v1.4.1: Chance value changed from -30 to -75.
+
+### chancecubes:Clear_Inventory
+* v1.3.5: Initial addition of the reward at -50 chance that deletes the player's inventory, but leaves all of the Chance Cubes.
+* v1.3.6: Added a 20% Chance for the inventory to be restored.
+
+### chancecubes:Beacon_Build
+* v1.3.6: Initial addition of the reward at 80 chance that builds a tier 2 beacon.
+
+### chancecubes:Inventory_ Chest
+* v1.3.6: Initial addition of the reward at -50 chance that puts the players inventory into a chest surrounded by obsidian.
+
