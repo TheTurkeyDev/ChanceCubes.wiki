@@ -34,3 +34,6 @@ Please note, if you are familiar with how the JSON file format works, you are be
 
 #For Mod Developers
 * Comming soon!
+
+# Mod History:
+* Curious as to how the mod has advanced and progressed? Look [here](https://github.com/wyldmods/ChanceCubes/wiki/Chance-Cubes-Rewards-Evolution) to see the rewards history! 
