@@ -35,6 +35,7 @@
 
 ### chancecubes:Command
 * v0.1: Added the first command reward that executes "/give %player minecraft:painting 1 0 {display:{Name:\"Wylds Bestest friend\",Lore:[\"You know you love me, \"]}}"
+* v0.1: Disabled as it was only a test.
 
 ### chancecubes:Nuke
 * Reference to the Bukkit plugin essentials and the command /Nuke
@@ -262,6 +263,7 @@
 * v1.0.0: Now spawns a chicken named Cluckington with a baby zombie named Wyld riding it.
 * v1.4.1: Chance value changed from 60 to 40.
 * v1.6.1: Fixed a typo in Cluckingtons name.
+* v1.6.2: Buffed Cluckington and Wyld.
 
 ### chancecubes:Spawn_Jerry
 * Reference to the Youtuber Captainsparklez.
@@ -331,6 +333,7 @@
 ### chancecubes:Wither
 * Reference to the streamer KiwiFails
 * v1.0.1: Initial addition of the reward at -100 chance that spawns in a wither named Kiwi with a 4% chance of charging up and staying in the world.
+* v1.6.2: Chance that the wither stays in the world increased from 4% to 5%.
 
 ### chancecubes:Fake_TNT
 * v1.0.1: Initial addition of the reward at 15 chance that plays the sound of tnt being primed.
@@ -403,6 +406,7 @@
 ### chancecubes:Wait_For_It
 * v1.3.1: Initial addition of the reward at -85 chance that gives the player a surprise after a long delay.
 * v1.4.1: Chance value changed from -85 to -50.
+* v1.6.2: Delay is now random.
 
 ### chancecubes:Charged_Creeper
 * v1.3.1: Initial addition of the reward at -25 chance that spawns a creeper that gets struck by lightning.
@@ -512,3 +516,30 @@
 
 ### chancecubes:Nether_Jelly_Fish
 * v1.6.2: Initial addition of the reward at -55 chance that spawns lavaSlimes riding bats.
+
+### chancecubes:No_Exp
+* v1.6.2: Initial addition of the reward at -40 chance that takes all of the players exp.
+
+### chancecubes:Pig_Of_Destiny
+* v1.6.2: Initial addition of the reward at 15 chance that spawns in a pig with thorns 100.
+
+### chancecubes:Squid_Horde
+* v1.6.2: Initial addition of the reward at 5 chance that spawns in a horde of squids.
+
+### chancecubes:Smite
+* v1.6.2: Initial addition of the reward at -10 chance that smites the player and says "Thou has been smitten".
+
+### chancecubes:Path_To_Succ
+* v1.6.2: Initial addition of the reward at 0 chance that creates the broken path to succ.....
+
+### chancecubes:Juke_Box
+* v1.6.2: Initial addition of the reward at 5 chance that places a jukebox and starts playing a random record.
+
+### chancecubes:D-rude_SandStorm
+* v1.6.2: Initial addition of the reward at -10 chance that spawns a 5x3x5 of falling sand on the player.
+
+### chancecubes:Book_Of_Memes
+* v1.6.2: Initial addition of the reward at 0 chance that gives the player a book with a random meme.
+
+### chancecubes:Remove_Useful_Stuff
+* v1.6.2: Initial addition of the reward at -20 chance that removes useful things like torches, slabs, chests, ect. or places a bunch of torches.
