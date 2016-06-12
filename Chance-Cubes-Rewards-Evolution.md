@@ -1,4 +1,5 @@
-Updated to Chance Cubes version 1.6.2
+Updated to Chance Cubes version 2.1.2
+
 ### chancecubes:RedstoneDiamond
 * v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
 * v0.1: Renamed from "Test Reward 1" to "chancecubes:RedstoneDiamond".
@@ -157,6 +158,7 @@ Updated to Chance Cubes version 1.6.2
 * v0.1: Initial addition of the reward at -50 chance that spawns a few insta-damage potions.
 * v1.4.1: Chance value changed from -50 to -25.
 * v2.0.0: Chance value changed from -25 to -15.
+* v2.1.2: Reward removed due to being too deadly and just not fitting the mod.
 
 ### chancecubes:Rain
 * v0.1: Initial addition of the reward at -15 chance that makes it rain in the world.
@@ -173,6 +175,7 @@ Updated to Chance Cubes version 1.6.2
 ### chancecubes:AnvilRain
 * v0.1: Initial addition of the reward at -90 chance that drops anvils from the sky.
 * v1.4.1: Chance value changed from -90 to -45.
+* v2.1.0: Spawns an 11x11 box around the player.
 
 ### chancecubes:BedRock
 * v0.1:Added the first block reward that replaces the block above the Chance Cube with a piece of Bedrock!
@@ -318,6 +321,7 @@ Updated to Chance Cubes version 1.6.2
 
 ### chancecubes:Spawn_Pickles
 * v1.6.2: Initial addition of the reward at 40 chance that spawns a baby mooshroom.
+* v2.1.2: Capitalized Pickles name.
 
 ### chancecubes:Want_To_Build_A_Snowman
 * Reference to the movie Frozen
@@ -514,6 +518,7 @@ Updated to Chance Cubes version 1.6.2
 ### chancecubes:Inventory_Bomb
 * v1.4.3: Initial addition of the reward at -80 chance that drops all of your items from your inventory where the cube was.
 * v2.0.0: Chance value changed from -80 to -65.
+* v2.1.0: Fills the player's inventory with dead bushes after dropping all of the items.
 
 ### chancecubes:Copy_Cat_Zombie
 * v1.4.3: Initial addition of the reward at -90 chance that spawns in a zombie with a weapon and armor all stolen from the player's inventory.
@@ -594,12 +599,14 @@ Updated to Chance Cubes version 1.6.2
 
 ### chancecubes:Squid_Horde
 * v1.6.2: Initial addition of the reward at 5 chance that spawns in a horde of squids.
+* v2.1.0: Spawns a 3x3x3 area of water around the squids.
 
 ### chancecubes:Smite
 * v1.6.2: Initial addition of the reward at -10 chance that smites the player and says "Thou has been smitten".
 
-### chancecubes:Path_To_Succ
+### chancecubes:Path_To_Succeed
 * v1.6.2: Initial addition of the reward at 0 chance that creates the broken path to succ.....
+* v2.1.0: Reward renamed from chancecubes:Path_To_Succ to chancecubes:Path_To_Succeed.
 
 ### chancecubes:Juke_Box
 * v1.6.2: Initial addition of the reward at 5 chance that places a jukebox and starts playing a random record.
@@ -627,10 +634,25 @@ Updated to Chance Cubes version 1.6.2
 
 ### chancecubes:Torches_To_Creepers
 * v2.0.0: Initial addition of the reward at -40 chance that turns light emitting blocks to Creepers.
+* v2.1.2: Blacklisted lava and tile entities from the blocks that can be replaced.
 
 ### chancecubes:Chuck_Flip
 * v2.0.0: Initial addition of the reward as a Giant Chance Cube reward that spawns a sphere/ball of a random oreDictionary ore.
 
 ### chancecubes:Maze
 * v2.0.1: Initial addition of the reward at -25 chance that creates and spawns a maze that the player must solve... or will die.
+* v2.1.1: Lowered the time to beat the maze from 1 minute to 45 seconds.
 
+### chancecubes:DIY_Pie
+* v2.1.0: Initial addition of the reward at 5 chance that spawns a pumpkin, sugar cane, and a chicken.
+
+### chancecubes:Help_Me
+* v2.1.0: Initial addition of the reward at 0 chance that spawns a trapped villager with lit TNT.
+
+### chancecubes:One_Is_Lucky
+* Reference to one of the infamous rewards from luckyblocks.
+* v2.1.0: Initial addition of the reward at 0 chance that spawns 2 Chance cubes. 1 at 100 chance, the other at -100 chance. Once one is broken the other get removed.
+* v2.1.1: Added the text "A Lucky Block Salute".
+
+### chancecubes:Rotten_Food
+* v2.1.0: Initial addition of the reward at -30 chance that changes all food in the player's inventory to rotten flesh.
