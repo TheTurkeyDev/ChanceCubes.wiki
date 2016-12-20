@@ -10,6 +10,10 @@ Before you add a sound reward, you need to have the basic reward setup. If you h
 * volume (Available in versions 2.1.3 and up) - Type: Integer - The volume of the sound to be played at (default:1)
 * pitch (Available in versions 2.1.3 and up) - Type: Integer - The pitch of the sound to be played at (default:1)
 * playAtPlayersLocation (Available in versions 2.1.3 and up) - Type: Boolean - If the sound should be played at the player's location and not the block.
+
+## Example:
+![Example](http://puu.sh/sVivB/f307a006dc.png)
+
 # Config Tutorial:
 
 The sound reward is a fairly easy reward to setup. The first step is adding this sound reward type identifier of  
