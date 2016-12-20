@@ -8,6 +8,8 @@ Before you add an item reward, you need to have the basic reward setup. If you h
 ### Optional Fields:
 * delay - Type: Integer - The delay for the itemstack to wait after the Chance Cube is broken before being spawned.
 
+## Example:
+![Example](http://puu.sh/sVibp/80da5df5d4.png)
 
 # Config Tutorial:
 
