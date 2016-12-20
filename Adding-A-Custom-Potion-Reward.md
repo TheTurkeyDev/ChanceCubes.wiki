@@ -9,6 +9,8 @@ Before you add a potion reward, you need to have the basic reward setup. If you 
 ### Optional Fields:
 * delay - Type: Integer - The delay for the potion to wait after the Chance Cube is broken before being spawned.
 
+## Example:
+![Example](http://puu.sh/sVik9/afd5840217.png)
 
 # Config Tutorial:
 
