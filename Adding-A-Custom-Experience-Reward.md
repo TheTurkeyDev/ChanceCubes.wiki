@@ -9,6 +9,9 @@ Before you add an experience reward, you need to have the basic reward setup. If
 * delay - Type: Integer - The delay for the exp to wait after the Chance Cube is broken before spawning.
 * numberOfOrbs - Type: Integer - The number of orbs to spawn. Note the total exp will be divided among the number of orbs
 
+## Example:
+![Example](http://puu.sh/sVhZ3/860737faf1.png)
+
 # Config Tutorial:
 
 The experience reward is a fairly easy reward to setup. The first step is adding the experience reward type identifier of  
