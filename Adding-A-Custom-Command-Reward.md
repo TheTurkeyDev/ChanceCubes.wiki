@@ -8,6 +8,9 @@ Before you add a command reward, you need to have the basic reward setup. If you
 ### Optional Fields:
 * delay - Type: Integer - The delay for the command to wait after the Chance Cube is broken before running.
 
+## Example:
+![Example](http://puu.sh/sVifg/3a9f65495b.png)
+
 # Config Tutorial:
 The command reward is a fairly easy reward to setup. The first step is adding the command reward type identifier of  
 > "Command": [] 
