@@ -8,6 +8,8 @@ Before you add an entity reward, you need to have the basic reward setup. If you
 ### Optional Fields:
 * delay - Type: Integer - The delay for the entity to wait after the Chance Cube is broken before being spawned.
 
+## Example:
+![Example](http://puu.sh/sVhPW/f715fea942.png)
 
 # Config Tutorial:
 
