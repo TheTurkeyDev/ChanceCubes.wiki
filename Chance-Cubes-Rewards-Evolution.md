@@ -1,4 +1,4 @@
-Updated to Chance Cubes version 2.1.2
+Updated to Chance Cubes version 2.3.3
 
 ### chancecubes:RedstoneDiamond
 * v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
@@ -73,6 +73,7 @@ Updated to Chance Cubes version 2.1.2
 * v1.0.2: Chance value changed from 30 to 45.
 * v1.4.1: Chance value changed from 45 to 80.
 * v2.0.0: Chance value changed from 80 to 20.
+* v2.1.3: Reward now places a cake and has a 10% chance to turn into a Creeper when ate.
 
 ### chancecubes:Enchanting
 * v0.1: Initial addition of the reward at 80 chance that drops a enchantment table!
@@ -234,6 +235,7 @@ Updated to Chance Cubes version 2.1.2
 * v1.0.0: Chance value changed from 0 to -10.
 * v1.1.0: Blocks around the cube are now removed for the skeletons.
 * v1.4.1: Chance value changed from -10 to -65.
+* v2.3.2: Removed due to being just unneeded.
 
 ### chancecubes:Lava_Ring
 * v0.1: Initial addition of the reward at -20 chance that places lava surrounding the player at thier feet.
@@ -378,6 +380,7 @@ Updated to Chance Cubes version 2.1.2
 * v1.0.1: Initial addition of the reward at -100 chance that spawns in a wither named Kiwi with a 4% chance of charging up and staying in the world.
 * v1.6.2: Chance that the wither stays in the world increased from 4% to 5%.
 * v2.0.0: Chance that the wither stays in the world increased from 5% to 10%.
+* v2.3.2: Added Kehaan as a possible name along with Kiwi.
 
 ### chancecubes:Fake_TNT
 * v1.0.1: Initial addition of the reward at 15 chance that plays the sound of tnt being primed.
@@ -497,6 +500,7 @@ Updated to Chance Cubes version 2.1.2
 * v1.4.1: Chance value changed from -50 to -95.
 * v2.0.0: Chance value changed from -95 to -70.
 * v2.0.0: Changed the name from chancecubes:Inventory_ Chest to chancecubes:Inventory_Chest (typo fix).
+* v2.2.1: Disabled the reward for future versions due to many bugs and undesired results
 
 ### chancecubes:Item_Of_Destiny
 * v1.4.1: Initial addition of the reward at 70 chance that selects a random item and enchants it with a random enchant.
@@ -544,6 +548,9 @@ Updated to Chance Cubes version 2.1.2
 * v1.5.2: Added the End Biome.
 * v2.0.0: Added the Ocean Biome.
 * v2.0.0: Added the Snow Globe Biome.
+* v2.2.1: Added the Nether Biome.
+* v2.3.1: Squids in Ocean Biome renamed to Mango.
+* v2.3.3: Added Polar Bears to the Snow Globe Biome.
 
 ### chancecubes:TNT_Throw
 * v1.5.1: Initial addition of the reward as a Giant Chance Cube reward that throws ALOT of TNT!
@@ -566,6 +573,7 @@ Updated to Chance Cubes version 2.1.2
 ### chancecubes:Ore_Pillars
 * v1.5.4: Initial addition of the reward as a Giant Chance Cube reward that creates pillars of ore!
 * v2.0.0: Pillars now contain oreDictionary ores.
+* v2.2.1: Decreased the amount of pillars that can spawn.
 
 ### chancecubes:Fireworks
 * v1.6.1: Initial addition of the reward at 15 chance that spawns in fireworks!
@@ -656,3 +664,73 @@ Updated to Chance Cubes version 2.1.2
 
 ### chancecubes:Rotten_Food
 * v2.1.0: Initial addition of the reward at -30 chance that changes all food in the player's inventory to rotten flesh.
+
+### chancecubes:SkyBlock
+* v2.1.3: Initial addition of the reward at 10 chance that spawns and places the player on a skyblock above where the cube was opened.
+
+### chancecubes:Fluid_Tower
+* v2.1.3: Initial addition of the reward for the Giant Chance cube that spawns a pillar of various fluids.
+
+### ThermalExpansion:florbs 
+* v2.1.3: Initial addition of the reward at 60 chance that gives the players random florbs.
+
+### ThermalExpansion:flui-vac
+* v2.1.3: Initial addition of the reward at 60 chance that gives the player a flui-vac.
+
+### ThermalExpansion:Flux_Chill&Ignite
+* v2.1.3: Initial addition of the reward at 30 chance that gives the player a named igniter and chiller.
+
+### ThermalExpansion:Tuberous_Capacitor
+* v2.1.3: Initial addition of the reward at 25 chance that gives the player a Tuberous Capacitor.
+
+### ThermalFoundation:Grind_Gears
+* v2.1.3: Initial addition of the reward at 10 chance that gives the player a Tuberous Capacitor.
+
+### ThermalFoundation:fishing
+* v2.1.3: Initial addition of the reward at 5 chance that gives the player lots of fishing rods!
+
+### chancecubes:Item_Rename
+* v2.1.3: Initial addition of the reward at -35 chance that renames random items from the players inventory.
+* v2.2.1: Added more options to the names.
+* v2.2.1: Added an easter egg when the player's inventory is empty.
+* v2.3.2: Added more options to the names.
+
+### chancecubes:Watch_World_Burn
+* v2.2.1: Initial addition of the reward at -5 chance that places lots of fire beneath the player.
+
+### chancecubes:Question:
+* v2.2.1: Initial addition of the reward at -30 chance that asks the player a question and kills them if they get it wrong.
+* v2.3.2: Added multiple acceptable answers for some questions.
+
+### chancecubes:SpongeBob_SquarePants
+* v2.3.2: Initial addition of the reward at 15 chance that spawns in 2 SpongeBob related items.
+
+### chancecubes:Hot_Tub
+* v2.3.2: Initial addition of the reward at -15 chance that spawns water that later turns into lava.
+
+### chancecubes:Quidditch
+* v2.3.2: Initial addition of the reward at 0 chance that spawns Witches riding Bats.
+
+### chancecubes:One_Man_Army
+* v2.3.2: Initial addition of the reward at -10 chance that spawns a pigman with lots of other invisible Pigmen.
+
+### chancecubes:Double_Rainbow
+* v2.3.2: Initial addition of the reward at 15 chance that spawns a double rainbow!
+
+### chancecubes:Wolves_To_Creepers
+* v2.3.2: Initial addition of the reward at -20 chance that spawns a bunch of wolves that later turn into creepers.
+
+### chancecubes:Did_You_Know
+* v2.3.3: Initial addition of the reward at 0 chance that spawns a book with an interesting fact.
+
+### chancecubes:Silvermite_Stacks
+* v2.3.3: Initial addition of the reward at -15 chance that spawns a stacks of silverfish and endermites.
+
+### chancecubes:Take_This
+* v2.3.3: Initial addition of the reward at 55 chance that spawns item frames with the components to build a diamond sword.
+
+### chancecubes:Armor_Stand_Armor
+* v2.3.3: Initial addition of the reward at 40 chance that spawns armor stands with random armor and items.
+
+### chancecubes:Village
+* v2.3.3: Initial addition of the reward for the Giant Chance Cube that spawns in a village.
