@@ -12,6 +12,9 @@ Before you add a chest reward, you need to have the basic reward setup. If you h
 * amountMac- Type: Integer - The maximum amount for the stack that the item will spawn in.
 
 
+## Example:
+![Example](http://puu.sh/sVj4I/87102e43f1.png)
+
 # Config Tutorial:
 
 * COMING SOON
