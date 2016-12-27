@@ -3,7 +3,7 @@ Before you add a particle reward, you need to have the basic reward setup. If yo
 # Fields:
 
 ### Required Fields:
-* particle (1.7.10)- Type: String - The particle to be shown.
+* particle- Type: String - The particle to be shown.
 * particle (1.8 and up)- Type: Integer- The particle to be shown.
 
 ### Optional Fields:
