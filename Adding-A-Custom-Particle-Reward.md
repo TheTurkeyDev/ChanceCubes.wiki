@@ -3,7 +3,8 @@ Before you add a particle reward, you need to have the basic reward setup. If yo
 # Fields:
 
 ### Required Fields:
-* particle- Type: String - The particle to be shown.
+* particle (1.7.10)- Type: String - The particle to be shown.
+* particle (1.8 and up)- Type: int- The particle to be shown.
 
 ### Optional Fields:
 * delay - Type: Integer - The delay for the message to wait after the Chance Cube is broken before being sent.
