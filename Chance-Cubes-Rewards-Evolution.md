@@ -213,7 +213,7 @@ Updated to Chance Cubes version 2.3.3
 * v2.0.0: Chance value changed from -30 to -15.
 
 ### chancecubes:TrollHole
-*Reference to the Lucky Blocks reward that opens a hole below the player.
+* Reference to the Lucky Blocks reward that opens a hole below the player.
 * v0.1: Initial addition of the reward at -20 chance that removed the ground below the player then before they hit the bottom teleports them back to the surface and replaces the blocks.
 * v1.4.1: Chance value changed from -20 to -30.
 * v2.0.0: Chance value changed from -30 to -20.
