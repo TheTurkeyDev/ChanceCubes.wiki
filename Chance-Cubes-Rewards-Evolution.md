@@ -1,4 +1,4 @@
-Updated to Chance Cubes version 2.3.3
+Updated to Chance Cubes version 2.3.4
 
 ### chancecubes:RedstoneDiamond
 * v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
@@ -191,12 +191,14 @@ Updated to Chance Cubes version 2.3.3
 * v1.4.1: Chance value changed from -60 to -85.
 * v1.6.1: Buffed to make Herobrine a real challenge
 * v2.0.0: Chance value changed from -85 to -60.
+* v2.3.4: Herobrine can now change his mind and return.
 
 ### chancecubes:Tnt_Structure
 * v0.1: Initial addition of the reward at -40 chance that has a TNT blocks fall with Redstone blocks on top.
 * v1.0.1: Delay between the tnt and redstone decreased from 4 to 3 seconds.
 * v1.4.3: Delay between the tnt and redstone decreased from 3 to 1.5 seconds.
 * v2.0.0: Chance value changed from -40 to -30.
+* v2.3.4: TNT now auto ignites when the redstone falls on it
 
 ### chancecubes:Surrounded
 * v0.1: Initial addition of the reward at -15 chance that surrounds the player with Enderman that disappear shortly after spawning.
@@ -224,6 +226,7 @@ Updated to Chance Cubes version 2.3.3
 * v1.6.1: Increased the answer time from 6 to 7 seconds.
 * v1.6.1: Now kills the player on wrong answer with custom message.
 * v2.0.0: Chance value changed from -35 to -30.
+* v2.3.4: Reward now gives an item if you get it right.
 
 ### chancecubes:Cookie_Monster
 * v0.1: Initial addition of the reward at 0 chance that spawns cookies and then shortly after, spawns a baby zombie named the cookie monster.
@@ -462,6 +465,7 @@ Updated to Chance Cubes version 2.3.3
 * v1.4.1: Chance value changed from -85 to -50.
 * v1.6.2: Delay is now random.
 * v2.0.0: Chance value changed from -50 to -30.
+* v2.3.4: Added more outcome possibilities.
 
 ### chancecubes:Charged_Creeper
 * v1.3.1: Initial addition of the reward at -25 chance that spawns a creeper that gets struck by lightning.
@@ -557,6 +561,7 @@ Updated to Chance Cubes version 2.3.3
 
 ### chancecubes:Trowables
 * v1.5.1: Initial addition of the reward as a Giant Chance Cube reward that throws any and all projectiles randomly!
+* v2.3.4: Removed bugged throwables.
 
 ### chancecubes:Giant_Chance_Cube
 * v1.5.4: Initial addition of the reward at -10 chance that builds a Giant Chance Cube.
@@ -601,6 +606,7 @@ Updated to Chance Cubes version 2.3.3
 
 ### chancecubes:No_Exp
 * v1.6.2: Initial addition of the reward at -40 chance that takes all of the players exp.
+* v2.3.4: Text Changed to say "Rip EXP" due to last stand no longer being an enchant
 
 ### chancecubes:Pig_Of_Destiny
 * v1.6.2: Initial addition of the reward at 15 chance that spawns in a pig with thorns 100.
@@ -628,6 +634,7 @@ Updated to Chance Cubes version 2.3.3
 ### chancecubes:Remove_Useful_Stuff
 * v1.6.2: Initial addition of the reward at -20 chance that removes useful things like torches, slabs, chests, ect. or places a bunch of torches.
 * v2.0.0: Chance value changed from -20 to -55.
+* v2.3.4: Removed due to being a weird reward and buggy/ not reliable.
 
 ### chancecubes:Table_Flip
 * v2.0.0: Initial addition of the reward at 0 chance that flips a table!
@@ -670,6 +677,7 @@ Updated to Chance Cubes version 2.3.3
 
 ### chancecubes:Fluid_Tower
 * v2.1.3: Initial addition of the reward for the Giant Chance cube that spawns a pillar of various fluids.
+* v2.3.4: Removed and replaced with fluid sphere rewards
 
 ### ThermalExpansion:florbs 
 * v2.1.3: Initial addition of the reward at 60 chance that gives the players random florbs.
@@ -694,6 +702,7 @@ Updated to Chance Cubes version 2.3.3
 * v2.2.1: Added more options to the names.
 * v2.2.1: Added an easter egg when the player's inventory is empty.
 * v2.3.2: Added more options to the names.
+* v2.3.4: Added more options to the names.
 
 ### chancecubes:Watch_World_Burn
 * v2.2.1: Initial addition of the reward at -5 chance that places lots of fire beneath the player.
@@ -701,6 +710,7 @@ Updated to Chance Cubes version 2.3.3
 ### chancecubes:Question:
 * v2.2.1: Initial addition of the reward at -30 chance that asks the player a question and kills them if they get it wrong.
 * v2.3.2: Added multiple acceptable answers for some questions.
+* v2.3.4: Reward now gives an item if you get it right.
 
 ### chancecubes:SpongeBob_SquarePants
 * v2.3.2: Initial addition of the reward at 15 chance that spawns in 2 SpongeBob related items.
@@ -734,3 +744,15 @@ Updated to Chance Cubes version 2.3.3
 
 ### chancecubes:Village
 * v2.3.3: Initial addition of the reward for the Giant Chance Cube that spawns in a village.
+
+### chancecubes:Cats_And_Dogs
+* v2.3.4: Initial addition of the reward at -45 chance that makes it rain cats and dogs.
+
+### chancecubes:Invizible_Silverfish
+* v2.3.4: Initial addition of the reward at -45 chance that spawns invisible silverfish riding visible ones
+
+### chancecubes:Fluid_Sphere
+* v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a glass sphere full of a liquid.
+
+### chancecubes:Mixed_Fluid_Sphere
+* v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a glass sphere full of a random liquids.
