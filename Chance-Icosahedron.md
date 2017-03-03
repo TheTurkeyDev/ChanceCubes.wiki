@@ -9,4 +9,4 @@ Like Chance Cubes:
 * In order to pick up a chance Icosahedron, without causing it to spawn in a reward, one has to use a Silk Touch Chance Pendant. Simply break the Chance Icosahedron with this pendant and the block will drop its self.
 
 Unlike Chance Cubes:
-* Upon creation/spawn , Chance Icosahedrons have a random Chance value of either -100 or 100.
+* Upon creation/spawn , Chance Icosahedrons have a random Chance value of either -100 or 100. (This can be turned off though)
