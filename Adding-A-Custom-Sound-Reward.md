@@ -9,8 +9,8 @@ Before you add a sound reward, you need to have the basic reward setup. If you h
 * delay - Type: Integer - The delay for the sound to wait after the Chance Cube is broken before being played.
 * serverWide - Type: Boolean - If the sound should be played to all players on the server.
 * range - Type: Integer - Range that all players that are with in will receive the sound (if not server wide).
-* volume (Available in versions 2.1.3 and up) - Type: Integer - The volume of the sound to be played at (default:1)
-* pitch (Available in versions 2.1.3 and up) - Type: Integer - The pitch of the sound to be played at (default:1)
+* volume (Available in versions 2.1.3 and up) - Type: Float (0.0 to 1.0)- The volume of the sound to be played at (default:1)
+* pitch (Available in versions 2.1.3 and up) - Type: Float (0.0 to 1.0)- The pitch of the sound to be played at (default:1)
 * playAtPlayersLocation (Available in versions 2.1.3 and up) - Type: Boolean - If the sound should be played at the player's location and not the block.
 
 ## Example:
