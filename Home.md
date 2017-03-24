@@ -34,7 +34,8 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Creative Chance Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Creative-Chance-Pendant)
 * [Reward Selector Pendant](https://github.com/wyldmods/ChanceCubes/wiki/Reward-Selector-Pendant)
 
-#For Mod Developers
+
+#For Mod Developers:
 * IMC Support for blacklisting blocks from being removed by Chance Cubes. Simply send an IMC message with the name "add-nonreplaceable" and provide the item stack of the block you would like to be black listed!
 
 
