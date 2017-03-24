@@ -6,7 +6,7 @@ Before you add a particle reward, you need to have the basic reward setup. If yo
 * particle- Type: String - The particle to be shown.
 * particle (1.8 and up)- Type: Integer- The particle to be shown.
 
-_** *Only the particle name or id is needed, not both.* **_
+_**Only the particle name or id is needed, not both.**_
 
 ### Optional Fields:
 * delay - Type: Integer - The delay for the message to wait after the Chance Cube is broken before being sent.
