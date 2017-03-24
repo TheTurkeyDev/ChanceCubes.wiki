@@ -8,7 +8,7 @@ Before you add a message reward, you need to have the basic reward setup. If you
 ### Optional Fields:
 * delay - Type: Integer - The delay for the message to wait after the Chance Cube is broken before being sent.
 * serverWide- Type: Boolean - If the message should be sent to all players on the server.
-* range - Type: Integer - Range that all players that are with in will receive the message.
+* range - Type: Integer - Range that all players that are with in will receive the message (If not server wide).
 
 ## Example:
 ![Example](http://puu.sh/sVhAy/b05e021a35.png)
