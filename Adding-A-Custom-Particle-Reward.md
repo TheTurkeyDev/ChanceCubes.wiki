@@ -5,6 +5,7 @@ Before you add a particle reward, you need to have the basic reward setup. If yo
 ### Required Fields:
 * particle- Type: String - The particle to be shown.
 * particle (1.8 and up)- Type: Integer- The particle to be shown.
+
 *Only the particle name or id is needed, not both.*
 
 ### Optional Fields:
