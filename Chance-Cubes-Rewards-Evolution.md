@@ -1,4 +1,4 @@
-Updated to Chance Cubes version 2.3.4
+Updated to Chance Cubes version 3.2.2
 
 ### chancecubes:RedstoneDiamond
 * v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
@@ -307,6 +307,7 @@ Updated to Chance Cubes version 2.3.4
 * v1.4.1: Chance value changed from 60 to 40.
 * v1.6.1: Fixed a typo in Cluckingtons name.
 * v1.6.2: Buffed Cluckington and Wyld.
+* v2.3.6: Wyld now has a Wyld head on.
 
 ### chancecubes:Spawn_Jerry
 * Reference to the Youtuber Captainsparklez.
@@ -401,6 +402,7 @@ Updated to Chance Cubes version 2.3.4
 
 ### ExtraUtilities:unstableingot
 * v1.2.1: Initial addition of the reward at -100 chance that places an unstable ingot in the player's inventory.
+* v3.0.1 (1.12.2): Removed due to not being in the mod.
 
 ### ExtraUtilities:Pink_Generator
 * v1.2.1: Initial addition of the reward at 30 chance that gives the player a x64 Pink generator named Useless Generator.
@@ -409,21 +411,26 @@ Updated to Chance Cubes version 2.3.4
 ### ExtraUtilities:Broken_Watering_Can
 * v1.2.1: Initial addition of the reward at 15 chance that gives the player a broken watering can.
 * v2.0.0: Chance value changed from 15 to 30.
+* v3.0.1 (1.12.2): Removed due to no longer being in the mod.
 
 ### ExtraUtilities:Bedrockium_Drum
 * v1.2.1: Initial addition of the reward at 65 chance that gives the player a bedrockium drum.
 * v2.0.0: Chance value changed from 65 to 80.
 * v2.0.0: Drum is now filled with water.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Water_Drum.
 
 ### ExtraUtilities:Golden_Bag
 * v1.2.1: Initial addition of the reward at 90 chance that gives the player a golden bag of holding.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Golden_Bag.
 
 ### ExtraUtilities:Ender_Lilly
 * v1.2.1: Initial addition of the reward at 45 chance that gives the player 3 enderlilies.
 * v2.0.0: Chance value changed from 45 to 65.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Ender_Lilly.
 
 ### ExtraUtilities:Ender_Flux_Crystal
 * v1.2.1: Initial addition of the reward at 80 chance that gives the player 10 Ender Flux Crystals.
+* v3.0.1 (1.12.2): Removed due to no longer being in the mod.
 
 ### ExtraUtilities:Deep_Dark
 * v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Deep Dark.
@@ -436,10 +443,12 @@ Updated to Chance Cubes version 2.3.4
 ### ExtraUtilities:Compressed_Cobble
 * v1.2.1: Initial addition of the reward at 20 chance that gives the player 4 sextuple compressed cobblestone.
 * v2.0.0: Chance value changed from 20 to 45.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Compressed_Cobble.
 
 ### ExtraUtilities:Spikes
 * v1.2.1: Initial addition of the reward at -40 chance that places iron spikes above and below the player.
 * v1.6.1: Spikes now surround and trap the player
+* v3.0.1 (1.12.2): Replaced with extrautils2:Spikes.
 
 ### chancecubes:Invizible_Creeper
 * v1.2.2: Initial addition of the reward at -10 chance that spawns an invisible creeper.
@@ -703,6 +712,7 @@ Updated to Chance Cubes version 2.3.4
 * v2.2.1: Added an easter egg when the player's inventory is empty.
 * v2.3.2: Added more options to the names.
 * v2.3.4: Added more options to the names.
+* v2.3.6: Added more options to the names.
 
 ### chancecubes:Watch_World_Burn
 * v2.2.1: Initial addition of the reward at -5 chance that places lots of fire beneath the player.
@@ -732,6 +742,7 @@ Updated to Chance Cubes version 2.3.4
 
 ### chancecubes:Did_You_Know
 * v2.3.3: Initial addition of the reward at 0 chance that spawns a book with an interesting fact.
+* v2.3.5: Added more facts.
 
 ### chancecubes:Silvermite_Stacks
 * v2.3.3: Initial addition of the reward at -15 chance that spawns a stacks of silverfish and endermites.
@@ -747,6 +758,7 @@ Updated to Chance Cubes version 2.3.4
 
 ### chancecubes:Cats_And_Dogs
 * v2.3.4: Initial addition of the reward at -45 chance that makes it rain cats and dogs.
+* v3.2.2: Updated the pool of names that are chosen from.
 
 ### chancecubes:Invizible_Silverfish
 * v2.3.4: Initial addition of the reward at -45 chance that spawns invisible silverfish riding visible ones
@@ -756,3 +768,69 @@ Updated to Chance Cubes version 2.3.4
 
 ### chancecubes:Mixed_Fluid_Sphere
 * v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a glass sphere full of a random liquids.
+
+### extrautils2:Watering_Can
+* v3.0.1: Initial addition of the reward at 30 chance for a modhook with ExtraUtils 2 that gives the player a watering can.
+
+### extrautils2:Water_Drum
+* v3.0.1: Replacement of original ExtraUtilities:Bedrockium_Drum reward
+
+### extrautils2:Golden_Bag
+* v3.0.1: Replacement of original ExtraUtilities:Golden_Bag reward
+
+### extrautils2:Ender_Lilly
+* v3.0.1: Replacement of original ExtraUtilities:Ender_Lillyreward
+
+### extrautils2:Compressed_Cobble
+* v3.0.1: Replacement of original ExtraUtilities:Compressed_Cobble
+
+### chancecubes:Invizible_Silverfish
+* v3.0.1: Initial addition of the reward at 0 chance that flips a coin and depending on the users guess, will give an item or spawn TNT.
+
+### chancecubes:Arrow_Trap
+* v3.1.0: Initial addition of the reward at -5 chance that spawns a structure with dispenser and arrows surrounding the player.
+
+### chancecubes:Trampoline
+* v3.1.0: Initial addition of the reward at 15 chance that spawns a structure with obsidian and slime blocks to bounce the player.
+
+### chancecubes:Skeleton_Bats
+* v3.1.0: Initial addition of the reward at -50 chance that spawns a skeletons riding bats.
+
+### chancecubes:Death_Skeleton
+* v3.1.0: Initial addition of the reward at -60 chance that spawns a buffed wither skeleton with the name Death.
+
+### chancecubes:Cave_Spider_Web
+* v3.1.0: Initial addition of the reward at -10 chance that spawns cave spiders and webs.
+
+### chancecubes:Cookie-splosion
+* v3.1.0: Initial addition of the reward at 35 chance that spawns an explosion of cookies.
+
+### chancecubes:Random_Status_Effect
+* v3.1.0: Initial addition of the reward at 0 chance that gives the player a random status effect from the game.
+
+### chancecubes:Countdown
+* v3.1.0: Initial addition of the reward at 15 chance that counts down to 0 and performs a random action.
+
+### chancecubes:Dig_Build_Reward
+* v3.1.0: Initial addition of the reward at -5 chance that requires the player to either dig down or build up a certain amount of blocks.
+
+### chancecubes:Item_Chest
+* v3.1.0: Initial addition of the reward at 25 chance that spawns a chest spitting out items.
+
+### chancecubes:Magic_Feet
+* v3.1.0: Initial addition of the reward at 70 chance that spawns random ores at the players feet for 15 seconds.
+
+### chancecubes:Firework_Show
+* v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a firework show.
+
+### chancecubes:Cube_Rename
+* v3.1.1: Initial addition of the reward at 70 chance that gives the player renamed Chance Cubes.
+
+### chancecubes:Guardians
+* v3.2.1: Initial addition of the reward at -10 chance that spawns water and gaurdians.
+
+### chancecubes:Arrow_Spray
+* v3.2.1: Initial addition of the reward at -5 chance that spawns a spray of arrows.
+
+### chancecubes:Traveller
+* v3.2.1: Initial addition of the reward at 15 chance that spawns a chest out in the world with random items inside and gives the player the coordinates to the chest.
