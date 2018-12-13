@@ -1,4 +1,4 @@
-Updated to Chance Cubes version 3.2.2
+Updated to Chance Cubes version 3.2.3
 
 ### chancecubes:RedstoneDiamond
 * v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
@@ -798,6 +798,7 @@ Updated to Chance Cubes version 3.2.2
 
 ### chancecubes:Death_Skeleton
 * v3.1.0: Initial addition of the reward at -60 chance that spawns a buffed wither skeleton with the name Death.
+* v3.2.3: Removed due to issues with the reward.
 
 ### chancecubes:Cave_Spider_Web
 * v3.1.0: Initial addition of the reward at -10 chance that spawns cave spiders and webs.
@@ -834,3 +835,4 @@ Updated to Chance Cubes version 3.2.2
 
 ### chancecubes:Traveller
 * v3.2.1: Initial addition of the reward at 15 chance that spawns a chest out in the world with random items inside and gives the player the coordinates to the chest.
+* v3.2.3: Minimum and maximum distance away from player that the chest spawns is lowered by 800 blocks
