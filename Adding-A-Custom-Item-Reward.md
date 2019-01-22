@@ -1,4 +1,4 @@
-Before you add an item reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward) to set up the base for the reward.
+Before you add an item reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](Creating-a-Custom-Reward) to set up the base for the reward.
 
 # Fields:
 
@@ -9,7 +9,7 @@ Before you add an item reward, you need to have the basic reward setup. If you h
 * delay - Type: Integer - The delay for the itemstack to wait after the Chance Cube is broken before being spawned.
 
 ## Example:
-![Example](http://puu.sh/sVibp/80da5df5d4.png)
+![Failed to load image: Item-Example.png](images/Item-Example.png)
 
 # Config Tutorial:
 

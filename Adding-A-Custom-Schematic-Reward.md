@@ -1,4 +1,4 @@
-Before you add a block reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward) to set up the base for the reward.
+Before you add a block reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](Creating-a-Custom-Reward) to set up the base for the reward.
 
 # Fields:
 
@@ -15,4 +15,4 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 * includeAirBlocks (Available in versions 2.3.2 and up)- Type: Boolean- Whether or not to include air blocks when placing the schematic.
 
 ## Example:
-![Example](http://puu.sh/sViI1/49241f1863.png)
+![Failed to load image: Schematic-Example.png](images/Schematic-Example.png)

@@ -1,4 +1,4 @@
-Before you add a command reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](https://github.com/wyldmods/ChanceCubes/wiki/Creating-a-Custom-Reward) to set up the base for the reward.
+Before you add a command reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](Creating-a-Custom-Reward) to set up the base for the reward.
 
 # Fields:
 
@@ -9,17 +9,18 @@ Before you add a command reward, you need to have the basic reward setup. If you
 * delay - Type: Integer - The delay for the command to wait after the Chance Cube is broken before running.
 
 ## Example:
-![Example](http://puu.sh/sVifg/3a9f65495b.png)
+![Failed to load image: Command-Example.png](images/Command-Example.png)
 
 # Config Tutorial:
 The command reward is a fairly easy reward to setup. The first step is adding the command reward type identifier of  
-> "Command": [] 
+```json
+"Command": []
+```
 
 after either the chance value or the last reward that you added. Once that is done simply add 
 
-> {"command":"FullCommand"} 
+```json
+{"command":"FullCommand"}
+```
 
 between the square brackets of the command reward. After that simply replace FullCommand with your desired command and viola! You have added a command reward!
-Here is what an example command reward will look like in the config 
-
-![](http://puu.sh/jAPkt/17ea1b4de7.png)
