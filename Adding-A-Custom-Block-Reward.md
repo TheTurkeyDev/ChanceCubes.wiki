@@ -6,6 +6,7 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 | xOffSset                | Integer | 0              | The offset in the x direction from the location of the Chance Cube/Player for the block to be placed  |
 | yOffSset                | Integer | 0              | The offset in the y direction from the location of the Chance Cube/Player for the block to be placed  |
 | zOffSset                | Integer | 0              | The offset in the z direction from the location of the Chance Cube/Player for the block to be placed  |
+| block                   | String  | minecraft:dirt | Formatted mod:blockName:metadata(optional)  |
 | falling                 | Boolean | false          | True makes the block spawn slightly overhead and fall into position. False will spawn the block in normally where it is set to. |
 | delay                   | Integer | o              | The delay for the block to wait after the Chance Cube is broken before spawning in. |
 | relativeToPlayer        | Boolean | false          | True makes the block spawn with the offset's based on the players position and not the Chance Cube. False does the opposite. |
