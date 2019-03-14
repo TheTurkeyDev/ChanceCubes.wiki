@@ -1,16 +1,25 @@
 Before you add an experience reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](Creating-a-Custom-Reward) to set up the base for the reward.
 
 # Fields:
-
-### Required Fields:
-* experienceAmount - Type: Integer - The amount of experience that you want the reward to spawn.
-
-### Optional Fields:
-* delay - Type: Integer - The delay for the exp to wait after the Chance Cube is broken before spawning.
-* numberOfOrbs - Type: Integer - The number of orbs to spawn. Note the total exp will be divided among the number of orbs
+| Field Name       |   Type  | Default |Field Description|
+|------------------|---------|---------|-----------------|
+| experienceAmount | Integer | 1       |  The amount of experience that you want the reward to spawn  |
+| delay            | Integer | 0       | The delay for the exp to wait after the Chance Cube is broken before spawning  |
+| numberOfOrbs     | Integer | 1       | The number of orbs to spawn. Note the total exp will be divided among the number of orbs  |
 
 ## Example:
-![Failed to load image: Experience-Example.png](images/Experience-Example.png)
+```
+{
+	"Experience_Reward": 
+	{
+		"chance": 0,
+		"Experience":
+		[
+			{"experienceAmount":"%%RND(10,200)%%", "numberOfOrbs":"%%RND(1,10)%%", "delay": 0}
+		]
+	}
+}
+```
 
 # Config Tutorial:
 
