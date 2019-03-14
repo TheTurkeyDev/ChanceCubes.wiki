@@ -1,15 +1,24 @@
 Before you add a command reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](Creating-a-Custom-Reward) to set up the base for the reward.
 
 # Fields:
-
-### Required Fields:
-* command - Type: String - The command to be executed when the Chance Cube is broken. You can use the dynamic variable %player to substitute for the players name to be inserted when the cube is broken. %x, %y and %z can be substituted for ~ to make the reward spawn relative to the broken block. Alternatively %px, %py and %pz can be substituted for ~ to spawn the reward relative to the player.
-
-### Optional Fields:
-* delay - Type: Integer - The delay for the command to wait after the Chance Cube is broken before running.
+| Field Name |   Type  | Default |Field Description|
+|------------|---------|---------|-----------------|
+| command    | String  | /help   |  The command to be executed when the Chance Cube is broken. You can use the dynamic variable %player to substitute for the players name to be inserted when the cube is broken. %x, %y and %z can be substituted for ~ to make the reward spawn relative to the broken block. Alternatively %px, %py and %pz can be substituted for ~ to spawn the reward relative to the player  |
+| delay      | Integer | 0       | The delay for the command to wait after the Chance Cube is broken before running  |
 
 ## Example:
-![Failed to load image: Command-Example.png](images/Command-Example.png)
+```
+{
+	"Command_Reward": 
+	{
+		"chance": 0,
+		"Command":
+		[
+			{"command":"/give %player minecraft:painting 1 0 {display:{Name:\"Wylds Bestest friend\",Lore:[\"You know you love me, \"]}}", "delay": 5}
+		]
+	}
+}
+```
 
 # Config Tutorial:
 The command reward is a fairly easy reward to setup. The first step is adding the command reward type identifier of  
