@@ -1,10 +1,12 @@
 Before you add a message reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](Creating-a-Custom-Reward) to set up the base for the reward.
 
 # Fields:
-* message - Type: String - Default: "No message was specified to send lel" - The message to be sent to the player who broke the Chance Cube.
-* delay - Type: Integer - Default: 0 - The delay for the message to wait after the Chance Cube is broken before being sent.
-* serverWide- Type: Boolean - Default: false - If the message should be sent to all players on the server.
-* range - Type: Integer - Default: 32 - Range that all players that are with in will receive the message (If not server wide).
+| Field Name |   Type  |                  Default                |Field Description|
+|------------|---------|-----------------------------------------|-----------------|
+| message    | String  | "No message was specified to send lel"  | The message to be sent to the player who broke the Chance Cube.  |
+| delay      | Integer | 0                                       | The delay for the message to wait after the Chance Cube is broken before being sent.  |
+| serverWide | Boolean | False                                   | If the message should be sent to all players on the server.  |
+| range      | Integer | 32                                      | Range that all players that are with in will receive the message (If not server wide).  |
 
 ## Example:
 ```
