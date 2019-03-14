@@ -44,4 +44,4 @@ additionally you can add two more optional tags that are listed above for more c
 }
 ```
 
-between the square brackets of the sound reward. After that simply replace amount with your desired experience amount and viola! You have added a sound reward!
+between the square brackets of the sound reward. After that simply replace amount with your desired experience amount and viola! You have added an experience reward!
