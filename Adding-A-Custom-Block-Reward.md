@@ -13,9 +13,7 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 
 ## Example:
 `{
-
 	"Block_Reward": 
-
 	{
 
 		"chance": 0,
