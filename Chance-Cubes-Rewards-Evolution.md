@@ -35,9 +35,11 @@ Updated to Chance Cubes version 3.2.3
 * v0.1: Chance value changed from 0 to -30.
 * v1.4.1: Chance value changed from -30 to -25.
 * v2.0.0: Chance value changed from -25 to -15.
+* v4.0.0: Reward is now a given poison 2 status effect that for all players in a 30 block radius from the cube
 
-### chancecubes:ChatMessage
+### chancecubes:Chat_Message
 * v0.1: Added the first chat message reward that says "You have escaped the wrath of the Chance Cubes.........", "For now...."
+* v4.0.0: Renamed from "chancecubes:ChatMessage" to "chancecubes:Chat_Message"
 
 ### chancecubes:Command
 * v0.1: Added the first command reward that executes "/give %player minecraft:painting 1 0 {display:{Name:\"Wylds Bestest friend\",Lore:[\"You know you love me, \"]}}"
@@ -174,16 +176,19 @@ Updated to Chance Cubes version 3.2.3
 * v1.4.1: Chance value changed from 90 to 100.
 * v2.0.0: Chance value changed from 100 to 85.
 
-### chancecubes:AnvilRain
+### chancecubes:Anvil_Rain
 * v0.1: Initial addition of the reward at -90 chance that drops anvils from the sky.
 * v1.4.1: Chance value changed from -90 to -45.
 * v2.1.0: Spawns an 11x11 box around the player.
+* v4.0.0: After anvils fall, the reward clears its self and resets blocks that it replaced to their original states
+* v4.0.0: Renamed from "chancecubes:AnvilRain" to "chancecubes:Anvil_Rain"
 
-### chancecubes:BedRock
+### chancecubes:Bedrock
 * v0.1:Added the first block reward that replaces the block above the Chance Cube with a piece of Bedrock!
 * v1.1.0: Bedrock block now replaces the Chance Cube.
 * v1.4.1: Chance value changed from -80 to -50.
 * v2.0.0: Chance value changed from - 50 to -20.
+* v4.0.0: Renamed from "chancecubes:BedRock" to "chancecubes:Bedrock"
 
 ### chancecubes:Herobrine
 * v0.1: Initial addition of the reward at -60 chance that has a 2% chance for him to actually spawn in the world.
@@ -193,6 +198,7 @@ Updated to Chance Cubes version 3.2.3
 * v1.6.1: Buffed to make Herobrine a real challenge
 * v2.0.0: Chance value changed from -85 to -60.
 * v2.3.4: Herobrine can now change his mind and return.
+* v4.0.0: Chance value changed from -60 to -65.
 
 ### chancecubes:Tnt_Structure
 * v0.1: Initial addition of the reward at -40 chance that has a TNT blocks fall with Redstone blocks on top.
@@ -215,11 +221,12 @@ Updated to Chance Cubes version 3.2.3
 * v1.4.1: Chance value changed from -35 to -30.
 * v2.0.0: Chance value changed from -30 to -15.
 
-### chancecubes:TrollHole
+### chancecubes:Troll_Hole
 * Reference to the Lucky Blocks reward that opens a hole below the player.
 * v0.1: Initial addition of the reward at -20 chance that removed the ground below the player then before they hit the bottom teleports them back to the surface and replaces the blocks.
 * v1.4.1: Chance value changed from -20 to -30.
 * v2.0.0: Chance value changed from -30 to -20.
+* v4.0.0: Renamed from "chancecubes:TrollHole" to "chancecubes:Troll_Hole"
 
 ### chancecubes:Math
 * v0.1: Initial addition of the reward at -5 chance that forces the player to answer a math question.... or die.
@@ -228,6 +235,7 @@ Updated to Chance Cubes version 3.2.3
 * v1.6.1: Now kills the player on wrong answer with custom message.
 * v2.0.0: Chance value changed from -35 to -30.
 * v2.3.4: Reward now gives an item if you get it right.
+* v4.0.0: Reward now has a countdown with the time left above the hotbar
 
 ### chancecubes:Cookie_Monster
 * v0.1: Initial addition of the reward at 0 chance that spawns cookies and then shortly after, spawns a baby zombie named the cookie monster.
@@ -270,10 +278,11 @@ Updated to Chance Cubes version 3.2.3
 * v1.4.1: Chance value changed from 40 to 55.
 * v2.0.0: Chance value changed from 55 to 30.
 
-### chancecubes:pssst
+### chancecubes:Pssst
 * v0.1: Initial addition of the reward at 0 chance that says ""Pssssst.... Over here!".
 * v1.0.0: Reward now also spawns a creeper.
 * v1.4.1: Chance value changed from 0 to -5.
+* v4.0.0: Renamed from "chancecubes:pssst" to "chancecubes:Pssst"
 
 ### chancecubes:XP_Crystal
 * v0.1: Initial addition of the reward at -60 chance that spawns an Ender Crystal riding an exp orb.
@@ -285,9 +294,10 @@ Updated to Chance Cubes version 3.2.3
 * v1.4.1: Chance value changed from -30 to -40.
 * v2.0.0: Chance value changed from -40 to -25.
 
-### chancecubes:SlimeMan
+### chancecubes:Slime_Man
 * v0.1: Initial addition of the reward at 65 chance that spawns 3 slimes named "SlimeMan" in a snowman configuration.
 * v1.4.1: Chance value changed from 65 to 10.
+* v4.0.0: Renamed from "chancecubes:SlimeMan" to "chancecubes:Slime_Man"
 
 ### chancecubes:Sail_Away
 * Reference to the song.
@@ -374,11 +384,12 @@ Updated to Chance Cubes version 3.2.3
 * v1.0.1: Initial addition of the reward at 15 chance that places a 2x2x2 of chance cubes.
 * v1.4.1: Chance value changed from 15 to -10.
 
-### chancecubes:TrollTNT
+### chancecubes:Troll_TNT
 * v1.0.1: Initial addition of the reward at 0 chance that places a 5x5 of string around the player and a tnt that says BOOM before blowing up.
 * v1.4.1: Chance value changed from 0 to -5.
 * v1.4.3: Added a 4% chance for the TNT to be real.
 * v1.5.3: Changed the percentage for the tnt to be real from 4% to 20%.
+* v4.0.0: Renamed from "chancecubes:TrollTNT" to "chancecubes:Troll_TNT"
 
 ### chancecubes:Wither
 * Reference to the streamer KiwiFails
@@ -487,6 +498,7 @@ Updated to Chance Cubes version 3.2.3
 * v1.4.3: Initial addition of the reward at -80 chance that drops all of your items from your inventory where the cube was.
 * v2.0.0: Chance value changed from -80 to -65.
 * v2.1.0: Fills the player's inventory with dead bushes after dropping all of the items.
+* v4.0.0: Chance value changed from -65 to -55.
 
 ### chancecubes:Copy_Cat_Zombie
 * v1.4.3: Initial addition of the reward at -90 chance that spawns in a zombie with a weapon and armor all stolen from the player's inventory.
@@ -588,8 +600,9 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:D-rude_SandStorm
 * v1.6.2: Initial addition of the reward at -10 chance that spawns a 5x3x5 of falling sand on the player.
 
-### chancecubes:Book_Of_Memes
+### chancecubes:Book_of_Memes
 * v1.6.2: Initial addition of the reward at 0 chance that gives the player a book with a random meme.
+* v4.0.0: Renamed from "chancecubes:Book_Of_Memes" to "chancecubes:Book_of_Memes"
 
 ### chancecubes:Remove_Useful_Stuff
 * v1.6.2: Initial addition of the reward at -20 chance that removes useful things like torches, slabs, chests, ect. or places a bunch of torches.
@@ -614,6 +627,7 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Maze
 * v2.0.1: Initial addition of the reward at -25 chance that creates and spawns a maze that the player must solve... or will die.
 * v2.1.1: Lowered the time to beat the maze from 1 minute to 45 seconds.
+* v4.0.0: Reward now has a countdown with the time left above the hotbar
 
 ### chancecubes:DIY_Pie
 * v2.1.0: Initial addition of the reward at 5 chance that spawns a pumpkin, sugar cane, and a chicken.
@@ -629,8 +643,9 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Rotten_Food
 * v2.1.0: Initial addition of the reward at -30 chance that changes all food in the player's inventory to rotten flesh.
 
-### chancecubes:SkyBlock
+### chancecubes:Sky_Block
 * v2.1.3: Initial addition of the reward at 10 chance that spawns and places the player on a skyblock above where the cube was opened.
+* v4.0.0: Renamed from "chancecubes:SkyBlock" to "chancecubes:Sky_Block"
 
 ### chancecubes:Fluid_Tower
 * v2.1.3: Initial addition of the reward for the Giant Chance cube that spawns a pillar of various fluids.
@@ -643,6 +658,7 @@ Updated to Chance Cubes version 3.2.3
 * v2.3.2: Added more options to the names.
 * v2.3.4: Added more options to the names.
 * v2.3.6: Added more options to the names.
+* v4.0.0: Chance value changed from -35 to 10.
 
 ### chancecubes:Watch_World_Burn
 * v2.2.1: Initial addition of the reward at -5 chance that places lots of fire beneath the player.
@@ -651,6 +667,7 @@ Updated to Chance Cubes version 3.2.3
 * v2.2.1: Initial addition of the reward at -30 chance that asks the player a question and kills them if they get it wrong.
 * v2.3.2: Added multiple acceptable answers for some questions.
 * v2.3.4: Reward now gives an item if you get it right.
+* v4.0.0: Reward now has a countdown with the time left above the hotbar
 
 ### chancecubes:SpongeBob_SquarePants
 * v2.3.2: Initial addition of the reward at 15 chance that spawns in 2 SpongeBob related items.
@@ -682,6 +699,7 @@ Updated to Chance Cubes version 3.2.3
 
 ### chancecubes:Armor_Stand_Armor
 * v2.3.3: Initial addition of the reward at 40 chance that spawns armor stands with random armor and items.
+* v4.0.0: When an armor stand spawns with a players head its the player head of a select mod supporter or helper.
 
 ### chancecubes:Village
 * v2.3.3: Initial addition of the reward for the Giant Chance Cube that spawns in a village.
@@ -689,6 +707,7 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Cats_And_Dogs
 * v2.3.4: Initial addition of the reward at -45 chance that makes it rain cats and dogs.
 * v3.2.2: Updated the pool of names that are chosen from.
+* v4.0.0: Chance value changed from -45 to 15.
 
 ### chancecubes:Invizible_Silverfish
 * v2.3.4: Initial addition of the reward at -45 chance that spawns invisible silverfish riding visible ones
@@ -726,15 +745,19 @@ Updated to Chance Cubes version 3.2.3
 
 ### chancecubes:Countdown
 * v3.1.0: Initial addition of the reward at 15 chance that counts down to 0 and performs a random action.
+* v4.0.0: Reward now countdowns using the vanilla title feature in the middle of the screen
 
 ### chancecubes:Dig_Build_Reward
 * v3.1.0: Initial addition of the reward at -5 chance that requires the player to either dig down or build up a certain amount of blocks.
+* v4.0.0: Reward now has a countdown with the time left above the hotbar
 
 ### chancecubes:Item_Chest
 * v3.1.0: Initial addition of the reward at 25 chance that spawns a chest spitting out items.
 
 ### chancecubes:Magic_Feet
 * v3.1.0: Initial addition of the reward at 70 chance that spawns random ores at the players feet for 15 seconds.
+* v4.0.0: Reward now has a countdown with the time left above the hotbar
+* v4.0.0: Chance value changed from 70 to 85.
 
 ### chancecubes:Firework_Show
 * v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a firework show.
@@ -764,12 +787,38 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Beacon_Arena
 * v3.2.4: Initial addition of the reward for the Giant Chance Cube that builds a large circular arena with 4 small beacons and 1 large beacon in the middle. The arena floor is made up of random blocks.
 
-### chancecubes:WorldInfection
+### chancecubes:World_Infection
 * v3.2.4: Initial addition of the reward for the Giant Chance Cube that infects nearby blocks and changes them into another block and then infects adjacent blocks and expands outwards.
 
 ### chancecubes:Block_Thrower
 * v3.2.4: Initial addition of the reward for the Giant Chance Cube that slowly levitates more and morefl blocks in a square radius from the block and then after a certain amount of time explodes the blocks and drops a random surprise.
 
+### chancecubes:Wither_Status_Effect
+* v4.0.0: Initial addition of the reward at -25 chance that gives all players in a 30 block radius wither 1 or 2 for 2.5, 5, 6, 7.5 or 10 seconds
+
+### chancecubes:Ice_Cold
+* v4.0.0: Initial addition of the reward at -10 chance that spawns a 5 x 5 x 3 area of ice blocks around the player with the message "<Shinauko> You're as cold as ice"
+
+### chancecubes:CARPET!
+* v4.0.0: Initial addition of the reward at 7 chance that spawns an 11x5x11 grid of carpet around the player.
+
+### chancecubes:Matching
+* v4.0.0: Initial addition of the reward at 0 chance that has the player play a matching memory mini game. The player is given a short period of time to memorize 9 wool blocks then after the time is up, the wool block turn into glass and the player must break the glass in pairs to beat the game.
+
+### chancecubes:Mob_Tower
+* v4.0.0: Initial addition of the reward at 0 chance that spawns a tower of mobs riding each other with each mob in the tower being chosen randomly
+
+### chancecubes:Monty_Hall
+* v4.0.0: Initial addition of the reward at 0 chance that spawns in 3 stone with 3 buttons. When the use presses a button the player with either get a random item, a message saying "You walk away to live another day..." or a Lit TNT where they stand.
+
+### chancecubes:Tic_Tac_Toe
+* v4.0.0: Initial addition of the reward at 0 chance that spawns a tic tac toe board and has the player play against the computer. The Player plays first and once they place a block the computer will automatically place their block. If the player wins they get 500 Diamonds, but if they lose they get nothing.
+
+### chancecubes:Lingering_Potions_Ring
+* v4.0.0: Initial addition of the reward at -10 chance that spawns lingering potions and makes a ring around the player.
+
+### chancecubes:Mob_Abilities_Effects
+* v4.0.0: Initial addition of the reward at -15 chance that spawns a random mob with a random special effect
 
 # Default Modded Rewards
 
@@ -844,23 +893,26 @@ Updated to Chance Cubes version 3.2.3
 
 ## Thermal Expansion
 
-### ThermalExpansion:florbs 
+### thermalexpansion:florbs 
 * v2.1.3: Initial addition of the reward at 60 chance that gives the players random florbs.
 
-### ThermalExpansion:flui-vac
+### thermalexpansion:flui-vac
 * v2.1.3: Initial addition of the reward at 60 chance that gives the player a flui-vac.
 
-### ThermalExpansion:Flux_Chill&Ignite
+### thermalexpansion:Flux_Chill&Ignite
 * v2.1.3: Initial addition of the reward at 30 chance that gives the player a named igniter and chiller.
 
-### ThermalExpansion:Tuberous_Capacitor
+### thermalexpansion:Tuberous_Capacitor
 * v2.1.3: Initial addition of the reward at 25 chance that gives the player a Tuberous Capacitor.
 
+### thermalexpansion:Stay_Hydrated
+* v3.3.1: Initial addition of the reward at 10 chance that gives the player a Thermal Expansion reservoir that is filled completely with water.
+
 ## Thermal Foundation
-### ThermalFoundation:Grind_Gears
+### thermalfoundation:Grind_Gears
 * v2.1.3: Initial addition of the reward at 10 chance that gives the player a Tuberous Capacitor.
 
-### ThermalFoundation:fishing
+### thermalfoundation:fishing
 * v2.1.3: Initial addition of the reward at 5 chance that gives the player lots of fishing rods!
 
 
