@@ -12,7 +12,7 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 * removeUnbreakableBlocks - Type: Boolean - Default: false - Setting to true makes the reward place this block no matter what already exists in the current world location. False will not replace the block if the current block in the world is unbreakable or is marked as non replaceable.
 
 ## Example:
-```{
+``` {
 	"Block_Reward": 
 	{
 		"chance": 0,
@@ -22,7 +22,7 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 
 		]
 	}
-}```
+} ```
 
 # Config Tutorial:
 
