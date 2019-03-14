@@ -400,56 +400,6 @@ Updated to Chance Cubes version 3.2.3
 * v1.1.1: Initial addition of the reward at -35 chance that replaced the Chance Cube after being broken.
 * v1.4.1: Chance value changed from -35 to 0.
 
-### ExtraUtilities:unstableingot
-* v1.2.1: Initial addition of the reward at -100 chance that places an unstable ingot in the player's inventory.
-* v3.0.1 (1.12.2): Removed due to not being in the mod.
-
-### ExtraUtilities:Pink_Generator
-* v1.2.1: Initial addition of the reward at 30 chance that gives the player a x64 Pink generator named Useless Generator.
-* v1.6.1: Chance value changed from 30 to 80.
-
-### ExtraUtilities:Broken_Watering_Can
-* v1.2.1: Initial addition of the reward at 15 chance that gives the player a broken watering can.
-* v2.0.0: Chance value changed from 15 to 30.
-* v3.0.1 (1.12.2): Removed due to no longer being in the mod.
-
-### ExtraUtilities:Bedrockium_Drum
-* v1.2.1: Initial addition of the reward at 65 chance that gives the player a bedrockium drum.
-* v2.0.0: Chance value changed from 65 to 80.
-* v2.0.0: Drum is now filled with water.
-* v3.0.1 (1.12.2): Replaced with extrautils2:Water_Drum.
-
-### ExtraUtilities:Golden_Bag
-* v1.2.1: Initial addition of the reward at 90 chance that gives the player a golden bag of holding.
-* v3.0.1 (1.12.2): Replaced with extrautils2:Golden_Bag.
-
-### ExtraUtilities:Ender_Lilly
-* v1.2.1: Initial addition of the reward at 45 chance that gives the player 3 enderlilies.
-* v2.0.0: Chance value changed from 45 to 65.
-* v3.0.1 (1.12.2): Replaced with extrautils2:Ender_Lilly.
-
-### ExtraUtilities:Ender_Flux_Crystal
-* v1.2.1: Initial addition of the reward at 80 chance that gives the player 10 Ender Flux Crystals.
-* v3.0.1 (1.12.2): Removed due to no longer being in the mod.
-
-### ExtraUtilities:Deep_Dark
-* v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Deep Dark.
-* v1.3.6: Removed the reward for just being bad and unbalanced.
-
-### ExtraUtilities:Last_Millenium
-* v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Last Millenium.
-* v1.3.6: Removed the reward for just being bad and unbalanced.
-
-### ExtraUtilities:Compressed_Cobble
-* v1.2.1: Initial addition of the reward at 20 chance that gives the player 4 sextuple compressed cobblestone.
-* v2.0.0: Chance value changed from 20 to 45.
-* v3.0.1 (1.12.2): Replaced with extrautils2:Compressed_Cobble.
-
-### ExtraUtilities:Spikes
-* v1.2.1: Initial addition of the reward at -40 chance that places iron spikes above and below the player.
-* v1.6.1: Spikes now surround and trap the player
-* v3.0.1 (1.12.2): Replaced with extrautils2:Spikes.
-
 ### chancecubes:Invizible_Creeper
 * v1.2.2: Initial addition of the reward at -10 chance that spawns an invisible creeper.
 * v1.4.1: Chance value changed from -10 to -75.
@@ -648,9 +598,6 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Table_Flip
 * v2.0.0: Initial addition of the reward at 0 chance that flips a table!
 
-### ExtraUtilities:Cursed
-* v2.0.0: Initial addition of the reward at -60 chance that spawns a 7 x 7 platform of cursed earth and changes the time to night.
-
 ### chancecubes:Raining_Potions
 * v2.0.0: Initial addition of the reward at 0 chance that spawns potions in cool displays.
 * v2.0.1: Reward switched from a regular Chance cubes reward to a Giant Chance Cubes reward.
@@ -687,24 +634,6 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Fluid_Tower
 * v2.1.3: Initial addition of the reward for the Giant Chance cube that spawns a pillar of various fluids.
 * v2.3.4: Removed and replaced with fluid sphere rewards
-
-### ThermalExpansion:florbs 
-* v2.1.3: Initial addition of the reward at 60 chance that gives the players random florbs.
-
-### ThermalExpansion:flui-vac
-* v2.1.3: Initial addition of the reward at 60 chance that gives the player a flui-vac.
-
-### ThermalExpansion:Flux_Chill&Ignite
-* v2.1.3: Initial addition of the reward at 30 chance that gives the player a named igniter and chiller.
-
-### ThermalExpansion:Tuberous_Capacitor
-* v2.1.3: Initial addition of the reward at 25 chance that gives the player a Tuberous Capacitor.
-
-### ThermalFoundation:Grind_Gears
-* v2.1.3: Initial addition of the reward at 10 chance that gives the player a Tuberous Capacitor.
-
-### ThermalFoundation:fishing
-* v2.1.3: Initial addition of the reward at 5 chance that gives the player lots of fishing rods!
 
 ### chancecubes:Item_Rename
 * v2.1.3: Initial addition of the reward at -35 chance that renames random items from the players inventory.
@@ -769,21 +698,6 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Mixed_Fluid_Sphere
 * v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a glass sphere full of a random liquids.
 
-### extrautils2:Watering_Can
-* v3.0.1: Initial addition of the reward at 30 chance for a modhook with ExtraUtils 2 that gives the player a watering can.
-
-### extrautils2:Water_Drum
-* v3.0.1: Replacement of original ExtraUtilities:Bedrockium_Drum reward
-
-### extrautils2:Golden_Bag
-* v3.0.1: Replacement of original ExtraUtilities:Golden_Bag reward
-
-### extrautils2:Ender_Lilly
-* v3.0.1: Replacement of original ExtraUtilities:Ender_Lillyreward
-
-### extrautils2:Compressed_Cobble
-* v3.0.1: Replacement of original ExtraUtilities:Compressed_Cobble
-
 ### chancecubes:Invizible_Silverfish
 * v3.0.1: Initial addition of the reward at 0 chance that flips a coin and depending on the users guess, will give an item or spawn TNT.
 
@@ -836,3 +750,116 @@ Updated to Chance Cubes version 3.2.3
 ### chancecubes:Traveller
 * v3.2.1: Initial addition of the reward at 15 chance that spawns a chest out in the world with random items inside and gives the player the coordinates to the chest.
 * v3.2.3: Minimum and maximum distance away from player that the chest spawns is lowered by 800 blocks
+
+### chancecubes:Woodland_Mansion
+* v3.2.4: Initial addition of the reward for the Giant Chance Cube that spawns in a Woodland Mansion.
+
+### chancecubes:Sphere_Snake
+* v3.2.4: Initial addition of the reward for the Giant Chance Cube that spawns in blocks that randomly grow and snake around for a short period of time.
+
+### chancecubes:Random_Explosion
+* v3.2.4: Initial addition of the reward for the Giant Chance Cube that builds up suspense with lava pops and explosion effects and sounds before finally exploding with a random effect.
+
+### chancecubes:Beacon_Arena
+* v3.2.4: Initial addition of the reward for the Giant Chance Cube that builds a large circular arena with 4 small beacons and 1 large beacon in the middle. The arena floor is made up of random blocks.
+
+### chancecubes:WorldInfection
+* v3.2.4: Initial addition of the reward for the Giant Chance Cube that infects nearby blocks and changes them into another block and then infects adjacent blocks and expands outwards.
+
+### chancecubes:Block_Thrower
+* v3.2.4: Initial addition of the reward for the Giant Chance Cube that slowly levitates more and morefl blocks in a square radius from the block and then after a certain amount of time explodes the blocks and drops a random surprise.
+
+
+# Default Modded Rewards
+
+## ExtraUtils
+### ExtraUtilities:unstableingot
+* v1.2.1: Initial addition of the reward at -100 chance that places an unstable ingot in the player's inventory.
+* v3.0.1 (1.12.2): Removed due to not being in the mod.
+
+### ExtraUtilities:Pink_Generator
+* v1.2.1: Initial addition of the reward at 30 chance that gives the player a x64 Pink generator named Useless Generator.
+* v1.6.1: Chance value changed from 30 to 80.
+
+### ExtraUtilities:Broken_Watering_Can
+* v1.2.1: Initial addition of the reward at 15 chance that gives the player a broken watering can.
+* v2.0.0: Chance value changed from 15 to 30.
+* v3.0.1 (1.12.2): Removed due to no longer being in the mod.
+
+### ExtraUtilities:Bedrockium_Drum
+* v1.2.1: Initial addition of the reward at 65 chance that gives the player a bedrockium drum.
+* v2.0.0: Chance value changed from 65 to 80.
+* v2.0.0: Drum is now filled with water.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Water_Drum.
+
+### ExtraUtilities:Golden_Bag
+* v1.2.1: Initial addition of the reward at 90 chance that gives the player a golden bag of holding.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Golden_Bag.
+
+### ExtraUtilities:Ender_Lilly
+* v1.2.1: Initial addition of the reward at 45 chance that gives the player 3 enderlilies.
+* v2.0.0: Chance value changed from 45 to 65.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Ender_Lilly.
+
+### ExtraUtilities:Ender_Flux_Crystal
+* v1.2.1: Initial addition of the reward at 80 chance that gives the player 10 Ender Flux Crystals.
+* v3.0.1 (1.12.2): Removed due to no longer being in the mod.
+
+### ExtraUtilities:Deep_Dark
+* v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Deep Dark.
+* v1.3.6: Removed the reward for just being bad and unbalanced.
+
+### ExtraUtilities:Last_Millenium
+* v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Last Millenium.
+* v1.3.6: Removed the reward for just being bad and unbalanced.
+
+### ExtraUtilities:Compressed_Cobble
+* v1.2.1: Initial addition of the reward at 20 chance that gives the player 4 sextuple compressed cobblestone.
+* v2.0.0: Chance value changed from 20 to 45.
+* v3.0.1 (1.12.2): Replaced with extrautils2:Compressed_Cobble.
+
+### ExtraUtilities:Spikes
+* v1.2.1: Initial addition of the reward at -40 chance that places iron spikes above and below the player.
+* v1.6.1: Spikes now surround and trap the player
+* v3.0.1 (1.12.2): Replaced with extrautils2:Spikes.
+
+### ExtraUtilities:Cursed
+* v2.0.0: Initial addition of the reward at -60 chance that spawns a 7 x 7 platform of cursed earth and changes the time to night.
+
+### extrautils2:Watering_Can
+* v3.0.1: Initial addition of the reward at 30 chance for a modhook with ExtraUtils 2 that gives the player a watering can.
+
+### extrautils2:Water_Drum
+* v3.0.1: Replacement of original ExtraUtilities:Bedrockium_Drum reward
+
+### extrautils2:Golden_Bag
+* v3.0.1: Replacement of original ExtraUtilities:Golden_Bag reward
+
+### extrautils2:Ender_Lilly
+* v3.0.1: Replacement of original ExtraUtilities:Ender_Lillyreward
+
+### extrautils2:Compressed_Cobble
+* v3.0.1: Replacement of original ExtraUtilities:Compressed_Cobble
+
+## Thermal Expansion
+
+### ThermalExpansion:florbs 
+* v2.1.3: Initial addition of the reward at 60 chance that gives the players random florbs.
+
+### ThermalExpansion:flui-vac
+* v2.1.3: Initial addition of the reward at 60 chance that gives the player a flui-vac.
+
+### ThermalExpansion:Flux_Chill&Ignite
+* v2.1.3: Initial addition of the reward at 30 chance that gives the player a named igniter and chiller.
+
+### ThermalExpansion:Tuberous_Capacitor
+* v2.1.3: Initial addition of the reward at 25 chance that gives the player a Tuberous Capacitor.
+
+## Thermal Foundation
+### ThermalFoundation:Grind_Gears
+* v2.1.3: Initial addition of the reward at 10 chance that gives the player a Tuberous Capacitor.
+
+### ThermalFoundation:fishing
+* v2.1.3: Initial addition of the reward at 5 chance that gives the player lots of fishing rods!
+
+
