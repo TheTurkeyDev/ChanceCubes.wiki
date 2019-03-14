@@ -2,16 +2,14 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 
 # Fields:
 
-### Required Fields:
-* xOffSset - Type: Integer - the offset in the x direction from the location of the Chance Cube/Player for the block to be placed
-* yOffSset - Type: Integer - the offset in the y direction from the location of the Chance Cube/Player for the block to be placed
-* zOffSset - Type: Integer - the offset in the z direction from the location of the Chance Cube/Player for the block to be placed
-* block - Type: String - Formated mod:blockName:metadata(optional)
-* falling - Type: Boolean - True makes the block spawn slightly overhead and fall into position. False will spawn the block in normally where it is set to.
-
-### Optional Fields:
-* delay - Type: Integer - The delay for the block to wait after the Chance Cube is broken before spawning in.
-* relativeToPlayer - Type: Boolean - True makes the block spawn with the offset's based on the players position and not the Chance Cube. False does the opposite.
+* xOffSset - Type: Integer - Default: 0 - the offset in the x direction from the location of the Chance Cube/Player for the block to be placed
+* yOffSset - Type: Integer - Default: 0 - the offset in the y direction from the location of the Chance Cube/Player for the block to be placed
+* zOffSset - Type: Integer - Default: 0 - the offset in the z direction from the location of the Chance Cube/Player for the block to be placed
+* block - Type: String - Default: minecraft:dirt - Formatted mod:blockName:metadata(optional)
+* falling - Type: Boolean - Default: false - True makes the block spawn slightly overhead and fall into position. False will spawn the block in normally where it is set to.
+* delay - Type: Integer - Default: 0 - The delay for the block to wait after the Chance Cube is broken before spawning in.
+* relativeToPlayer - Type: Boolean - Default: false - True makes the block spawn with the offset's based on the players position and not the Chance Cube. False does the opposite.
+* removeUnbreakableBlocks - Type: Boolean - Default: false - Setting to true makes the reward place this block no matter what already exists in the current world location. False will not replace the block if the current block in the world is unbreakable or is marked as non replaceable.
 
 ## Example:
 ![Failed to load image: Block-Example.png](images/Block-Example.png)
