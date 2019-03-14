@@ -1,4 +1,4 @@
-Updated to Chance Cubes version 3.2.3
+Updated to Chance Cubes version 4.0.0
 
 # Default Vanilla Rewards
 ### chancecubes:RedstoneDiamond
@@ -35,7 +35,7 @@ Updated to Chance Cubes version 3.2.3
 * v0.1: Chance value changed from 0 to -30.
 * v1.4.1: Chance value changed from -30 to -25.
 * v2.0.0: Chance value changed from -25 to -15.
-* v4.0.0: Reward is now a given poison 2 status effect that for all players in a 30 block radius from the cube
+* v4.0.0: Reward is now a given poison 2 status effect for all players in a 30 block radius from the cube
 
 ### chancecubes:Chat_Message
 * v0.1: Added the first chat message reward that says "You have escaped the wrath of the Chance Cubes.........", "For now...."
