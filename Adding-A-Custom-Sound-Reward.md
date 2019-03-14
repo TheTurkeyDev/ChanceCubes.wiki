@@ -1,20 +1,29 @@
 Before you add a sound reward, you need to have the basic reward setup. If you have not done that already, you need to head [here](Creating-a-Custom-Reward) to set up the base for the reward.
 
 # Fields:
-
-### Required Fields:
-* sound- Type: String- The name of the sound to play
-
-### Optional Fields:
-* delay - Type: Integer - The delay for the sound to wait after the Chance Cube is broken before being played.
-* serverWide - Type: Boolean - If the sound should be played to all players on the server.
-* range - Type: Integer - Range that all players that are with in will receive the sound (if not server wide).
-* volume (Available in versions 2.1.3 and up) - Type: Float (0.0 to 1.0)- The volume of the sound to be played at (default:1)
-* pitch (Available in versions 2.1.3 and up) - Type: Float (0.0 to 1.0)- The pitch of the sound to be played at (default:1)
-* playAtPlayersLocation (Available in versions 2.1.3 and up) - Type: Boolean - If the sound should be played at the player's location and not the block.
+| Field Name            |   Type  | Default |Field Description|
+|-----------------------|---------|---------|-----------------|
+| sound                 | String  |         | The name of the sound to play  |
+| delay                 | Integer | 0       | The delay for the sound to wait after the Chance Cube is broken before being played  |
+| serverWide            | Boolean | False   | If the sound should be played to all players on the server  |
+| range                 | Integer | 16      | Range that all players that are with in will receive the sound (if not server wide)  |
+| volume                | Float   | 1.0     | The volume of the sound to be played at. Range 0.0 to 1.0  |
+| pitch                 | Float   | 1.0     | The pitch of the sound to be played at. Range 0.0 to 1.0  |
+| playAtPlayersLocation | Boolean | False   | If the sound should be played at the player's location and not the block  |
 
 ## Example:
-![Failed to load image: Sound-Example.png](images/Sound-Example.png)
+```
+{
+	"Sound_Reward": 
+	{
+		"chance": 0,
+		"Sound":
+		[
+			{"sound":"entity.tnt.primed", "volume":1.0, "pitch":1.0, "playAtPlayersLocation":true, "serverWide": false, "range":25, "delay": 5}
+		]
+	}
+}
+```
 
 # Config Tutorial:
 
