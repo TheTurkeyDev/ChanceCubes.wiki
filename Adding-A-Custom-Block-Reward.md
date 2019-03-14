@@ -12,7 +12,16 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 * removeUnbreakableBlocks - Type: Boolean - Default: false - Setting to true makes the reward place this block no matter what already exists in the current world location. False will not replace the block if the current block in the world is unbreakable or is marked as non replaceable.
 
 ## Example:
-![Failed to load image: Block-Example.png](images/Block-Example.png)
+`{
+	"Block_Reward": 
+	{
+		"chance": 0,
+		"Block":
+		[
+			{"xOffSet":-1, "yOffSet":"%%RND(1,5)%%", "zOffSet":"%%RND(3)%%", "block":"%%RND[minecraft:dirt, minecraft:stone, minecraft:sand]%%", "falling":false, "delay":1, "relativeToPlayer":true, "removeUnbreakableBlocks":false}
+		]
+	}
+}`
 
 # Config Tutorial:
 
