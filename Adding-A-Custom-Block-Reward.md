@@ -20,7 +20,7 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 		"chance": 0,
 		"Block":
 		[
-			{"xOffSet":-1, "yOffSet":"%%RND(1,5)%%", "zOffSet":"%%RND(3)%%", "block":"%%RND[minecraft:dirt, minecraft:stone, minecraft:sand]%%", "falling":false, "delay":1, "relativeToPlayer":true, "removeUnbreakableBlocks":false}
+			{"xOffSet":-1, "yOffSet":"%%RND(1,5)%%", "zOffSet":"%%RND(3)%%", "block":"%%[minecraft:dirt, minecraft:stone, minecraft:sand]%%", "falling":false, "delay":1, "relativeToPlayer":true, "removeUnbreakableBlocks":false}
 
 		]
 	}
