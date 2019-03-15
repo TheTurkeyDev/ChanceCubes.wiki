@@ -19,6 +19,7 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Adding A Custom Schematic Reward](Adding-A-Custom-Schematic-Reward)
 * [Adding A Custom Chest Reward](Adding-A-Custom-Chest-Reward)
 * [Adding A Custom Particle Reward](Adding-A-Custom-Particle-Reward)
+* [Adding A Custom Status Effect Reward](Adding-a-Custom-Status-Effect-Reward)
 
 
 # In-Game Items, Blocks, and Features.
