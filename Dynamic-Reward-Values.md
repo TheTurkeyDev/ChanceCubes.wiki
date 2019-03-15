@@ -12,13 +12,13 @@ Without Dynamic Value:
 `"delay":1`
 
 With Dynamic Integer Value and only upper bound:
-`"delay":"%%RND(5)%%" //Will produce a number from 0 - 4
+`"delay":"%%RND(5)%%" //Will produce a number from 0 - 4`
 
 With Dynamic Integer Value and both upper and lower bound:
-`"delay":"%%RND(1,5)%%" //Will produce a number from 1 - 4
+`"delay":"%%RND(1,5)%%" //Will produce a number from 1 - 4`
 
 With Dynamic Float Value and only upper bound:
-`"pitch":"%%RND(5.5)%%" //Will produce a number from 0.0 - 5.4999...
+`"pitch":"%%RND(5.5)%%" //Will produce a number from 0.0 - 5.4999...`
 
 With Dynamic Float Value and both upper and lower bound:
-`"delay":"%%RND(1,5.5)%%" //Will produce a number from 1 - 5.499...
+`"delay":"%%RND(1,5.5)%%" //Will produce a number from 1 - 5.499...`
