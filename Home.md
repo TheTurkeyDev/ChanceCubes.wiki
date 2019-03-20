@@ -43,4 +43,4 @@ Please note, if you are familiar with how the JSON file format works, you are be
 
 
 # Mod History:
-* Curious as to how the mod has advanced and progressed? Look [here](Chance-Cubes-Rewards-Evolution) to see the rewards history! 
+* [Reward List with descriptions and updates](Chance-Cubes-Rewards-Evolution)
