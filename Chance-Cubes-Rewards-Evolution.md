@@ -168,7 +168,7 @@ Updated to Chance Cubes version 4.0.0
 * v0.1: Initial addition of the reward at -15 chance that makes it rain in the world.
 * v1.4.1: Chance value changed from -5 to 0.
 * v2.0.0: Chance value changed from 0 to -5.
-* v2.0.0: Reward also changes the time to day.
+* v2.0.0: Reward also changes the time to night.
 
 ### chancecubes:Divine
 * v0.1: Initial addition of the reward at 90 chance that drops a diamond sword with 2 durability and sharpness 10, unbreaking 10.
