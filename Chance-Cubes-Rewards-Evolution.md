@@ -170,11 +170,12 @@ Updated to Chance Cubes version 4.0.0
 * v2.0.0: Chance value changed from 0 to -5.
 * v2.0.0: Reward also changes the time to night.
 
-### chancecubes:Divine
+### chancecubes:Divine_Sword
 * v0.1: Initial addition of the reward at 90 chance that drops a diamond sword with 2 durability and sharpness 10, unbreaking 10.
 * v1.0.1: Sword is now named "The Divine Sword".
 * v1.4.1: Chance value changed from 90 to 100.
 * v2.0.0: Chance value changed from 100 to 85.
+* v4.0.0: Renamed from "chancecubes:Divine" to "chancecubes:Divine_Sword"
 
 ### chancecubes:Anvil_Rain
 * v0.1: Initial addition of the reward at -90 chance that drops anvils from the sky.
@@ -818,7 +819,19 @@ Updated to Chance Cubes version 4.0.0
 * v4.0.0: Initial addition of the reward at -10 chance that spawns lingering potions and makes a ring around the player.
 
 ### chancecubes:Mob_Abilities_Effects
-* v4.0.0: Initial addition of the reward at -15 chance that spawns a random mob with a random special effect
+* v4.0.0: Initial addition of the reward at -15 chance that spawns a random mob with a random special effect\
+
+### chancecubes:Divine_Helmet
+* v4.0.0: Initial addition of the reward at 95 chance that drops a diamond helmet with 2 durability, protection 10, unbreaking 10 and aqua affinity 10.
+
+### chancecubes:Divine_Chestplate
+* v4.0.0: Initial addition of the reward at 95 chance that drops a diamond chestplate with 2 durability, blast protection 10, thorns 10, and unbreaking 10.
+
+### chancecubes:Divine_Leggings
+* v4.0.0: Initial addition of the reward at 95 chance that drops diamond leggings with 2 durability, projectile protection 10, and unbreaking 10.
+
+### chancecubes:Divine_Boots
+* v4.0.0: Initial addition of the reward at 95 chance that drops diamond boots with 2 durability, fire protection 10, unbreaking 10, feather falling 10, and depth strider 10.
 
 # Default Modded Rewards
 
