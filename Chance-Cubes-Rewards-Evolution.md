@@ -83,80 +83,112 @@ Updated to Chance Cubes version 4.0.0
   * v1.0.0: Disabled the reward due to particle rewards not showing the particles.
 
 ### chancecubes:wool
-* v0.1: Initial addition of the reward at 15 chance that spawns 16 of every color wool block!
-* v1.4.1: Decrease from 16 blocks to 4 blocks per.
+* Description: The reward spawns 16 of every color wool block.
+* History
+  * v0.1: Initial addition of the reward at 15 chance
+  * v1.4.1: Decrease from 16 blocks to 4 blocks per.
 
 ### chancecubes:Beacon
-* v0.1: Initial addition of the reward at 100 chance that drops a beacon!
-* v2.0.0: Chance value changed from 100 to 90.
+* Description: The reward spawns a falling beacon block.
+* History
+  * v0.1: Initial addition of the reward at 100 chance
+  * v2.0.0: Chance value changed from 100 to 90.
 
 ### chancecubes:Cake
 * Reference to the game portal
-* v0.1: Initial addition of the reward at 30 chance that drops a cake and asks "But it is a lie?".
-* v1.0.2: Chance value changed from 30 to 45.
-* v1.4.1: Chance value changed from 45 to 80.
-* v2.0.0: Chance value changed from 80 to 20.
-* v2.1.3: Reward now places a cake and has a 10% chance to turn into a Creeper when ate.
+* Description: The reward spawns a cake and asks "But it is a lie?" and has a 10% chance to turn into a Creeper when the player eats it.
+* History
+  * v0.1: Initial addition of the reward at 30 chance that places a cake and asks "But it is a lie?".
+  * v1.0.2: Chance value changed from 30 to 45.
+  * v1.4.1: Chance value changed from 45 to 80.
+  * v2.0.0: Chance value changed from 80 to 20.
+  * v2.1.3: Reward now places a cake and has a 10% chance to turn into a Creeper when ate.
 
 ### chancecubes:Enchanting
-* v0.1: Initial addition of the reward at 80 chance that drops a enchantment table!
-* v1.4.1: Chance value changed from 80 to 95.
-* v2.0.0: Chance value changed from 95 to 80.
+* Description: The reward drops a enchantment table.
+* History
+  * v0.1: Initial addition of the reward at 80 chance
+  * v1.4.1: Chance value changed from 80 to 95.
+  * v2.0.0: Chance value changed from 95 to 80.
 
 ### chancecubes:BookShelves
-* v0.1: Initial addition of the reward at 80 chance that drops 64 book shelves.
-* v1.3.3 Reduced the number of book shelves from 64 to 8
-* v1.4.1: Chance value changed from 80 to 50.
-* v2.0.0: Chance value changed from 50 to 60.
+* Description: The reward drops 64 book shelves.
+* History
+  * v0.1: Initial addition of the reward at 80 chance
+  * v1.3.3 Reduced the number of book shelves from 64 to 8
+  * v1.4.1: Chance value changed from 80 to 50.
+  * v2.0.0: Chance value changed from 50 to 60.
 
 ### chancecubes:OresGolore
-* v0.1: Initial addition of the reward at 65 chance that drops 1 of each vanilla processed ore.
-* v2.0.0: Chance value changed from 65 to 50.
+* Description: The reward drops 1 of each vanilla processed ore.
+* History
+  * v0.1: Initial addition of the reward at 65 chance.
+  * v2.0.0: Chance value changed from 65 to 50.
 
 ### chancecubes:Roosevelt's_Stick
 * Reference to President Roosevelt's foreign policy: "speak softly, and carry a big stick."
-* v0.1: Initial addition of the reward at 60 chance that drops a stick with sharpness 5 that is named "A Big Stick".
-* v1.4.1: Chance value changed from 60 to 90.
-* v2.0.0: Chance value changed from 90 to 70
+* Description: The reward drops a stick with sharpness 5 that is named "A Big Stick".
+* History
+  * v0.1: Initial addition of the reward at 60 chance
+  * v1.4.1: Chance value changed from 60 to 90.
+  * v2.0.0: Chance value changed from 90 to 70
 
 ### chancecubes:Half_Fishingrod
-* v0.1: Initial addition of the reward at -10 chance that drops 1, half-used, fishing rod.
-* v1.4.1: Chance value changed from -10 to 5.
+* Description: The reward drops 1, half-used, fishing rod.
+* History
+  * v0.1: Initial addition of the reward at -10 chance
+  * v1.4.1: Chance value changed from -10 to 5.
 
 ### chancecubes:Notch
 * Reference to the creator of Minecraft, Notch.
-* v0.1: Initial addition of the reward at 100 chance that drops 1 golden apple named "Notch".
-* v2.0.0: Chance value changed from 100 to 70.
+* Description: The reward drops 1 golden apple named "Notch"
+* History
+  * v0.1: Initial addition of the reward at 100 chance
+  * v2.0.0: Chance value changed from 100 to 70.
 
 ### chancecubes:Nether_Star
-* v0.1: Initial addition of the reward at 100 chance that drops 1 nether star named "North Star".
+* Description: The reward drops 1 nether star named "North Star"
+* History
+ * v0.1: Initial addition of the reward at 100 chance
 
 ### chancecubes:Have_Another
-* v0.1: Initial addition of the reward at 0 chance that drops another Chance Cube.
-* v1.1.1: Now gives the player 3 Chance Cubes.
-* v1.4.3: Reward message changed to "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
+* Description: The reward drops another 3 Chance Cubes with the message "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
+* History
+  * v0.1: Initial addition of the reward at 0 chance that drops another Chance Cube.
+  * v1.1.1: Now gives the player 3 Chance Cubes.
+  * v1.4.3: Reward message changed to "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
 
 ### chancecubes:Icsahedron
-* v0.1: Initial addition of the reward at 21 chance that drops another Chance Icosahedron.
-* v1.0.2: Chance value changed from 21 to 0.
+* Description: The reward drops a Chance Icosahedron.
+* History
+  * v0.1: Initial addition of the reward at 21 chance
+  * v1.0.2: Chance value changed from 21 to 0.
 
 ### chancecubes:Saplings
-* v0.1: Initial addition of the reward at 10 chance that drops 16 of each sapling.
-* v1.4.1: Chance value changed from 10 to 35.
-* v1.6.1: Added the message "Seems you have purchesed the saplings DLC".
+* Description: The reward drops 16 of each sapling with the message "Seems you have purchesed the saplings DLC".
+* History
+  * v0.1: Initial addition of the reward at 10 chance that drops 16 of each sapling.
+  * v1.4.1: Chance value changed from 10 to 35.
+  * v1.6.1: Added the message "Seems you have purchesed the saplings DLC".
 
 ### chancecubes:Farmer
-* v0.1: Initial addition of the reward at 35 chance that says "Time to Farm" and drops and iron hoe, a bucket, and 16 wheat seeds.
+* Description: The reward drops an iron hoe, a bucket, and 16 wheat seeds with the message "Time to Farm".
+* History
+  * v0.1: Initial addition of the reward at 35 chance 
 
 ### chancecubes:Rancher
-* v0.1: Initial addition of the reward at 55 chance that drops 32 fences, a cow, chicken, and pig spawn egg.
-* v1.4.1: Chance value changed from 55 to 60.
+* Description: The reward drops 32 fences, a cow, chicken, and pig spawn egg.
+* History
+  * v0.1: Initial addition of the reward at 55 chance
+  * v1.4.1: Chance value changed from 55 to 60.
 
 ### chancecubes:Fighter
-* v0.1: Initial addition of the reward at 21 chance that says "SPARTAAA!!!" and drops an iron sword, plus iron armor.
-* v1.0.2: Chance value changed from 21 to 20.
-* v1.4.1: Chance value changed from 20 to 30.
-* v2.0.0: Chance value changed from 30 to 25.
+* Description: The reward drops an iron sword, plus iron armor and says "SPARTAAA!!!" in chat.
+* History
+  * v0.1: Initial addition of the reward at 21 chance
+  * v1.0.2: Chance value changed from 21 to 20.
+  * v1.4.1: Chance value changed from 20 to 30.
+  * v2.0.0: Chance value changed from 30 to 25.
 
 ### chancecubes:Explorer
 * v0.1: Initial addition of the reward at 21 chance that says "Lets go on a journey!" and drops a compass, clock, 64 torches and an iron pickaxe.
