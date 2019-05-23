@@ -9,14 +9,14 @@ Updated to Chance Cubes version 4.0.0
 * v1.4.1: Chance value changed from 10 to 50.
 * v2.0.0: Chance value changed from 50 to 10.
 
-### chancecubes:Creeper
+~~ ### chancecubes:Creeper ~~
 * v0.1: The second of the first three Chance Cube rewards and it spawns a creeper.
 * v0.1: Renamed from "Test Reward 2" to "chancecubes:Creeper".
 * v0.1: Chance value changed from 0 to -10.
 * v1.4.1: Chance value changed from -10 to -20.
 * v1.6.1: Disabled the reward due it being simplistic and boring.
 
-### chancecubes:RedstoneZombie
+~~ ### chancecubes:RedstoneZombie ~~
 * v0.1: The third of the first three Chance Cube rewards and it spawns a zombie and a piece of redstone.
 * v0.1: Renamed from "Test Reward 3" to "chancecubes:RedstoneZombie".
 * v0.1: Chance value changed from 50 to 100
@@ -41,7 +41,7 @@ Updated to Chance Cubes version 4.0.0
 * v0.1: Added the first chat message reward that says "You have escaped the wrath of the Chance Cubes.........", "For now...."
 * v4.0.0: Renamed from "chancecubes:ChatMessage" to "chancecubes:Chat_Message"
 
-### chancecubes:Command
+~~ ### chancecubes:Command ~~
 * v0.1: Added the first command reward that executes "/give %player minecraft:painting 1 0 {display:{Name:\"Wylds Bestest friend\",Lore:[\"You know you love me, \"]}}"
 * v0.1: Disabled as it was only a test.
 
@@ -58,7 +58,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.1.0: changed reward name from "chancecubes:5 Prongs" to "chancecubes:5_Prongs"
 * v1.4.1: Chance value changed from 30 to -10.
 
-### chancecubes:Particles
+~~ ### chancecubes:Particles ~~
 * v0.1: First take at adding particle rewards. This reward spawns in a lot of smoke.
 * v1.0.0: Disabled the reward due to particle rewards not showing the particles.
 
@@ -158,7 +158,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.6.2: Chance value changed from -65 to -35.
 * v2.0.0: Chance value changed from -35 to -25.
 
-### chancecubes:Insta-Damage
+~~ ### chancecubes:Insta-Damage ~~
 * v0.1: Initial addition of the reward at -50 chance that spawns a few insta-damage potions.
 * v1.4.1: Chance value changed from -50 to -25.
 * v2.0.0: Chance value changed from -25 to -15.
@@ -213,7 +213,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.4.1: Chance value changed from -15 to -45.
 * v2.0.0: Enderman no longer despawn/ get removed.
 
-### chancecubes:House
+~~ ### chancecubes:House ~~
 * v0.1: Initial addition of the reward at 75 chance that spawns a house from a schematic file.
 * v0.1: Disabled the reward due to hard coded schematic rewards not working.
 
@@ -243,7 +243,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.4.1: Chance value changed from 0 to -50.
 * v2.0.0: Chance value changed from -50 to -5.
 
-### chancecubes:Blindness_Fight
+~~ ### chancecubes:Blindness_Fight ~~
 * v0.1: Initial addition of the reward at 0 chance that blinds the player then spawns in skeletons.
 * v1.0.0: Chance value changed from 0 to -10.
 * v1.1.0: Blocks around the cube are now removed for the skeletons.
@@ -347,10 +347,11 @@ Updated to Chance Cubes version 4.0.0
 * v1.4.1: Chance value changed from 50 to 45.
 * v2.0.0: Chance value changed from 45 to 25.
 
-### chancecubes:Frozen
+~~ ### chancecubes:Frozen ~~
 * Reference to the movie Frozen
 * v1.0.0: Initial addition of the reward at -5 chance that Spawns 2 blocks of ice where the player is standing
 * v1.3.6: Removed.
+* v4.0.0: reworked and implemented as chancecubes:Ice_Cold
 
 ### chancecubes:You_saw_nothing
 * v1.0.0: Initial addition of the reward at 0 chance that says "You didn't see anything......".
@@ -471,7 +472,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.5.1: Chance value changed from 100 to 99.
 * v2.0.0: Chance value changed from 99 to 100.
 
-### chancecubes:Inventory_ Chest
+~~ ### chancecubes:Inventory_Chest ~~
 * v1.3.6: Initial addition of the reward at -50 chance that puts the players inventory into a chest surrounded by obsidian.
 * v1.4.1: Chance value changed from -50 to -95.
 * v2.0.0: Chance value changed from -95 to -70.
@@ -501,7 +502,7 @@ Updated to Chance Cubes version 4.0.0
 * v2.1.0: Fills the player's inventory with dead bushes after dropping all of the items.
 * v4.0.0: Chance value changed from -65 to -55.
 
-### chancecubes:Copy_Cat_Zombie
+~~ ### chancecubes:Copy_Cat_Zombie ~~
 * v1.4.3: Initial addition of the reward at -90 chance that spawns in a zombie with a weapon and armor all stolen from the player's inventory.
 * v1.6.1: Chance value changed from -90 to -25
 * v2.0.2: Reward was disabled due to bad mod interactions.
@@ -510,7 +511,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.4.4: Initial addition of the reward at -75 chance that spawns in an invisible ghast.
 * v2.0.0: Chance value changed from -75 to -80.
 
-### chancecubes:Nether_Portal_Build
+~~ ### chancecubes:Nether_Portal_Build ~~
 * v1.4.4: Initial addition of the reward at 90 chance that constructs a nether portal with falling blocks.
 * v1.6.1: Removed due to being unbalanced and unneeded.
 
@@ -605,7 +606,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.6.2: Initial addition of the reward at 0 chance that gives the player a book with a random meme.
 * v4.0.0: Renamed from "chancecubes:Book_Of_Memes" to "chancecubes:Book_of_Memes"
 
-### chancecubes:Remove_Useful_Stuff
+~~ ### chancecubes:Remove_Useful_Stuff ~~
 * v1.6.2: Initial addition of the reward at -20 chance that removes useful things like torches, slabs, chests, ect. or places a bunch of torches.
 * v2.0.0: Chance value changed from -20 to -55.
 * v2.3.4: Removed due to being a weird reward and buggy/ not reliable.
@@ -731,7 +732,7 @@ Updated to Chance Cubes version 4.0.0
 ### chancecubes:Skeleton_Bats
 * v3.1.0: Initial addition of the reward at -50 chance that spawns a skeletons riding bats.
 
-### chancecubes:Death_Skeleton
+~~ ### chancecubes:Death_Skeleton ~~
 * v3.1.0: Initial addition of the reward at -60 chance that spawns a buffed wither skeleton with the name Death.
 * v3.2.3: Removed due to issues with the reward.
 
@@ -836,7 +837,7 @@ Updated to Chance Cubes version 4.0.0
 # Default Modded Rewards
 
 ## ExtraUtils
-### ExtraUtilities:unstableingot
+~~ ### ExtraUtilities:unstableingot ~~
 * v1.2.1: Initial addition of the reward at -100 chance that places an unstable ingot in the player's inventory.
 * v3.0.1 (1.12.2): Removed due to not being in the mod.
 
@@ -844,44 +845,44 @@ Updated to Chance Cubes version 4.0.0
 * v1.2.1: Initial addition of the reward at 30 chance that gives the player a x64 Pink generator named Useless Generator.
 * v1.6.1: Chance value changed from 30 to 80.
 
-### ExtraUtilities:Broken_Watering_Can
+~~ ### ExtraUtilities:Broken_Watering_Can ~~
 * v1.2.1: Initial addition of the reward at 15 chance that gives the player a broken watering can.
 * v2.0.0: Chance value changed from 15 to 30.
 * v3.0.1 (1.12.2): Removed due to no longer being in the mod.
 
-### ExtraUtilities:Bedrockium_Drum
+~~ ### ExtraUtilities:Bedrockium_Drum ~~
 * v1.2.1: Initial addition of the reward at 65 chance that gives the player a bedrockium drum.
 * v2.0.0: Chance value changed from 65 to 80.
 * v2.0.0: Drum is now filled with water.
 * v3.0.1 (1.12.2): Replaced with extrautils2:Water_Drum.
 
-### ExtraUtilities:Golden_Bag
+~~ ### ExtraUtilities:Golden_Bag ~~
 * v1.2.1: Initial addition of the reward at 90 chance that gives the player a golden bag of holding.
 * v3.0.1 (1.12.2): Replaced with extrautils2:Golden_Bag.
 
-### ExtraUtilities:Ender_Lilly
+~~ ### ExtraUtilities:Ender_Lilly ~~
 * v1.2.1: Initial addition of the reward at 45 chance that gives the player 3 enderlilies.
 * v2.0.0: Chance value changed from 45 to 65.
 * v3.0.1 (1.12.2): Replaced with extrautils2:Ender_Lilly.
 
-### ExtraUtilities:Ender_Flux_Crystal
+~~ ### ExtraUtilities:Ender_Flux_Crystal ~~
 * v1.2.1: Initial addition of the reward at 80 chance that gives the player 10 Ender Flux Crystals.
 * v3.0.1 (1.12.2): Removed due to no longer being in the mod.
 
-### ExtraUtilities:Deep_Dark
+~~ ### ExtraUtilities:Deep_Dark ~~
 * v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Deep Dark.
 * v1.3.6: Removed the reward for just being bad and unbalanced.
 
-### ExtraUtilities:Last_Millenium
+~~ ### ExtraUtilities:Last_Millenium ~~
 * v1.2.1: Initial addition of the reward at 95 chance that gives the player a portal to the Last Millenium.
 * v1.3.6: Removed the reward for just being bad and unbalanced.
 
-### ExtraUtilities:Compressed_Cobble
+~~ ### ExtraUtilities:Compressed_Cobble ~~
 * v1.2.1: Initial addition of the reward at 20 chance that gives the player 4 sextuple compressed cobblestone.
 * v2.0.0: Chance value changed from 20 to 45.
 * v3.0.1 (1.12.2): Replaced with extrautils2:Compressed_Cobble.
 
-### ExtraUtilities:Spikes
+~~ ### ExtraUtilities:Spikes ~~
 * v1.2.1: Initial addition of the reward at -40 chance that places iron spikes above and below the player.
 * v1.6.1: Spikes now surround and trap the player
 * v3.0.1 (1.12.2): Replaced with extrautils2:Spikes.
