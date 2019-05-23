@@ -149,7 +149,7 @@ Updated to Chance Cubes version 4.0.0
 ### chancecubes:Nether_Star
 * Description: The reward drops 1 nether star named "North Star"
 * History
- * v0.1: Initial addition of the reward at 100 chance
+  * v0.1: Initial addition of the reward at 100 chance
 
 ### chancecubes:Have_Another
 * Description: The reward drops another 3 Chance Cubes with the message "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
