@@ -1,5 +1,8 @@
 Welcome to the ChanceCubes wiki!
 
+# Rewards:
+* [Reward List with descriptions and updates and more!](Chance-Cubes-Rewards-Evolution)
+
 # Creating Custom Rewards
 Please note, if you are familiar with how the JSON file format works, you are better off referencing the sample custom reward file and looking at each rewards required and optional tags then you are actually reading everything i have written. If you are not familiar with the JSON file format, however, feel free to read what i have written as i have done my best job trying to explain how you can create your own custom reward
 
@@ -44,7 +47,3 @@ Please note, if you are familiar with how the JSON file format works, you are be
 
 # For Mod Developers:
 * IMC Support for blacklisting blocks from being removed by Chance Cubes. Simply send an IMC message with the name "add-nonreplaceable" and provide the item stack of the block you would like to be black listed!
-
-
-# Mod History:
-* [Reward List with descriptions and updates](Chance-Cubes-Rewards-Evolution)
