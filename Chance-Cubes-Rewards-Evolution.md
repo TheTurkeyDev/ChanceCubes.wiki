@@ -3,7 +3,7 @@ Updated to Chance Cubes version 4.0.0
 # Default Vanilla Rewards
 ### chancecubes:RedstoneDiamond
 * Details
-**Description: The reward drops 1 redstone and 1 diamond
+* * Description: The reward drops 1 redstone and 1 diamond
 * History
 ** v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
 ** v0.1: Renamed from "Test Reward 1" to "chancecubes:RedstoneDiamond".
