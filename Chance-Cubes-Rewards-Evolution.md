@@ -4,7 +4,7 @@ Updated to Chance Cubes version 4.0.0
 ### chancecubes:RedstoneDiamond
 * Description: The reward drops 1 redstone and 1 diamond
 * History
-  * v0.1: The first chance cube reward is added under the name "Test reward 1" and it drops 1 redstone and 1 diamond!
+  * v0.1: The first chance cube reward is added under the name "Test reward 1"!
   * v0.1: Renamed from "Test Reward 1" to "chancecubes:RedstoneDiamond".
   * v0.1: Chance value changed from -50 to -75.
   * v0.1: Chance value changed from -75 to 10.
@@ -14,57 +14,73 @@ Updated to Chance Cubes version 4.0.0
 ### ~~chancecubes:Creeper~~
 * Description: The reward spawns a creeper
 * History
-  * v0.1: The second of the first three Chance Cube rewards and it spawns a creeper.
+  * v0.1: The second of the first three Chance Cube rewards added.
   * v0.1: Renamed from "Test Reward 2" to "chancecubes:Creeper".
   * v0.1: Chance value changed from 0 to -10.
   * v1.4.1: Chance value changed from -10 to -20.
   * v1.6.1: Disabled the reward due it being simplistic and boring.
 
 ### ~~chancecubes:RedstoneZombie~~
-* v0.1: The third of the first three Chance Cube rewards and it spawns a zombie and a piece of redstone.
-* v0.1: Renamed from "Test Reward 3" to "chancecubes:RedstoneZombie".
-* v0.1: Chance value changed from 50 to 100
-* v0.1: Chance value changed from 100 to 0.
-* v1.0.2: Removed due to it being a test reward and not making much sense.
+* Description: The reward spawns a zombie and a piece of redstone
+* History
+  * v0.1: The third of the first three Chance Cube rewards added.
+  * v0.1: Renamed from "Test Reward 3" to "chancecubes:RedstoneZombie".
+  * v0.1: Chance value changed from 50 to 100
+  * v0.1: Chance value changed from 100 to 0.
+  * v1.0.2: Removed due to it being a test reward and not making much sense.
 
 ### chancecubes:EXP
-* v0.1: Added the first EXP reward that gives a 100 point exp orb
-* v0.1: Changed the chance value from 0 to 25
-* v0.1: Chance value changed from 25 to 75.
-* v1.4.1: Chance value changed from 75 to 35.
-* v2.0.0: Chance value changed from 35 to 40.
+* Description: The reward gives a 100 point exp orb
+* History
+  * v0.1: Initial addition of the reward at 0 chance
+  * v0.1: Changed the chance value from 0 to 25
+  * v0.1: Chance value changed from 25 to 75.
+  * v1.4.1: Chance value changed from 75 to 35.
+  * v2.0.0: Chance value changed from 35 to 40.
 
 ### chancecubes:Poison
-* v0.1: Added the first potion reward that spawns a poision 2 splash potion
-* v0.1: Chance value changed from 0 to -30.
-* v1.4.1: Chance value changed from -30 to -25.
-* v2.0.0: Chance value changed from -25 to -15.
-* v4.0.0: Reward is now a given poison 2 status effect for all players in a 30 block radius from the cube
+* Description: The reward gives a poison 2 status effect to all players in a 30 block radius from the cube
+* History
+  * v0.1: Initial addition of the reward at 0 chance that spawns a poision 2 splash potion
+  * v0.1: Chance value changed from 0 to -30.
+  * v1.4.1: Chance value changed from -30 to -25.
+  * v2.0.0: Chance value changed from -25 to -15.
+  * v4.0.0: Reward is now a given poison 2 status effect for all players in a 30 block radius from the cube
 
 ### chancecubes:Chat_Message
-* v0.1: Added the first chat message reward that says "You have escaped the wrath of the Chance Cubes.........", "For now...."
-* v4.0.0: Renamed from "chancecubes:ChatMessage" to "chancecubes:Chat_Message"
+* Description: The reward sends a chat message that says "You have escaped the wrath of the Chance Cubes.........", "For now...."
+* History
+  * v0.1: Initial addition of the reward at 0 chance
+  * v4.0.0: Renamed from "chancecubes:ChatMessage" to "chancecubes:Chat_Message"
 
 ### ~~chancecubes:Command~~
-* v0.1: Added the first command reward that executes "/give %player minecraft:painting 1 0 {display:{Name:\"Wylds Bestest friend\",Lore:[\"You know you love me, \"]}}"
-* v0.1: Disabled as it was only a test.
+* Description: The reward spawns a custom painting item
+* History
+  * v0.1: Initial addition of the reward at 0 chance that executes "/give %player minecraft:painting 1 0 {display:{Name:\"Wylds Bestest friend\",Lore:[\"You know you love me, \"]}}"
+  * v0.1: Disabled as it was only a test.
 
 ### chancecubes:Nuke
 * Reference to the Bukkit plugin essentials and the command /Nuke
-* v0.1: Initial addition of the reward at -90 chance that rains TNT from the sky!
-* v0.1: changed reward name from "Nuke" to "chancecubes:Nuke"
-* v1.4.1: Chance value changed from -90 to -85.
-* v2.0.0: Chance value changed from -85 to -75
+* Description: The reward causes TNT to rain down from the sky where the block was located at.
+* History
+  * v0.1: Initial addition of the reward at -90 chance
+  * v0.1: changed reward name from "Nuke" to "chancecubes:Nuke"
+  * v1.4.1: Chance value changed from -90 to -85.
+  * v2.0.0: Chance value changed from -85 to -75
 
 ### chancecubes:5_Prongs
-* v0.1: Initial addition of the reward at 30 chance that spawns 4 Chance Cubes and 1 Icosahedron atop 5 prongs of quartz blocks
-* v0.1: changed reward name from "5 Prongs" to "chancecubes:5 Prongs"
-* v1.1.0: changed reward name from "chancecubes:5 Prongs" to "chancecubes:5_Prongs"
-* v1.4.1: Chance value changed from 30 to -10.
+* Description: The reward spawns 4 Chance Cubes and 1 Icosahedron atop 5 prongs of quartz blocks.
+* History
+  * v0.1: Initial addition of the reward at 30 chance
+  * v0.1: changed reward name from "5 Prongs" to "chancecubes:5 Prongs"
+  * v1.1.0: changed reward name from "chancecubes:5 Prongs" to "chancecubes:5_Prongs"
+  * v1.4.1: Chance value changed from 30 to -10.
 
 ### ~~chancecubes:Particles~~
-* v0.1: First take at adding particle rewards. This reward spawns in a lot of smoke.
-* v1.0.0: Disabled the reward due to particle rewards not showing the particles.
+* Description: The reward spawns in a lot of smoke particles.
+* History
+  * v0.1: Initial addition of the reward at 0 chance
+  * v1.0.0: Disabled the reward due to particle rewards not showing the particles.
 
 ### chancecubes:wool
 * v0.1: Initial addition of the reward at 15 chance that spawns 16 of every color wool block!
