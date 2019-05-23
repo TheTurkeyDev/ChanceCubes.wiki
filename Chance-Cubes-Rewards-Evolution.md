@@ -9,7 +9,7 @@ Updated to Chance Cubes version 4.0.0
 * v1.4.1: Chance value changed from 10 to 50.
 * v2.0.0: Chance value changed from 50 to 10.
 
-~~ ### chancecubes:Creeper ~~
+~~### chancecubes:Creeper~~
 * v0.1: The second of the first three Chance Cube rewards and it spawns a creeper.
 * v0.1: Renamed from "Test Reward 2" to "chancecubes:Creeper".
 * v0.1: Chance value changed from 0 to -10.
