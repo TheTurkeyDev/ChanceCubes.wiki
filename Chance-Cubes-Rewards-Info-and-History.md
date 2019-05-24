@@ -155,20 +155,20 @@ Updated to Chance Cubes version 4.0.0
 * Description: The reward drops another 3 Chance Cubes with the message "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
 * History
   * v0.1: Initial addition of the reward at 0 chance that drops another Chance Cube.
-  * v1.1.1: Now gives the player 3 Chance Cubes.
+  * v1.1.1: Now gives the player 3 Chance Cubes
   * v1.4.3: Reward message changed to "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
 
 ### chancecubes:Icsahedron
 * Description: The reward drops a Chance Icosahedron.
 * History
   * v0.1: Initial addition of the reward at 21 chance
-  * v1.0.2: Chance value changed from 21 to 0.
+  * v1.0.2: Chance value changed from 21 to 0
 
 ### chancecubes:Saplings
 * Description: The reward drops 16 of each sapling with the message "Seems you have purchesed the saplings DLC".
 * History
   * v0.1: Initial addition of the reward at 10 chance that drops 16 of each sapling.
-  * v1.4.1: Chance value changed from 10 to 35.
+  * v1.4.1: Chance value changed from 10 to 35
   * v1.6.1: Added the message "Seems you have purchesed the saplings DLC".
 
 ### chancecubes:Farmer
@@ -180,162 +180,210 @@ Updated to Chance Cubes version 4.0.0
 * Description: The reward drops 32 fences, a cow, chicken, and pig spawn egg.
 * History
   * v0.1: Initial addition of the reward at 55 chance
-  * v1.4.1: Chance value changed from 55 to 60.
+  * v1.4.1: Chance value changed from 55 to 60
 
 ### chancecubes:Fighter
-* Description: The reward drops an iron sword, plus iron armor and says "SPARTAAA!!!" in chat.
+* Description: The reward drops an iron sword, plus iron armor with the message "SPARTAAA!!!".
 * History
-  * v0.1: Initial addition of the reward at 21 chance
-  * v1.0.2: Chance value changed from 21 to 20.
-  * v1.4.1: Chance value changed from 20 to 30.
-  * v2.0.0: Chance value changed from 30 to 25.
+  * v0.1: Initial addition of the reward at 21 chance.
+  * v1.0.2: Chance value changed from 21 to 20
+  * v1.4.1: Chance value changed from 20 to 30
+  * v2.0.0: Chance value changed from 30 to 25
 
 ### chancecubes:Explorer
-* v0.1: Initial addition of the reward at 21 chance that says "Lets go on a journey!" and drops a compass, clock, 64 torches and an iron pickaxe.
-* v1.0.2: Chance value changed from 21 to 25.
-* v1.4.1: Chance value changed from 25 to 45.
-* v2.0.0: Chance value changed from 45 to 30.
+* Description: The reward drops a compass, clock, 64 torches and an iron pickaxe with the message "Lets go on a journey!".
+* History
+  * v0.1: Initial addition of the reward at 21 chance.
+  * v1.0.2: Chance value changed from 21 to 25
+  * v1.4.1: Chance value changed from 25 to 45
+  * v2.0.0: Chance value changed from 45 to 30
 
 ### chancecubes:Mitas
 * Reference to King Mitas
-* v0.1: Initial addition of the reward at 21 chance that drops an assortment of golden items.
-* v1.0.2: Chance value changed from 21 to 60.
-* v1.4.1: Chance value changed from 60 to 75.
-* v2.0.0: Chance value changed from 75 to 50.
+* Description: The reward drops an assortment of golden items.
+* History
+  * v0.1: Initial addition of the reward at 21 chance 
+  * v1.0.2: Chance value changed from 21 to 60
+  * v1.4.1: Chance value changed from 60 to 75
+  * v2.0.0: Chance value changed from 75 to 50
 
 ### chancecubes:Horde
 * Reference to any zombie game like l4d2
-* v0.1: Initial addition of the reward at -40 chance that says "Release the horde!" and spawns a horde of zombies!
-* v1.4.1: Chance value changed from -40 to -65.
-* v1.6.2: Chance value changed from -65 to -35.
-* v2.0.0: Chance value changed from -35 to -25.
+* Description: The reward spawns a horde of zombies with the message "Release the horde!".
+* History
+  * v0.1: Initial addition of the reward at -40 chance
+  * v1.4.1: Chance value changed from -40 to -65
+  * v1.6.2: Chance value changed from -65 to -35
+  * v2.0.0: Chance value changed from -35 to -25
 
 ### ~~chancecubes:Insta-Damage~~
-* v0.1: Initial addition of the reward at -50 chance that spawns a few insta-damage potions.
-* v1.4.1: Chance value changed from -50 to -25.
-* v2.0.0: Chance value changed from -25 to -15.
-* v2.1.2: Reward removed due to being too deadly and just not fitting the mod.
+* Description: The reward spawns a few insta-damage potions.
+* History
+  * v0.1: Initial addition of the reward at -50 chance
+  * v1.4.1: Chance value changed from -50 to -25
+  * v2.0.0: Chance value changed from -25 to -15
+  * v2.1.2: Reward removed due to being too deadly and just not fitting the mod
 
 ### chancecubes:Rain
-* v0.1: Initial addition of the reward at -15 chance that makes it rain in the world.
-* v1.4.1: Chance value changed from -5 to 0.
-* v2.0.0: Chance value changed from 0 to -5.
-* v2.0.0: Reward also changes the time to night.
+* Description: The reward makes it rain in the world and sets it to night.
+* History
+  * v0.1: Initial addition of the reward at -15 chance that makes it rain in the world.
+  * v1.4.1: Chance value changed from -5 to 0
+  * v2.0.0: Chance value changed from 0 to -5
+  * v2.0.0: Reward also changes the time to night
 
 ### chancecubes:Divine_Sword
-* v0.1: Initial addition of the reward at 90 chance that drops a diamond sword with 2 durability and sharpness 10, unbreaking 10.
-* v1.0.1: Sword is now named "The Divine Sword".
-* v1.4.1: Chance value changed from 90 to 100.
-* v2.0.0: Chance value changed from 100 to 85.
-* v4.0.0: Renamed from "chancecubes:Divine" to "chancecubes:Divine_Sword"
+* Description: The reward drops a diamond sword with 2 durability, sharpness 10, unbreaking 10 and the name "The Divine Sword".
+* History
+  * v0.1: Initial addition of the reward at 90 chance that drops a diamond sword with 2 durability and sharpness 10, unbreaking 10
+  * v1.0.1: Sword is now named "The Divine Sword"
+  * v1.4.1: Chance value changed from 90 to 100
+  * v2.0.0: Chance value changed from 100 to 85
+  * v4.0.0: Renamed from "chancecubes:Divine" to "chancecubes:Divine_Sword"
 
 ### chancecubes:Anvil_Rain
-* v0.1: Initial addition of the reward at -90 chance that drops anvils from the sky.
-* v1.4.1: Chance value changed from -90 to -45.
-* v2.1.0: Spawns an 11x11 box around the player.
-* v4.0.0: After anvils fall, the reward clears its self and resets blocks that it replaced to their original states
-* v4.0.0: Renamed from "chancecubes:AnvilRain" to "chancecubes:Anvil_Rain"
+* Description: The reward Spawns an 11x11 box of cobble stone around the player and drops anvils from the sky.
+* History
+  * v0.1: Initial addition of the reward at -90 chance that drops anvils from the sky
+  * v1.4.1: Chance value changed from -90 to -45
+  * v2.1.0: Spawns an 11x11 box around the player
+  * v4.0.0: After anvils fall, the reward clears its self and resets blocks that it replaced to their original states
+  * v4.0.0: Renamed from "chancecubes:AnvilRain" to "chancecubes:Anvil_Rain"
 
 ### chancecubes:Bedrock
-* v0.1:Added the first block reward that replaces the block above the Chance Cube with a piece of Bedrock!
-* v1.1.0: Bedrock block now replaces the Chance Cube.
-* v1.4.1: Chance value changed from -80 to -50.
-* v2.0.0: Chance value changed from - 50 to -20.
-* v4.0.0: Renamed from "chancecubes:BedRock" to "chancecubes:Bedrock"
+* Description: The reward replaces the Chance Cube with a piece of Bedrock
+* History
+  * v0.1: Initial addition of the reward at -80 chance that replaces the block above the Chance Cube with a piece of Bedrock
+  * v1.1.0: Bedrock block now replaces the Chance Cube.
+  * v1.4.1: Chance value changed from -80 to -50.
+  * v2.0.0: Chance value changed from - 50 to -20.
+  * v4.0.0: Renamed from "chancecubes:BedRock" to "chancecubes:Bedrock"
 
 ### chancecubes:Herobrine
-* v0.1: Initial addition of the reward at -60 chance that has a 2% chance for him to actually spawn in the world.
-* v0.1: Chance for Herobrine to spawn in the world increased from 2% to 4%
-* v1.0.1: Chance for Herobrine to spawn in the world increased from 4% to 10%
-* v1.4.1: Chance value changed from -60 to -85.
-* v1.6.1: Buffed to make Herobrine a real challenge
-* v2.0.0: Chance value changed from -85 to -60.
-* v2.3.4: Herobrine can now change his mind and return.
-* v4.0.0: Chance value changed from -60 to -65.
+* Description: The reward sends a chat message saying Herobine has joined the game followed by a message from Herobrine. Herobrine then has a 10% chance to spawn into the world, or else he then leaves the game.
+* History
+  * v0.1: Initial addition of the reward at -60 chance that has a 2% chance for him to actually spawn in the world.
+  * v0.1: Chance for Herobrine to spawn in the world increased from 2% to 4%
+  * v1.0.1: Chance for Herobrine to spawn in the world increased from 4% to 10%
+  * v1.4.1: Chance value changed from -60 to -85.
+  * v1.6.1: Buffed to make Herobrine a real challenge
+  * v2.0.0: Chance value changed from -85 to -60.
+  * v2.3.4: Herobrine can now change his mind and return.
+  * v4.0.0: Chance value changed from -60 to -65.
 
 ### chancecubes:Tnt_Structure
-* v0.1: Initial addition of the reward at -40 chance that has a TNT blocks fall with Redstone blocks on top.
-* v1.0.1: Delay between the tnt and redstone decreased from 4 to 3 seconds.
-* v1.4.3: Delay between the tnt and redstone decreased from 3 to 1.5 seconds.
-* v2.0.0: Chance value changed from -40 to -30.
-* v2.3.4: TNT now auto ignites when the redstone falls on it
+* Description: The reward spawns falling TNT blocks with Redstone blocks falling on top of them shortly after.
+* History
+  * v0.1: Initial addition of the reward at -40 chance that has a TNT blocks fall with Redstone blocks on top.
+  * v1.0.1: Delay between the tnt and redstone decreased from 4 to 3 seconds
+  * v1.4.3: Delay between the tnt and redstone decreased from 3 to 1.5 seconds
+  * v2.0.0: Chance value changed from -40 to -30
+  * v2.3.4: TNT now auto ignites when the redstone falls on it
 
 ### chancecubes:Surrounded
-* v0.1: Initial addition of the reward at -15 chance that surrounds the player with Enderman that disappear shortly after spawning.
-* v1.4.1: Chance value changed from -15 to -45.
-* v2.0.0: Enderman no longer despawn/ get removed.
+* Description: The reward surrounds the player with Enderman.
+* History
+  * v0.1: Initial addition of the reward at -15 chance that surrounds the player with Enderman that disappear shortly after spawning.
+  * v1.4.1: Chance value changed from -15 to -45
+  * v2.0.0: Enderman no longer despawn/ get removed
 
 ### ~~chancecubes:House~~
-* v0.1: Initial addition of the reward at 75 chance that spawns a house from a schematic file.
-* v0.1: Disabled the reward due to hard coded schematic rewards not working.
+* Description: The reward spawns a house from a schematic file.
+* History
+  * v0.1: Initial addition of the reward at 75 chance that spawns a house from a schematic file
+  * v0.1: Disabled the reward due to hard coded schematic rewards not working
 
 ### chancecubes:Random_Teleport
-* v0.1: Initial addition of the reward at -35 chance that teleports the player to a random location within 20 - 50 blocks.
-* v1.4.1: Chance value changed from -35 to -30.
-* v2.0.0: Chance value changed from -30 to -15.
+* Description: The reward teleports the player to a random location within 20 - 50 blocks.
+* History
+  * v0.1: Initial addition of the reward at -35 chance
+  * v1.4.1: Chance value changed from -35 to -30
+  * v2.0.0: Chance value changed from -30 to -15
 
 ### chancecubes:Troll_Hole
 * Reference to the Lucky Blocks reward that opens a hole below the player.
-* v0.1: Initial addition of the reward at -20 chance that removed the ground below the player then before they hit the bottom teleports them back to the surface and replaces the blocks.
-* v1.4.1: Chance value changed from -20 to -30.
-* v2.0.0: Chance value changed from -30 to -20.
-* v4.0.0: Renamed from "chancecubes:TrollHole" to "chancecubes:Troll_Hole"
+* Description: The reward removes the ground below the player,but before they hit the bottom teleports them back to the surface and replaces the blocks.
+* History
+  * v0.1: Initial addition of the reward at -20 chance
+  * v1.4.1: Chance value changed from -20 to -30
+  * v2.0.0: Chance value changed from -30 to -20
+  * v4.0.0: Renamed from "chancecubes:TrollHole" to "chancecubes:Troll_Hole"
 
 ### chancecubes:Math
-* v0.1: Initial addition of the reward at -5 chance that forces the player to answer a math question.... or die.
-* v1.4.1: Chance value changed from -5 to -35.
-* v1.6.1: Increased the answer time from 6 to 7 seconds.
-* v1.6.1: Now kills the player on wrong answer with custom message.
-* v2.0.0: Chance value changed from -35 to -30.
-* v2.3.4: Reward now gives an item if you get it right.
-* v4.0.0: Reward now has a countdown with the time left above the hotbar
+* Description: The reward forces the player to answer a math question and the player gets 7 seconds to respond or they are killed.
+* History
+  * v0.1: Initial addition of the reward at -5 chance that forces the player to answer a math question.... or die.
+  * v1.4.1: Chance value changed from -5 to -35.
+  * v1.6.1: Increased the answer time from 6 to 7 seconds.
+  * v1.6.1: Now kills the player on wrong answer with custom message.
+  * v2.0.0: Chance value changed from -35 to -30.
+  * v2.3.4: Reward now gives an item if you get it right.
+  * v4.0.0: Reward now has a countdown with the time left above the hotbar
 
 ### chancecubes:Cookie_Monster
-* v0.1: Initial addition of the reward at 0 chance that spawns cookies and then shortly after, spawns a baby zombie named the cookie monster.
-* v1.4.1: Chance value changed from 0 to -50.
-* v2.0.0: Chance value changed from -50 to -5.
+* Description: The reward spawns cookies and then shortly after, spawns a baby zombie named the cookie monster.
+* History
+  * v0.1: Initial addition of the reward at 0 chance
+  * v1.4.1: Chance value changed from 0 to -50
+  * v2.0.0: Chance value changed from -50 to -5
 
 ### ~~chancecubes:Blindness_Fight~~
-* v0.1: Initial addition of the reward at 0 chance that blinds the player then spawns in skeletons.
-* v1.0.0: Chance value changed from 0 to -10.
-* v1.1.0: Blocks around the cube are now removed for the skeletons.
-* v1.4.1: Chance value changed from -10 to -65.
-* v2.3.2: Removed due to being just unneeded.
+* Description: The reward blinds the player then spawns in skeletons.
+* History
+  * v0.1: Initial addition of the reward at 0 chance
+  * v1.0.0: Chance value changed from 0 to -10
+  * v1.1.0: Blocks around the cube are now removed for the skeletons
+  * v1.4.1: Chance value changed from -10 to -65
+  * v2.3.2: Removed due to being just unneeded
 
 ### chancecubes:Lava_Ring
-* v0.1: Initial addition of the reward at -20 chance that places lava surrounding the player at thier feet.
-* v1.4.1: Chance value changed from -20 to -70.
-* v2.0.0: Chance value changed from -70 to -40.
+* Description: The reward places lava surrounding the player at their feet
+* History
+  * v0.1: Initial addition of the reward at -20 chance
+  * v1.4.1: Chance value changed from -20 to -70
+  * v2.0.0: Chance value changed from -70 to -40
 
 ### chancecubes:One_Shot
-* v0.1: Initial addition of the reward at 85 chance that spawns a bow with 1 durability, power 5, punch 3, flame 2.
-* v1.4.1: Chance value changed from 85 to 100.
-* v2.0.0: Chance value changed from 100 to 75.
+* Description: The reward spawns a bow with 1 durability, power 5, punch 3, flame 2.
+* History
+  * v0.1: Initial addition of the reward at 85 chance
+  * v1.4.1: Chance value changed from 85 to 100
+  * v2.0.0: Chance value changed from 100 to 75
 
 ### chancecubes:Silverfish_Surround
-* v0.1: Initial addition of the reward at -15 chance that surrounds the player with silverfish blocks.
-* v1.4.1: Chance value changed from -15 to -35.
-* v2.0.0: Chance value changed from -35 to -20.
+* Description: The reward surrounds the player with silverfish blocks.
+* History
+  * v0.1: Initial addition of the reward at -15 chance
+  * v1.4.1: Chance value changed from -15 to -35
+  * v2.0.0: Chance value changed from -35 to -20
 
 ### chancecubes:Fish_Dog
-* v0.1: Initial addition of the reward at 35 chance that spawns raw fish and a spawn wolf egg.
-* v1.4.1: Chance value changed from 35 to 20.
+* Description: The reward spawns raw fish and a spawn wolf egg.
+* History
+  * v0.1: Initial addition of the reward at 35 chance
+  * v1.4.1: Chance value changed from 35 to 20
 
 ### chancecubes:Bone_Cat
-* v0.1: Initial addition of the reward at 35 chance that spawns bones and a spawn ozelot egg.
-* v1.4.1: Chance value changed from 35 to 20.
+* Description: The reward spawns bones and a spawn ozelot egg.
+* History
+  * v0.1: Initial addition of the reward at 35 chance
+  * v1.4.1: Chance value changed from 35 to 20
 
 ### chancecubes:Sethbling_Reward
 * Reference to the Youtuber and redstone mecha, SethBling.
-* v0.1: Initial addition of the reward at 40 chance that says "Welcome back, SethBling here :)" and drops redstone related items.
-* v1.4.1: Chance value changed from 40 to 55.
-* v2.0.0: Chance value changed from 55 to 30.
+* Description: The reward drops redstone related items with the message "Welcome back, SethBling here :)".
+* History
+  * v0.1: Initial addition of the reward at 40 chance 
+  * v1.4.1: Chance value changed from 40 to 55
+  * v2.0.0: Chance value changed from 55 to 30
 
 ### chancecubes:Pssst
-* v0.1: Initial addition of the reward at 0 chance that says ""Pssssst.... Over here!".
-* v1.0.0: Reward now also spawns a creeper.
-* v1.4.1: Chance value changed from 0 to -5.
-* v4.0.0: Renamed from "chancecubes:pssst" to "chancecubes:Pssst"
+* Description: The reward spawns a creeper with the message "Pssssst.... Over here!".
+* History
+  * v0.1: Initial addition of the reward at 0 chance that says "Pssssst.... Over here!".
+  * v1.0.0: Reward now also spawns a creeper.
+  * v1.4.1: Chance value changed from 0 to -5.
+  * v4.0.0: Renamed from "chancecubes:pssst" to "chancecubes:Pssst"
 
 ### chancecubes:XP_Crystal
 * v0.1: Initial addition of the reward at -60 chance that spawns an Ender Crystal riding an exp orb.
