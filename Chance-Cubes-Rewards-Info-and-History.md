@@ -386,159 +386,217 @@ Updated to Chance Cubes version 4.0.0
   * v4.0.0: Renamed from "chancecubes:pssst" to "chancecubes:Pssst"
 
 ### chancecubes:XP_Crystal
-* v0.1: Initial addition of the reward at -60 chance that spawns an Ender Crystal riding an exp orb.
-* v1.4.1: Chance value changed from -60 to -75.
-* v2.0.0: Chance value changed from -75 to -60.
+* Description: The reward spawns an Ender Crystal riding an exp orb.
+* History
+  * v0.1: Initial addition of the reward at -60 chance
+  * v1.4.1: Chance value changed from -60 to -75
+  * v2.0.0: Chance value changed from -75 to -60
 
 ### chancecubes:TNT_Cat
-* v0.1: Initial addition of the reward at -30 chance that ozelot with tnt on it.
-* v1.4.1: Chance value changed from -30 to -40.
-* v2.0.0: Chance value changed from -40 to -25.
+* Description: The reward spawns an ozelot with tnt on it.
+* History
+  * v0.1: Initial addition of the reward at -30 chance
+  * v1.4.1: Chance value changed from -30 to -40
+  * v2.0.0: Chance value changed from -40 to -25
 
 ### chancecubes:Slime_Man
-* v0.1: Initial addition of the reward at 65 chance that spawns 3 slimes named "SlimeMan" in a snowman configuration.
-* v1.4.1: Chance value changed from 65 to 10.
-* v4.0.0: Renamed from "chancecubes:SlimeMan" to "chancecubes:Slime_Man"
+* Description: The reward spawns 3 slimes named "SlimeMan" in a snowman configuration.
+* History
+  * v0.1: Initial addition of the reward at 65 chance
+  * v1.4.1: Chance value changed from 65 to 10
+  * v4.0.0: Renamed from "chancecubes:SlimeMan" to "chancecubes:Slime_Man"
 
 ### chancecubes:Sail_Away
 * Reference to the song.
-* v0.1: Initial addition of the reward at 0 chance that spawns a boat a top a block of water.
-* v1.4.1: Chance value changed from 0 to 5.
+* Description: The reward spawns a boat a top a block of water.
+* History
+  * v0.1: Initial addition of the reward at 0 chance
+  * v1.4.1: Chance value changed from 0 to 5
 
 ### chancecubes:Witch
-* v0.1: Initial addition of the reward at -75 chance that spawns an armored witch.
-* v1.0.0: Renamed from "chancecubes:Brutish_Witch" to "chancecubes:Witch" and only spawns a witch
-* v1.4.1: Chance value changed from -75 to -40.
-* v2.0.0: Chance value changed from -40 to -15.
+* Description: The reward spawns a witch.
+* History
+  * v0.1: Initial addition of the reward at -75 chance that spawns an armored witch.
+  * v1.0.0: Renamed from "chancecubes:Brutish_Witch" to "chancecubes:Witch" and only spawns a witch
+  * v1.4.1: Chance value changed from -75 to -40
+  * v2.0.0: Chance value changed from -40 to -15
 
 ### chancecubes:Spawn_Cluckington
 * Reference to the streamer Wyld.
-* v0.1: Initial addition of the reward at 80 chance that spawns a chicken named Cluckington.
-* v1.0.0: Chance value changed from 80 to 60.
-* v1.0.0: Now spawns a chicken named Cluckington with a baby zombie named Wyld riding it.
-* v1.4.1: Chance value changed from 60 to 40.
-* v1.6.1: Fixed a typo in Cluckingtons name.
-* v1.6.2: Buffed Cluckington and Wyld.
-* v2.3.6: Wyld now has a Wyld head on.
+* Description: The reward spawns a chicken named Cluckington with a baby zombie named Wyld with the player head riding it.
+* History
+  * v0.1: Initial addition of the reward at 80 chance that spawns a chicken named Cluckington
+  * v1.0.0: Chance value changed from 80 to 60
+  * v1.0.0: Now spawns a chicken named Cluckington with a baby zombie named Wyld riding it
+  * v1.4.1: Chance value changed from 60 to 40
+  * v1.6.1: Fixed a typo in Cluckingtons name
+  * v1.6.2: Buffed Cluckington and Wyld
+  * v2.3.6: Wyld now has a Wyld head on
 
 ### chancecubes:Spawn_Jerry
 * Reference to the Youtuber Captainsparklez.
-* v0.1: Initial addition of the reward at 80 chance that spawns a slime named Jerry.
-* v1.0.0: Chance value changed from 80 to 60.
-* v1.4.1: Chance value changed from 60 to 40.
+* Description: The reward spawns a slime named Jerry.
+* History
+  * v0.1: Initial addition of the reward at 80 chance
+  * v1.0.0: Chance value changed from 80 to 60
+  * v1.4.1: Chance value changed from 60 to 40
 
 ### chancecubes:Spawn_Glenn
 * Reference to the Streamer Sevadus (No not the Walking Dead!!).
-* v0.1: Initial addition of the reward at 80 chance that spawns a zombie named Glenn.
-* v1.0.0: Chance value changed from 80 to 60.
-* v1.4.1: Chance value changed from 60 to 40.
+* Description: The reward spawns a zombie named Glenn.
+* History
+  * v0.1: Initial addition of the reward at 80 chance
+  * v1.0.0: Chance value changed from 80 to 60
+  * v1.4.1: Chance value changed from 60 to 40
 
 ### chancecubes:Spawn_Dr_Trayaurus
 * Reference to the Youtuber TheDiamondMinecraft.
-* v1.4.1: Initial addition of the reward at 40 chance that spawns a villager named Dr Trayaurus.
+* Description: The reward spawns a villager named Dr Trayaurus.
+* History
+  * v1.4.1: Initial addition of the reward at 40 chance
 
 ### chancecubes:Spawn_Pickles
-* v1.6.2: Initial addition of the reward at 40 chance that spawns a baby mooshroom.
-* v2.1.2: Capitalized Pickles name.
+* Description: The reward spawns a baby mooshroom named Pickles.
+* History
+  * v1.6.2: Initial addition of the reward at 40 chance
+  * v2.1.2: Capitalized Pickles name
 
 ### chancecubes:Want_To_Build_A_Snowman
 * Reference to the movie Frozen
-* v1.0.0: Initial addition of the reward at 50 chance that drops snow blocks and a pumkpin and says "Do you want to build a snowman?".
-* v1.4.1: Chance value changed from 50 to 45.
-* v2.0.0: Chance value changed from 45 to 25.
+* Description: The reward drops snow blocks and a pumpkpin and says "Do you want to build a snowman?".
+* History
+  * v1.0.0: Initial addition of the reward at 50 chance
+  * v1.4.1: Chance value changed from 50 to 45
+  * v2.0.0: Chance value changed from 45 to 25
 
 ### ~~chancecubes:Frozen~~
 * Reference to the movie Frozen
-* v1.0.0: Initial addition of the reward at -5 chance that Spawns 2 blocks of ice where the player is standing
-* v1.3.6: Removed.
-* v4.0.0: reworked and implemented as chancecubes:Ice_Cold
+* Description: The reward spawns 2 blocks of ice where the player is standing
+* History
+  * v1.0.0: Initial addition of the reward at -5 chance 
+  * v1.3.6: Removed
+  * v4.0.0: reworked and implemented as chancecubes:Ice_Cold
 
 ### chancecubes:You_saw_nothing
-* v1.0.0: Initial addition of the reward at 0 chance that says "You didn't see anything......".
-* v1.6.1: Removed due to being a duplicate and unneeded.
+* Description: The reward says "You didn't see anything......".
+* History
+  * v1.0.0: Initial addition of the reward at 0 chance that says "You didn't see anything......".
+  * v1.6.1: Removed due to being a duplicate and unneeded.
 
 ### chancecubes:Diamond_Block
-* v1.0.0: Initial addition of the reward at 80 chance that spawns a falling diamond block after a delay.
-* v1.4.1: Chance value changed from 80 to 85.
-* v2.0.0: Chance value changed from 85 to 75.
+* Description: The reward spawns a falling diamond block after a delay.
+* History
+  * v1.0.0: Initial addition of the reward at 80 chance
+  * v1.4.1: Chance value changed from 80 to 85
+  * v2.0.0: Chance value changed from 85 to 75
 
 ### chancecubes:Finding_Nemo
 * Reference to the Movie Finding Nemo.
-* v1.0.0: Initial addition of the reward at 10 chance that spawns a clownfish named Nemo.
-* v1.4.1: Chance value changed from 10 to 15.
-* v2.0.0: Chance value changed from 15 to 10.
+* Description: The reward spawns a clownfish named Nemo.
+* History
+  * v1.0.0: Initial addition of the reward at 10 chance
+  * v1.4.1: Chance value changed from 10 to 15
+  * v2.0.0: Chance value changed from 15 to 10
 
 ### chancecubes:TNT_Diamond
-* v1.0.0: Initial addition of the reward at 75 chance that spawns tnt in the center of blocks of diamond.
-* v1.4.1: Chance value changed from 75 to -35.
+* Description: The reward spawns tnt in the center of blocks of diamond.
+* History
+  * v1.0.0: Initial addition of the reward at 75 chance
+  * v1.4.1: Chance value changed from 75 to -35
 
 ### chancecubes:Anti_Slab
-* v1.0.0: Initial addition of the reward at 30 chance that places a 3x3 of obsidian above the player that can be detrimental if standing on half slabs.
-* v1.4.1: Chance value changed from 30 to -15.
+* Description: The reward places a 3x3 of obsidian above the player that can be detrimental if standing on half slabs.
+* History
+  * v1.0.0: Initial addition of the reward at 30 chance
+  * v1.4.1: Chance value changed from 30 to -15.
 
 ### chancecubes:Finding_Marlin
 * Reference to the Movie Finding Nemo.
-* v1.0.0: Initial addition of the reward at 10 chance that spawns a clownfish named Marlin.
-* v1.4.1: Chance value changed from 10 to 15.
-* v2.0.0: Chance value changed from 15 to 10.
+* Description: The reward spawns a clownfish named Marlin.
+* History
+  * v1.0.0: Initial addition of the reward at 10 chance
+  * v1.4.1: Chance value changed from 10 to 15
+  * v2.0.0: Chance value changed from 15 to 10
 
 ### chancecubes:Chance_Cube_Cube
-* v1.0.1: Initial addition of the reward at 15 chance that places a 2x2x2 of chance cubes.
-* v1.4.1: Chance value changed from 15 to -10.
+* Description: The reward places a 2x2x2 of chance cubes.
+* History
+  * v1.0.1: Initial addition of the reward at 15 chance
+  * v1.4.1: Chance value changed from 15 to -10
 
 ### chancecubes:Troll_TNT
-* v1.0.1: Initial addition of the reward at 0 chance that places a 5x5 of string around the player and a tnt that says BOOM before blowing up.
-* v1.4.1: Chance value changed from 0 to -5.
-* v1.4.3: Added a 4% chance for the TNT to be real.
-* v1.5.3: Changed the percentage for the tnt to be real from 4% to 20%.
-* v4.0.0: Renamed from "chancecubes:TrollTNT" to "chancecubes:Troll_TNT"
+* Description: The reward places a 5x5 of string around the player and a tnt that says BOOM before blowing up.
+* History
+  * v1.0.1: Initial addition of the reward at 0 chance
+  * v1.4.1: Chance value changed from 0 to -5
+  * v1.4.3: Added a 4% chance for the TNT to be real
+  * v1.5.3: Changed the percentage for the tnt to be real from 4% to 20%
+  * v4.0.0: Renamed from "chancecubes:TrollTNT" to "chancecubes:Troll_TNT"
 
 ### chancecubes:Wither
-* Reference to the streamer KiwiFails
-* v1.0.1: Initial addition of the reward at -100 chance that spawns in a wither named Kiwi with a 4% chance of charging up and staying in the world.
-* v1.6.2: Chance that the wither stays in the world increased from 4% to 5%.
-* v2.0.0: Chance that the wither stays in the world increased from 5% to 10%.
-* v2.3.2: Added Kehaan as a possible name along with Kiwi.
+* Reference to the streamer KiwiFails and YouTuber Keehan
+* Description: The reward spawns in a wither named Kiwi or Keehan with a 10% chance of staying in the world.
+* History
+  * v1.0.1: Initial addition of the reward at -100 chance
+  * v1.6.2: Chance that the wither stays in the world increased from 4% to 5%.
+  * v2.0.0: Chance that the wither stays in the world increased from 5% to 10%.
+  * v2.3.2: Added Kehaan as a possible name along with Kiwi.
 
 ### chancecubes:Fake_TNT
-* v1.0.1: Initial addition of the reward at 15 chance that plays the sound of tnt being primed.
-* v1.0.2: Chance value changed from 15 to 5.
-* v1.4.1: Chance value changed from 5 to 0.
+* Description: The reward plays the sound of tnt being primed.
+* History
+  * v1.0.1: Initial addition of the reward at 15 chance
+  * v1.0.2: Chance value changed from 15 to 5
+  * v1.4.1: Chance value changed from 5 to 0
 
 ### chancecubes:Invisible_Ghasts
-* v1.0.1: Initial addition of the reward at 15 chance that plays sounds of ghasts.
-* v1.0.2: Chance value changed from 15 to 5.
-* v1.4.1: Chance value changed from 5 to 0.
+* Description: The reward plays sounds of ghasts.
+* History
+  * v1.0.1: Initial addition of the reward at 15 chance
+  * v1.0.2: Chance value changed from 15 to 5
+  * v1.4.1: Chance value changed from 5 to 0
 
 ### chancecubes:No
-* v1.1.1: Initial addition of the reward at -35 chance that replaced the Chance Cube after being broken.
-* v1.4.1: Chance value changed from -35 to 0.
+* Description: The reward replaces the Chance Cube after being broken.
+* History
+  * v1.1.1: Initial addition of the reward at -35 chance that
+  * v1.4.1: Chance value changed from -35 to 0
 
-### chancecubes:Invizible_Creeper
-* v1.2.2: Initial addition of the reward at -10 chance that spawns an invisible creeper.
-* v1.4.1: Chance value changed from -10 to -75.
-* v1.4.4: Changed the reward's name from "chancecubes:Invizible_Creeper" to "chancecubes:Invisible_Creeper".
-* v2.0.0: Chance value changed from -75 to -30.
+### chancecubes:Invisible_Creeper
+* Description: The reward spawns an invisible creeper.
+* History
+  * v1.2.2: Initial addition of the reward at -10 chance
+  * v1.4.1: Chance value changed from -10 to -75
+  * v1.4.4: Changed the reward's name from "chancecubes:Invizible_Creeper" to "chancecubes:Invisible_Creeper"
+  * v2.0.0: Chance value changed from -75 to -30
 
 ### chancecubes:Fire_Aspect_Fire
-* v1.2.2: Initial addition of the reward at 20 chance that gives the player fire called "Why not?" with fire aspect 2.
-* v1.4.1: Chance value changed from 20 to 70.
-* v2.0.0: Chance value changed from 70 to 60.
+* Description: The reward gives the player fire called "Why not?" with fire aspect 2.
+* History
+  * v1.2.2: Initial addition of the reward at 20 chance
+  * v1.4.1: Chance value changed from 20 to 70
+  * v2.0.0: Chance value changed from 70 to 60
 
 ### chancecubes:Surrounded_Creeper
-* v1.2.2: Initial addition of the reward at -70 chance that surrounds the player with Creepers that have a chance to be charged.
-* v1.3.4: Creepers now have a short period of invincibility.
-* v1.4.1: Chance value changed from -70 to -85.
+* Description: The reward surrounds the player with Creepers that have a chance to be charged.
+* History
+  * v1.2.2: Initial addition of the reward at -70 chance
+  * v1.3.4: Creepers now have a short period of invincibility
+  * v1.4.1: Chance value changed from -70 to -85
 
 ### chancecubes:Half_Heart
-* v1.2.2: Initial addition of the reward at -30 chance that set's the player to half a heart.
+* Description: The reward set's the player to half a heart.
+* History
+  * v1.2.2: Initial addition of the reward at -30 chance
 
 ### chancecubes:Wait_For_It
-* v1.3.1: Initial addition of the reward at -85 chance that gives the player a surprise after a long delay.
-* v1.4.1: Chance value changed from -85 to -50.
-* v1.6.2: Delay is now random.
-* v2.0.0: Chance value changed from -50 to -30.
-* v2.3.4: Added more outcome possibilities.
+* Description: The reward gives the player a surprise after a long delay.
+* History
+  * v1.3.1: Initial addition of the reward at -85 chance
+  * v1.4.1: Chance value changed from -85 to -50
+  * v1.6.2: Delay is now random
+  * v2.0.0: Chance value changed from -50 to -30
+  * v2.3.4: Added more outcome possibilities
 
 ### chancecubes:Charged_Creeper
 * v1.3.1: Initial addition of the reward at -25 chance that spawns a creeper that gets struck by lightning.
