@@ -1,7 +1,7 @@
 Updated to Chance Cubes version 4.0.0
 
 # Default Vanilla Rewards
-### chancecubes:RedstoneDiamond
+### chancecubes:Redstone_Diamond
 * Description: The reward drops 1 redstone and 1 diamond
 * History
   * v0.1: The first chance cube reward is added under the name "Test reward 1"!
@@ -10,6 +10,7 @@ Updated to Chance Cubes version 4.0.0
   * v0.1: Chance value changed from -75 to 10.
   * v1.4.1: Chance value changed from 10 to 50.
   * v2.0.0: Chance value changed from 50 to 10.
+  * v4.0.0: Renamed from "chancecubes:RedstoneDiamond" to "chancecubes:Redstone_Diamond"
 
 ### ~~chancecubes:Creeper~~
 * Description: The reward spawns a creeper
