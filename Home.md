@@ -1,7 +1,7 @@
 Welcome to the ChanceCubes wiki!
 
 # Rewards:
-* [Reward List with descriptions and updates and more!](Chance-Cubes-Rewards-Evolution)
+* [Reward List with descriptions and updates and more!](Chance-Cubes-Rewards-Info-and-History)
 
 # Creating Custom Rewards
 Please note, if you are familiar with how the JSON file format works, you are better off referencing the sample custom reward file and looking at each rewards required and optional tags then you are actually reading everything i have written. If you are not familiar with the JSON file format, however, feel free to read what i have written as i have done my best job trying to explain how you can create your own custom reward
