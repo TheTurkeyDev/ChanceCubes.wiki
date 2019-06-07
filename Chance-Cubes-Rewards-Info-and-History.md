@@ -600,166 +600,238 @@ Updated to Chance Cubes version 4.0.0
   * v2.3.4: Added more outcome possibilities
 
 ### chancecubes:Charged_Creeper
-* v1.3.1: Initial addition of the reward at -25 chance that spawns a creeper that gets struck by lightning.
-* v1.4.1: Chance value changed from -25 to -60.
-* v1.5.2: Added potion effects to the creeper to make it not be killed by it's lightning bolt.
-* v2.0.0: Chance value changed from - 60 to -40.
+* Description: The reward spawns a creeper that gets struck by lightning making it a Charged Creeper.
+* History
+  * v1.3.1: Initial addition of the reward at -25 chance that spawns a creeper that gets struck by lightning
+  * v1.4.1: Chance value changed from -25 to -60
+  * v1.5.2: Added potion effects to the creeper to make it not be killed by it's lightning bolt
+  * v2.0.0: Chance value changed from - 60 to -40
 
 ### chancecubes:Ender_Crystal_Timer
-* v1.3.1: Initial addition of the reward at -70 chance that spawns an ender crystal with an arrow falling to hit it.
-* v1.4.1: Chance value changed from -70 to -90.
+* Description: The reward spawns an ender crystal with an arrow falling to hit it.
+* History
+  * v1.3.1: Initial addition of the reward at -70 chance
+  * v1.4.1: Chance value changed from -70 to -90
 
 ### chancecubes:Knockback_Zombie
-* v1.3.3: Initial addition of the reward at -30 chance that spawns a zombie named "Leonidas" with a knockback 10 stick.
-* v1.4.1: Chance value changed from -30 to -75.
-* v1.6.2: Knockback increased from 10 to 20.
-* v2.0.0: Chance value changed from -55 to -35.
-* v2.1.0: Reward changed from chancecubes:Knockback_Zobmie to chancecubes:Knockback_Zombie (typo fix).
+* Description: The reward spawns a zombie named "Leonidas" with a knockback 20 stick.
+* History
+  * v1.3.3: Initial addition of the reward at -30 chance that spawns a zombie named "Leonidas" with a knockback 10 stick
+  * v1.4.1: Chance value changed from -30 to -75
+  * v1.6.2: Knockback increased from 10 to 20
+  * v2.0.0: Chance value changed from -55 to -35
+  * v2.1.0: Reward changed from chancecubes:Knockback_Zobmie to chancecubes:Knockback_Zombie (typo fix)
 
 ### chancecubes:Clear_Inventory
-* v1.3.5: Initial addition of the reward at -50 chance that deletes the player's inventory, but leaves all of the Chance Cubes.
-* v1.3.6: Added a 20% Chance for the inventory to be restored.
-* v1.4.1: Chance value changed from -50 to -100.
-* v1.4.1: Added a burp sound effect when the reward is triggered.
-* v1.4.3: Reworked the reward to randomly remove 1 - 6 items from the player's inventory.
-* v1.4.3: Removed the reward due to an majority dislike for the reward.
-* v1.5.1: Re added the reward due to a small want for the reward, but is disabled by default.
+* Description:
+* History
+  * v1.3.5: Initial addition of the reward at -50 chance that deletes the player's inventory, but leaves all of the Chance Cubes.
+  * v1.3.6: Added a 20% Chance for the inventory to be restored
+  * v1.4.1: Chance value changed from -50 to -100
+  * v1.4.1: Added a burp sound effect when the reward is triggered
+  * v1.4.3: Reworked the reward to randomly remove 1 - 6 items from the player's inventory
+  * v1.4.3: Removed the reward due to an majority dislike for the reward
+  * v1.5.1: Re added the reward due to a small want for the reward, but is disabled by default
 
 ### chancecubes:Beacon_Build
-* v1.3.6: Initial addition of the reward at 80 chance that builds a tier 2 beacon.
-* v1.4.1: Chance value changed from 80 to 100.
-* v1.5.1: Chance value changed from 100 to 99.
-* v2.0.0: Chance value changed from 99 to 100.
+* Description: The reward builds a tier 2 beacon.
+* History
+  * v1.3.6: Initial addition of the reward at 80 chance
+  * v1.4.1: Chance value changed from 80 to 100
+  * v1.5.1: Chance value changed from 100 to 99
+  * v2.0.0: Chance value changed from 99 to 100
 
 ### ~~chancecubes:Inventory_Chest~~
-* v1.3.6: Initial addition of the reward at -50 chance that puts the players inventory into a chest surrounded by obsidian.
-* v1.4.1: Chance value changed from -50 to -95.
-* v2.0.0: Chance value changed from -95 to -70.
-* v2.0.0: Changed the name from chancecubes:Inventory_ Chest to chancecubes:Inventory_Chest (typo fix).
+* Description: The reward puts the players inventory into a chest surrounded by obsidian.
+* History
+* v1.3.6: Initial addition of the reward at -50 chance
+* v1.4.1: Chance value changed from -50 to -95
+* v2.0.0: Chance value changed from -95 to -70
+* v2.0.0: Changed the name from chancecubes:Inventory_ Chest to chancecubes:Inventory_Chest (typo fix)
 * v2.2.1: Disabled the reward for future versions due to many bugs and undesired results
 
 ### chancecubes:Item_Of_Destiny
-* v1.4.1: Initial addition of the reward at 70 chance that selects a random item and enchants it with a random enchant.
-* v1.4.1: Lowered the delay between actions in the reward.
-* v1.6.1: Lowered the delay between actions in the reward.
-* v2.0.0: Chance value changed from 70 to 40.
+* Description: The reward selects a random item and enchants it with a random enchant.
+* History
+  * v1.4.1: Initial addition of the reward at 70 chance
+  * v1.4.1: Lowered the delay between actions in the reward
+  * v1.6.1: Lowered the delay between actions in the reward
+  * v2.0.0: Chance value changed from 70 to 40
 
 ### chancecubes:Thrown_In_Air
-* v1.4.1: Initial addition of the reward at -30 chance that launches the player into the air.
-* v2.0.0: Chance value changed from -30 to -35.
+* Description: The reward launches the player into the air.
+* History
+  * v1.4.1: Initial addition of the reward at -30 chance
+  * v2.0.0: Chance value changed from -30 to -35
 
 ### chancecubes:EXP_Shower
-* v1.4.1: Initial addition of the reward at 35 chance that spawns in exp orbs on delays.
-* v2.0.0: Chance value changed from 35 to 40.
+* Description: The reward spawns in exp orbs on delays.
+* History
+  * v1.4.1: Initial addition of the reward at 35 chance
+  * v2.0.0: Chance value changed from 35 to 40
 
 ### chancecubes:Disco
-* v1.4.3: Initial addition of the reward at 40 chance that spawns rainbow sheep, random wool blocks for a floor and a Chance Icosahedron for a disco ball.
+* Description: The reward spawns rainbow sheep, random wool blocks for a floor and a Chance Icosahedron for a disco ball.
+* History
+  * v1.4.3: Initial addition of the reward at 40 chance
 
 ### chancecubes:Inventory_Bomb
-* v1.4.3: Initial addition of the reward at -80 chance that drops all of your items from your inventory where the cube was.
-* v2.0.0: Chance value changed from -80 to -65.
-* v2.1.0: Fills the player's inventory with dead bushes after dropping all of the items.
-* v4.0.0: Chance value changed from -65 to -55.
+* Description: The reward drops all of your items from your inventory where the cube was and fills the player's inventory with dead bushes.
+* History
+  * v1.4.3: Initial addition of the reward at -80 chance that drops all of your items from your inventory where the cube was
+  * v2.0.0: Chance value changed from -80 to -65
+  * v2.1.0: Fills the player's inventory with dead bushes after dropping all of the items
+  * v4.0.0: Chance value changed from -65 to -55
 
 ### ~~chancecubes:Copy_Cat_Zombie~~
-* v1.4.3: Initial addition of the reward at -90 chance that spawns in a zombie with a weapon and armor all stolen from the player's inventory.
-* v1.6.1: Chance value changed from -90 to -25
-* v2.0.2: Reward was disabled due to bad mod interactions.
+* Description: The reward spawns in a zombie with a weapon and armor all stolen from the player's inventory.
+* History
+  * v1.4.3: Initial addition of the reward at -90
+  * v1.6.1: Chance value changed from -90 to -25
+  * v2.0.2: Reward was disabled due to bad mod interactions
 
 ### chancecubes:Actual_Invisible_Ghast
-* v1.4.4: Initial addition of the reward at -75 chance that spawns in an invisible ghast.
-* v2.0.0: Chance value changed from -75 to -80.
+* Description: The reward spawns in an invisible ghast.
+* History
+  * v1.4.4: Initial addition of the reward at -75 chance
+  * v2.0.0: Chance value changed from -75 to -80
 
 ### ~~chancecubes:Nether_Portal_Build~~
-* v1.4.4: Initial addition of the reward at 90 chance that constructs a nether portal with falling blocks.
-* v1.6.1: Removed due to being unbalanced and unneeded.
+* Description: The reward constructs a nether portal with falling blocks.
+* History
+  * v1.4.4: Initial addition of the reward at 90 chance
+  * v1.6.1: Removed due to being unbalanced and unneeded
 
 ### chancecubes:Giga_Breaker
-* v1.4.4: Initial addition of the reward at 95 chance that gives the player a wooden pickaxe named "Giga Breaker", with efficiency 10 and fortune 3.
-* v2.0.0: Chance value changed from 95 to 70.
+* Description: The reward gives the player a wooden pickaxe named "Giga Breaker", with efficiency 10 and fortune 3.
+* History
+  * v1.4.4: Initial addition of the reward at 95 chance
+  * v2.0.0: Chance value changed from 95 to 70
 
 ### chancecubes:BioDome
-* v1.5.1: First Giant Chance Cube reward!
-* v1.5.1: Added the Plains Biome.
-* v1.5.1: Added the Desert Biome.
-* v1.5.2: Added the End Biome.
-* v2.0.0: Added the Ocean Biome.
-* v2.0.0: Added the Snow Globe Biome.
-* v2.2.1: Added the Nether Biome.
-* v2.3.1: Squids in Ocean Biome renamed to Mango.
-* v2.3.3: Added Polar Bears to the Snow Globe Biome.
+* Description: The reward builds a dome with a random biome inside
+* History
+  * v1.5.1: First Giant Chance Cube reward!
+  * v1.5.1: Added the Plains Biome
+  * v1.5.1: Added the Desert Biome
+  * v1.5.2: Added the End Biome
+  * v2.0.0: Added the Ocean Biome
+  * v2.0.0: Added the Snow Globe Biome
+  * v2.2.1: Added the Nether Biome
+  * v2.3.1: Squids in Ocean Biome renamed to Mango
+  * v2.3.3: Added Polar Bears to the Snow Globe Biome
 
 ### chancecubes:TNT_Throw
-* v1.5.1: Initial addition of the reward as a Giant Chance Cube reward that throws ALOT of TNT!
+* Description: The reward throws ALOT of TNT
+* History
+  * v1.5.1: Initial addition of the reward as a Giant Chance Cube reward
 
 ### chancecubes:Trowables
-* v1.5.1: Initial addition of the reward as a Giant Chance Cube reward that throws any and all projectiles randomly!
-* v2.3.4: Removed bugged throwables.
+* Description: The reward throws any and all projectiles randomly.
+* History
+  * v1.5.1: Initial addition of the reward as a Giant Chance Cube reward
+  * v2.3.4: Removed bugged throwables
 
 ### chancecubes:Giant_Chance_Cube
-* v1.5.4: Initial addition of the reward at -10 chance that builds a Giant Chance Cube.
-* v1.5.4: Reward is disabled by default.
-* v2.0.0: Chance value changed from -10 to -45.
+* Description: The reward builds a Giant Chance Cube.
+* History
+  * v1.5.4: Initial addition of the reward at -10 chance
+  * v1.5.4: Reward is disabled by default
+  * v2.0.0: Chance value changed from -10 to -45
 
 ### chancecubes:Chuck_Reverse
-* v1.5.4: Initial addition of the reward as a Giant Chance Cube reward that inverts all of the blocks in a chunk into their opposites (i.e Stone to Cobblestone).
+* Description: The reward inverts all of the blocks in a chunk into their opposites (i.e Stone to Cobblestone).
+* History
+  * v1.5.4: Initial addition of the reward as a Giant Chance Cube reward
 
 ### chancecubes:Floor_Is_Lava
-* v1.5.4: Initial addition of the reward as a Giant Chance Cube reward that changed grass to lava.
-* v2.0.0: Reward now changes all non-air blocks to lava.
+* Description: The reward changes all blocks in a radius to lava by spiraling out.
+* History
+  * v1.5.4: Initial addition of the reward as a Giant Chance Cube reward that changed grass to lava
+  * v2.0.0: Reward now changes all non-air blocks to lava
 
 ### chancecubes:Ore_Pillars
-* v1.5.4: Initial addition of the reward as a Giant Chance Cube reward that creates pillars of ore!
-* v2.0.0: Pillars now contain oreDictionary ores.
-* v2.2.1: Decreased the amount of pillars that can spawn.
+* Description: The reward creates pillars of ore.
+* History
+  * v1.5.4: Initial addition of the reward as a Giant Chance Cube reward that creates pillars of ore
+  * v2.0.0: Pillars now contain oreDictionary ores
+  * v2.2.1: Decreased the amount of pillars that can spawn
 
 ### chancecubes:Fireworks
-* v1.6.1: Initial addition of the reward at 15 chance that spawns in fireworks!
-* v2.0.0: Chance value changed from 15 to 0.
+* Description: The reward spawns in fireworks.
+* History
+  * v1.6.1: Initial addition of the reward at 15 chance
+  * v2.0.0: Chance value changed from 15 to 0
 
 ### chancecubes:Hearts
-* v1.6.1: Initial addition of the reward at 0 chance that spawns heart particles!
+* Description: The reward spawns heart particles.
+* History
+  * v1.6.1: Initial addition of the reward at 0 chance
 
 ### chancecubes:Explosion
-* v1.6.1: Initial addition of the reward at 0 chance that spawns explosion particles!
+* Description: The reward spawns explosion particles.
+* History
+  * v1.6.1: Initial addition of the reward at 0 chance
 
 ### chancecubes:Chuck_Flip
-* v1.6.1: Initial addition of the reward as a Giant Chance Cube reward that flips the chunk upside down.
+* Description: The reward flips the chunk upside down.
+* History
+  * v1.6.1: Initial addition of the reward as a Giant Chance Cube reward
 
 ### chancecubes:STRING!
-* v1.6.2: Initial addition of the reward at 7 chance that spawns an 11x5x11 grid of string.
+* Description: The reward spawns an 11x5x11 grid of string.
+* History
+  * v1.6.2: Initial addition of the reward at 7 chance
 
 ### chancecubes:TNT_Bats
-* v1.6.2: Initial addition of the reward at -55 chance that summons TNT riding bats!
-* v2.0.0: Chance value changed from -55 to -50.
+* Description: The reward summons TNT riding bats.
+* History
+  * v1.6.2: Initial addition of the reward at -55 chance
+  * v2.0.0: Chance value changed from -55 to -50
 
 ### chancecubes:Nether_Jelly_Fish
-* v1.6.2: Initial addition of the reward at -55 chance that spawns lavaSlimes riding bats.
-* v2.0.0: Chance value changed from -55 to -40.
+* Description: The reward spawns lavaSlimes riding bats.
+* History
+  * v1.6.2: Initial addition of the reward at -55 chance
+  * v2.0.0: Chance value changed from -55 to -40
 
 ### chancecubes:No_Exp
-* v1.6.2: Initial addition of the reward at -40 chance that takes all of the players exp.
-* v2.3.4: Text Changed to say "Rip EXP" due to last stand no longer being an enchant
+* Description: The reward takes all of the players exp with the message "RIP EXP"
+* History
+  * v1.6.2: Initial addition of the reward at -40 chance that takes all of the players exp with the message "Screw you last stand!"
+  * v2.3.4: Text Changed to say "Rip EXP" due to last stand no longer being an enchant
 
 ### chancecubes:Pig_Of_Destiny
-* v1.6.2: Initial addition of the reward at 15 chance that spawns in a pig with thorns 100.
+* Description: The reward spawns in a pig with thorns 100.
+* History
+  * v1.6.2: Initial addition of the reward at 15 chance
 
 ### chancecubes:Squid_Horde
-* v1.6.2: Initial addition of the reward at 5 chance that spawns in a horde of squids.
-* v2.1.0: Spawns a 3x3x3 area of water around the squids.
+* Description: The reward spawns in a horde of squids with 3x3x3 area of water.
+* History
+  * v1.6.2: Initial addition of the reward at 5 chance that spawns in a horde of squids
+  * v2.1.0: Spawns a 3x3x3 area of water around the squids
 
 ### chancecubes:Smite
-* v1.6.2: Initial addition of the reward at -10 chance that smites the player and says "Thou has been smitten".
+* Description: The reward smites the player with lightning and says "Thou has been smitten"
+* History
+  * v1.6.2: Initial addition of the reward at -10 chance
 
 ### chancecubes:Path_To_Succeed
-* v1.6.2: Initial addition of the reward at 0 chance that creates the broken path to succ.....
-* v2.1.0: Reward renamed from chancecubes:Path_To_Succ to chancecubes:Path_To_Succeed.
+* Description: The reward creates the broken path to succeed
+* History
+  * v1.6.2: Initial addition of the reward at 0 chance that creates the broken path to succ.....
+  * v2.1.0: Reward renamed from chancecubes:Path_To_Succ to chancecubes:Path_To_Succeed.
 
 ### chancecubes:Juke_Box
-* v1.6.2: Initial addition of the reward at 5 chance that places a jukebox and starts playing a random record.
+* Description: The reward places a jukebox and starts playing a random record.
+* History
+  * v1.6.2: Initial addition of the reward at 5 chance
 
 ### chancecubes:D-rude_SandStorm
-* v1.6.2: Initial addition of the reward at -10 chance that spawns a 5x3x5 of falling sand on the player.
+* Description: The reward spawns a 5x3x5 of falling sand on the player.
+* History
+  * v1.6.2: Initial addition of the reward at -10 chance
 
 ### chancecubes:Book_of_Memes
 * v1.6.2: Initial addition of the reward at 0 chance that gives the player a book with a random meme.
