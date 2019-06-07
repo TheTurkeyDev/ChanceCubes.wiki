@@ -644,11 +644,11 @@ Updated to Chance Cubes version 4.0.0
 ### ~~chancecubes:Inventory_Chest~~
 * Description: The reward puts the players inventory into a chest surrounded by obsidian.
 * History
-* v1.3.6: Initial addition of the reward at -50 chance
-* v1.4.1: Chance value changed from -50 to -95
-* v2.0.0: Chance value changed from -95 to -70
-* v2.0.0: Changed the name from chancecubes:Inventory_ Chest to chancecubes:Inventory_Chest (typo fix)
-* v2.2.1: Disabled the reward for future versions due to many bugs and undesired results
+  * v1.3.6: Initial addition of the reward at -50 chance
+  * v1.4.1: Chance value changed from -50 to -95
+  * v2.0.0: Chance value changed from -95 to -70
+  * v2.0.0: Changed the name from chancecubes:Inventory_ Chest to chancecubes:Inventory_Chest (typo fix)
+  * v2.2.1: Disabled the reward for future versions due to many bugs and undesired results
 
 ### chancecubes:Item_Of_Destiny
 * Description: The reward selects a random item and enchants it with a random enchant.
