@@ -836,76 +836,110 @@ Updated to Chance Cubes version 4.0.0
   * v1.6.2: Initial addition of the reward at -10 chance
 
 ### chancecubes:Book_of_Memes
-* v1.6.2: Initial addition of the reward at 0 chance that gives the player a book with a random meme.
-* v4.0.0: Renamed from "chancecubes:Book_Of_Memes" to "chancecubes:Book_of_Memes"
+* Description: The reward gives the player a book with a random meme.
+* History
+  * v1.6.2: Initial addition of the reward at 0 chance
+  * v4.0.0: Renamed from "chancecubes:Book_Of_Memes" to "chancecubes:Book_of_Memes"
 
 ### ~~chancecubes:Remove_Useful_Stuff~~
-* v1.6.2: Initial addition of the reward at -20 chance that removes useful things like torches, slabs, chests, ect. or places a bunch of torches.
-* v2.0.0: Chance value changed from -20 to -55.
-* v2.3.4: Removed due to being a weird reward and buggy/ not reliable.
+* Description: The reward removes useful things like torches, slabs, chests, ect. or places a bunch of torches.
+* History
+  * v1.6.2: Initial addition of the reward at -20 chance
+  * v2.0.0: Chance value changed from -20 to -55
+  * v2.3.4: Removed due to being a weird reward and buggy/ not reliable
 
 ### chancecubes:Table_Flip
-* v2.0.0: Initial addition of the reward at 0 chance that flips a table!
+* Description: The reward flips a table!
+* History
+  * v2.0.0: Initial addition of the reward at 0 chance
 
 ### chancecubes:Raining_Potions
-* v2.0.0: Initial addition of the reward at 0 chance that spawns potions in cool displays.
-* v2.0.1: Reward switched from a regular Chance cubes reward to a Giant Chance Cubes reward.
-* v2.0.1: Added text to the reward that says "It's called art! Look it up!".
+* Description: The reward spawns potions in cool displays with the chat message of "It's called art! Look it up!".
+* History
+  * v2.0.0: Initial addition of the reward at 0 chance that spawns potions in cool displays
+  * v2.0.1: Reward switched from a regular Chance cubes reward to a Giant Chance Cubes reward
+  * v2.0.1: Added text to the reward that says "It's called art! Look it up!"
 
 ### chancecubes:Torches_To_Creepers
-* v2.0.0: Initial addition of the reward at -40 chance that turns light emitting blocks to Creepers.
-* v2.1.2: Blacklisted lava and tile entities from the blocks that can be replaced.
+* Description: The reward turns light emitting blocks to Creepers.
+* History
+  * v2.0.0: Initial addition of the reward at -40 chance
+  * v2.1.2: Blacklisted lava and tile entities from the blocks that can be replaced
 
 ### chancecubes:Chuck_Flip
-* v2.0.0: Initial addition of the reward as a Giant Chance Cube reward that spawns a sphere/ball of a random oreDictionary ore.
+* Description: The reward spawns a sphere/ball of a random oreDictionary ore.
+* History
+  * v2.0.0: Initial addition of the reward as a Giant Chance Cube reward
 
 ### chancecubes:Maze
-* v2.0.1: Initial addition of the reward at -25 chance that creates and spawns a maze that the player must solve... or will die.
-* v2.1.1: Lowered the time to beat the maze from 1 minute to 45 seconds.
-* v4.0.0: Reward now has a countdown with the time left above the hotbar
+* Description: The reward creates and spawns a maze that the player must solve... or will die.
+* History
+  * v2.0.1: Initial addition of the reward at -25 chance
+  * v2.1.1: Lowered the time to beat the maze from 1 minute to 45 seconds
+  * v4.0.0: Reward now has a countdown with the time left above the hot bar
 
 ### chancecubes:DIY_Pie
-* v2.1.0: Initial addition of the reward at 5 chance that spawns a pumpkin, sugar cane, and a chicken.
+* Description: The reward spawns a pumpkin, sugar cane, and a chicken.
+* History
+  * v2.1.0: Initial addition of the reward at 5 chance
 
 ### chancecubes:Help_Me
-* v2.1.0: Initial addition of the reward at 0 chance that spawns a trapped villager with lit TNT.
+* Description: The reward spawns a trapped villager with lit TNT.
+* History
+  * v2.1.0: Initial addition of the reward at 0 chance
 
 ### chancecubes:One_Is_Lucky
 * Reference to one of the infamous rewards from luckyblocks.
-* v2.1.0: Initial addition of the reward at 0 chance that spawns 2 Chance cubes. 1 at 100 chance, the other at -100 chance. Once one is broken the other get removed.
-* v2.1.1: Added the text "A Lucky Block Salute".
+* Description: The reward spawns 2 Chance cubes with the message "A Lucky Block Salute". 1 cube has a 100 chance value, the other has a -100 chance value. Once one is broken the other get removed.
+* History
+  * v2.1.0: Initial addition of the reward at 0 chance that spawns 2 Chance cubes. 1 at 100 chance, the other at -100 chance. Once one is broken the other get removed.
+  * v2.1.1: Added the text "A Lucky Block Salute".
 
 ### chancecubes:Rotten_Food
-* v2.1.0: Initial addition of the reward at -30 chance that changes all food in the player's inventory to rotten flesh.
+* Description: The reward changes all food in the player's inventory to rotten flesh.
+* History
+  * v2.1.0: Initial addition of the reward at -30 chance
 
 ### chancecubes:Sky_Block
-* v2.1.3: Initial addition of the reward at 10 chance that spawns and places the player on a skyblock above where the cube was opened.
-* v4.0.0: Renamed from "chancecubes:SkyBlock" to "chancecubes:Sky_Block"
+* Description: The reward spawns and places the player on a skyblock above where the cube was opened.
+* History
+  * v2.1.3: Initial addition of the reward at 10 chance
+  * v4.0.0: Renamed from "chancecubes:SkyBlock" to "chancecubes:Sky_Block"
 
-### chancecubes:Fluid_Tower
-* v2.1.3: Initial addition of the reward for the Giant Chance cube that spawns a pillar of various fluids.
-* v2.3.4: Removed and replaced with fluid sphere rewards
+### ~~chancecubes:Fluid_Tower~~
+* Description: The reward spawns a pillar of various fluids.
+* History
+  * v2.1.3: Initial addition of the reward for the Giant Chance cube
+  * v2.3.4: Removed and replaced with fluid sphere rewards
 
 ### chancecubes:Item_Rename
-* v2.1.3: Initial addition of the reward at -35 chance that renames random items from the players inventory.
-* v2.2.1: Added more options to the names.
-* v2.2.1: Added an easter egg when the player's inventory is empty.
-* v2.3.2: Added more options to the names.
-* v2.3.4: Added more options to the names.
-* v2.3.6: Added more options to the names.
-* v4.0.0: Chance value changed from -35 to 10.
+* Description: The reward renames random items from the players inventory.
+* History
+  * v2.1.3: Initial addition of the reward at -35 chance
+  * v2.2.1: Added more options to the names
+  * v2.2.1: Added an easter egg when the player's inventory is empty
+  * v2.3.2: Added more options to the names
+  * v2.3.4: Added more options to the names
+  * v2.3.6: Added more options to the names
+  * v4.0.0: Chance value changed from -35 to 10
 
 ### chancecubes:Watch_World_Burn
-* v2.2.1: Initial addition of the reward at -5 chance that places lots of fire beneath the player.
+* Description: The reward places lots of fire beneath the player.
+* History
+  * v2.2.1: Initial addition of the reward at -5 chance
 
 ### chancecubes:Question:
-* v2.2.1: Initial addition of the reward at -30 chance that asks the player a question and kills them if they get it wrong.
-* v2.3.2: Added multiple acceptable answers for some questions.
-* v2.3.4: Reward now gives an item if you get it right.
-* v4.0.0: Reward now has a countdown with the time left above the hotbar
+* Description: The reward asks the player a question and kills them if they get it wrong.
+* History
+  * v2.2.1: Initial addition of the reward at -30 chance
+  * v2.3.2: Added multiple acceptable answers for some questions
+  * v2.3.4: Reward now gives an item if you get it right
+  * v4.0.0: Reward now has a countdown with the time left above the hotbar
 
 ### chancecubes:SpongeBob_SquarePants
-* v2.3.2: Initial addition of the reward at 15 chance that spawns in 2 SpongeBob related items.
+* Description: The reward spawns in 2 SpongeBob related items.
+* History
+  * v2.3.2: Initial addition of the reward at 15 chance
 
 ### chancecubes:Hot_Tub
 * v2.3.2: Initial addition of the reward at -15 chance that spawns water that later turns into lava.
