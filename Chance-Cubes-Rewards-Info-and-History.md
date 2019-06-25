@@ -942,164 +942,263 @@ Updated to Chance Cubes version 4.0.0
   * v2.3.2: Initial addition of the reward at 15 chance
 
 ### chancecubes:Hot_Tub
-* v2.3.2: Initial addition of the reward at -15 chance that spawns water that later turns into lava.
+* Description: The reward spawns water that later turns into lava.
+* History
+  * v2.3.2: Initial addition of the reward at -15 chance
 
 ### chancecubes:Quidditch
-* v2.3.2: Initial addition of the reward at 0 chance that spawns Witches riding Bats.
+* Description: The reward spawns Witches riding Bats.
+* History
+  * v2.3.2: Initial addition of the reward at 0 chance
 
 ### chancecubes:One_Man_Army
-* v2.3.2: Initial addition of the reward at -10 chance that spawns a pigman with lots of other invisible Pigmen.
+* Description: The reward spawns a pigman with lots of other invisible Pigmen.
+* History
+  * v2.3.2: Initial addition of the reward at -10 chance
 
 ### chancecubes:Double_Rainbow
-* v2.3.2: Initial addition of the reward at 15 chance that spawns a double rainbow!
+* Description: The reward spawns a double rainbow!
+* History
+  * v2.3.2: Initial addition of the reward at 15 chance
 
 ### chancecubes:Wolves_To_Creepers
-* v2.3.2: Initial addition of the reward at -20 chance that spawns a bunch of wolves that later turn into creepers.
+* Description: The reward spawns a bunch of wolves that later turn into creepers.
+* History
+  * v2.3.2: Initial addition of the reward at -20 chance
 
 ### chancecubes:Did_You_Know
-* v2.3.3: Initial addition of the reward at 0 chance that spawns a book with an interesting fact.
-* v2.3.5: Added more facts.
+* Description: The reward spawns a book with an interesting fact.
+* History
+  * v2.3.3: Initial addition of the reward at 0 chance
+  * v2.3.5: Added more facts.
 
 ### chancecubes:Silvermite_Stacks
-* v2.3.3: Initial addition of the reward at -15 chance that spawns a stacks of silverfish and endermites.
+* Description: The reward spawns a stacks of silverfish and endermites.
+* History
+  * v2.3.3: Initial addition of the reward at -15 chance
 
 ### chancecubes:Take_This
-* v2.3.3: Initial addition of the reward at 55 chance that spawns item frames with the components to build a diamond sword.
+* Description: The reward spawns item frames with the components to build a diamond sword.
+* History
+  * v2.3.3: Initial addition of the reward at 55 chance
 
 ### chancecubes:Armor_Stand_Armor
-* v2.3.3: Initial addition of the reward at 40 chance that spawns armor stands with random armor and items.
-* v4.0.0: When an armor stand spawns with a players head its the player head of a select mod supporter or helper.
+* Description: The reward spawns armor stands with random armor and items.
+* History
+  * v2.3.3: Initial addition of the reward at 40 chance
+  * v4.0.0: When an armor stand spawns with a players head its the player head of a select mod supporter or helper.
 
 ### chancecubes:Village
-* v2.3.3: Initial addition of the reward for the Giant Chance Cube that spawns in a village.
+* Description: The reward spawns in a village.
+* History
+  * v2.3.3: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Cats_And_Dogs
-* v2.3.4: Initial addition of the reward at -45 chance that makes it rain cats and dogs.
-* v3.2.2: Updated the pool of names that are chosen from.
-* v4.0.0: Chance value changed from -45 to 15.
+* Description: The reward makes it rain cats and dogs.
+* History
+  * v2.3.4: Initial addition of the reward at -45 chance
+  * v3.2.2: Updated the pool of names that are chosen from
+  * v4.0.0: Chance value changed from -45 to 15
 
 ### chancecubes:Invizible_Silverfish
-* v2.3.4: Initial addition of the reward at -45 chance that spawns invisible silverfish riding visible ones
+* Description: The reward spawns invisible silverfish riding visible ones.
+* History
+  * v2.3.4: Initial addition of the reward at -45 chance
 
 ### chancecubes:Fluid_Sphere
-* v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a glass sphere full of a liquid.
+* Description: The reward spawns a glass sphere full of a liquid.
+* History
+  * v2.3.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Mixed_Fluid_Sphere
-* v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a glass sphere full of a random liquids.
+* Description: The reward spawns a glass sphere full of a random liquids.
+* History
+  * v2.3.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Invizible_Silverfish
-* v3.0.1: Initial addition of the reward at 0 chance that flips a coin and depending on the users guess, will give an item or spawn TNT.
+* Description: The reward flips a coin and depending on the users guess, will give an item or spawn TNT.
+* History
+  * v3.0.1: Initial addition of the reward at 0 chance
 
 ### chancecubes:Arrow_Trap
-* v3.1.0: Initial addition of the reward at -5 chance that spawns a structure with dispenser and arrows surrounding the player.
+* Description: The reward spawns a structure with dispenser and arrows surrounding the player.
+* History
+  * v3.1.0: Initial addition of the reward at -5 chance
 
 ### chancecubes:Trampoline
-* v3.1.0: Initial addition of the reward at 15 chance that spawns a structure with obsidian and slime blocks to bounce the player.
+* Description: The reward spawns a structure with obsidian and slime blocks to bounce the player.
+* History
+  * v3.1.0: Initial addition of the reward at 15 chance
 
 ### chancecubes:Skeleton_Bats
-* v3.1.0: Initial addition of the reward at -50 chance that spawns a skeletons riding bats.
+* Description: The reward spawns a skeletons riding bats.
+* History
+  * v3.1.0: Initial addition of the reward at -50 chance
 
 ### ~~chancecubes:Death_Skeleton~~
-* v3.1.0: Initial addition of the reward at -60 chance that spawns a buffed wither skeleton with the name Death.
-* v3.2.3: Removed due to issues with the reward.
+* Description: The reward spawns a buffed wither skeleton with the name Death.
+* History
+  * v3.1.0: Initial addition of the reward at -60 chance
+  * v3.2.3: Removed due to issues with the reward
 
 ### chancecubes:Cave_Spider_Web
-* v3.1.0: Initial addition of the reward at -10 chance that spawns cave spiders and webs.
+* Description: The reward spawns cave spiders and webs.
+* History
+  * v3.1.0: Initial addition of the reward at -10 chance
 
 ### chancecubes:Cookie-splosion
-* v3.1.0: Initial addition of the reward at 35 chance that spawns an explosion of cookies.
+* Description: The reward spawns an explosion of cookies.
+* History
+  * v3.1.0: Initial addition of the reward at 35 chance
 
 ### chancecubes:Random_Status_Effect
-* v3.1.0: Initial addition of the reward at 0 chance that gives the player a random status effect from the game.
+* Description: The reward gives the player a random status effect from the game.
+* History
+  * v3.1.0: Initial addition of the reward at 0 chance
 
 ### chancecubes:Countdown
-* v3.1.0: Initial addition of the reward at 15 chance that counts down to 0 and performs a random action.
-* v4.0.0: Reward now countdowns using the vanilla title feature in the middle of the screen
+* Description: The reward counts down to 0 and performs a random action.
+* History
+  * v3.1.0: Initial addition of the reward at 15 chance
+  * v4.0.0: Reward now countdowns using the vanilla title feature in the middle of the screen
 
 ### chancecubes:Dig_Build_Reward
-* v3.1.0: Initial addition of the reward at -5 chance that requires the player to either dig down or build up a certain amount of blocks.
-* v4.0.0: Reward now has a countdown with the time left above the hotbar
+* Description: The reward requires the player to either dig down or build up a certain amount of blocks.
+* History
+  * v3.1.0: Initial addition of the reward at -5 chance
+  * v4.0.0: Reward now has a countdown with the time left above the hotbar
 
 ### chancecubes:Item_Chest
-* v3.1.0: Initial addition of the reward at 25 chance that spawns a chest spitting out items.
+* Description: The reward spawns a chest spitting out items.
+* History
+  * v3.1.0: Initial addition of the reward at 25 chance
 
 ### chancecubes:Magic_Feet
-* v3.1.0: Initial addition of the reward at 70 chance that spawns random ores at the players feet for 15 seconds.
-* v4.0.0: Reward now has a countdown with the time left above the hotbar
-* v4.0.0: Chance value changed from 70 to 85.
+* Description: The reward spawns random ores at the players feet for 15 seconds.
+* History
+  * v3.1.0: Initial addition of the reward at 70 chance
+  * v4.0.0: Reward now has a countdown with the time left above the hotbar
+  * v4.0.0: Chance value changed from 70 to 85
 
 ### chancecubes:Firework_Show
-* v2.3.4: Initial addition of the reward for the Giant Chance Cube that spawns a firework show.
+* Description: The reward spawns a firework show.
+* History
+  * v2.3.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Cube_Rename
-* v3.1.1: Initial addition of the reward at 70 chance that gives the player renamed Chance Cubes.
+* Description: The reward gives the player renamed Chance Cubes.
+* History
+  * v3.1.1: Initial addition of the reward at 70 chance
 
 ### chancecubes:Guardians
-* v3.2.1: Initial addition of the reward at -10 chance that spawns water and gaurdians.
+* Description: The reward spawns water and gaurdians.
+* History
+  * v3.2.1: Initial addition of the reward at -10 chance
 
 ### chancecubes:Arrow_Spray
-* v3.2.1: Initial addition of the reward at -5 chance that spawns a spray of arrows.
+* Description: The reward spawns a spray of arrows.
+* History
+  * v3.2.1: Initial addition of the reward at -5 chance
 
 ### chancecubes:Traveller
-* v3.2.1: Initial addition of the reward at 15 chance that spawns a chest out in the world with random items inside and gives the player the coordinates to the chest.
-* v3.2.3: Minimum and maximum distance away from player that the chest spawns is lowered by 800 blocks
+* Description: The reward spawns a chest out in the world with random items inside and gives the player the coordinates to the chest.
+* History
+  * v3.2.1: Initial addition of the reward at 15 chance
+  * v3.2.3: Minimum and maximum distance away from player that the chest spawns is lowered by 800 blocks
 
 ### chancecubes:Woodland_Mansion
-* v3.2.4: Initial addition of the reward for the Giant Chance Cube that spawns in a Woodland Mansion.
+* Description: The reward spawns in a Woodland Mansion.
+* History
+  * v3.2.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Sphere_Snake
-* v3.2.4: Initial addition of the reward for the Giant Chance Cube that spawns in blocks that randomly grow and snake around for a short period of time.
+* Description: The reward spawns in blocks that randomly grow and snake around for a short period of time.
+* History
+  * v3.2.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Random_Explosion
-* v3.2.4: Initial addition of the reward for the Giant Chance Cube that builds up suspense with lava pops and explosion effects and sounds before finally exploding with a random effect.
+* Description: The reward builds up suspense with lava pops and explosion effects and sounds before finally exploding with a random effect.
+* History
+  * v3.2.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Beacon_Arena
-* v3.2.4: Initial addition of the reward for the Giant Chance Cube that builds a large circular arena with 4 small beacons and 1 large beacon in the middle. The arena floor is made up of random blocks.
+* Description: The reward builds a large circular arena with 4 small beacons and 1 large beacon in the middle. The arena floor is made up of random blocks.
+* History
+  * v3.2.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:World_Infection
-* v3.2.4: Initial addition of the reward for the Giant Chance Cube that infects nearby blocks and changes them into another block and then infects adjacent blocks and expands outwards.
+* Description: The reward infects nearby blocks and changes them into another block and then infects adjacent blocks and expands outwards.
+* History
+  * v3.2.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Block_Thrower
-* v3.2.4: Initial addition of the reward for the Giant Chance Cube that slowly levitates more and morefl blocks in a square radius from the block and then after a certain amount of time explodes the blocks and drops a random surprise.
+* Description: The reward slowly levitates more and more blocks in a square radius from the block and then after a certain amount of time explodes the blocks and drops a random surprise.
+* History
+  * v3.2.4: Initial addition of the reward for the Giant Chance Cube
 
 ### chancecubes:Wither_Status_Effect
-* v4.0.0: Initial addition of the reward at -25 chance that gives all players in a 30 block radius wither 1 or 2 for 2.5, 5, 6, 7.5 or 10 seconds
+* Description: The reward gives all players in a 30 block radius wither 1 or 2 for 2.5, 5, 6, 7.5 or 10 seconds.
+* History
+  * v4.0.0: Initial addition of the reward at -25 chance that 
 
 ### chancecubes:Ice_Cold
-* v4.0.0: Initial addition of the reward at -10 chance that spawns a 5 x 5 x 3 area of ice blocks around the player with the message "<Shinauko> You're as cold as ice"
+* Description: The reward spawns a 5 x 5 x 3 area of ice blocks around the player with the message "<Shinauko> You're as cold as ice"
+* History
+  * v4.0.0: Initial addition of the reward at -10 chance
 
 ### chancecubes:CARPET!
-* v4.0.0: Initial addition of the reward at 7 chance that spawns an 11x5x11 grid of carpet around the player.
-
+* Description: The reward spawns an 11x5x11 grid of carpet around the player.
+* History
+  * v4.0.0: Initial addition of the reward at 7 chance that 
 ### chancecubes:Matching
-* v4.0.0: Initial addition of the reward at 0 chance that has the player play a matching memory mini game. The player is given a short period of time to memorize 9 wool blocks then after the time is up, the wool block turn into glass and the player must break the glass in pairs to beat the game.
+* Description: The reward has the player play a matching memory mini game. The player is given a short period of time to memorize 9 wool blocks then after the time is up, the wool block turn into glass and the player must break the glass in pairs to beat the game.
+* History
+  * v4.0.0: Initial addition of the reward at 0 chance that 
 
 ### chancecubes:Mob_Tower
-* v4.0.0: Initial addition of the reward at 0 chance that spawns a tower of mobs riding each other with each mob in the tower being chosen randomly
+* Description: The reward spawns a tower of mobs riding each other with each mob in the tower being chosen randomly.
+* History
+  * v4.0.0: Initial addition of the reward at 0 chance
 
 ### chancecubes:Monty_Hall
-* v4.0.0: Initial addition of the reward at 0 chance that spawns in 3 stone with 3 buttons. When the use presses a button the player with either get a random item, a message saying "You walk away to live another day..." or a Lit TNT where they stand.
+* Description: The reward spawns in 3 stone with 3 buttons. When the use presses a button the player with either get a random item, a message saying "You walk away to live another day..." or a Lit TNT where they stand.
+* History
+  * v4.0.0: Initial addition of the reward at 0 chance
 
 ### chancecubes:Tic_Tac_Toe
-* v4.0.0: Initial addition of the reward at 0 chance that spawns a tic tac toe board and has the player play against the computer. The Player plays first and once they place a block the computer will automatically place their block. If the player wins they get 500 Diamonds, but if they lose they get nothing.
+* Description: The reward spawns a tic tac toe board and has the player play against the computer. The Player plays first and once they place a block the computer will automatically place their block. If the player wins they get 500 Diamonds, but if they lose they get nothing.
+* History
+  * v4.0.0: Initial addition of the reward at 0 chance
 
 ### chancecubes:Lingering_Potions_Ring
-* v4.0.0: Initial addition of the reward at -10 chance that spawns lingering potions and makes a ring around the player.
+* Description: The reward spawns lingering potions and makes a ring around the player.
+* History
+  * v4.0.0: Initial addition of the reward at -10 chance that 
 
 ### chancecubes:Mob_Abilities_Effects
-* v4.0.0: Initial addition of the reward at -15 chance that spawns a random mob with a random special effect\
+* Description: The reward spawns a random mob with a random special effect.
+* History
+  * v4.0.0: Initial addition of the reward at -15 chance
 
 ### chancecubes:Divine_Helmet
-* v4.0.0: Initial addition of the reward at 95 chance that drops a diamond helmet with 2 durability, protection 10, unbreaking 10 and aqua affinity 10.
+* Description: The reward drops a diamond helmet with 2 durability, protection 10, unbreaking 10 and aqua affinity 10.
+* History
+  * v4.0.0: Initial addition of the reward at 95 chance
 
 ### chancecubes:Divine_Chestplate
-* v4.0.0: Initial addition of the reward at 95 chance that drops a diamond chestplate with 2 durability, blast protection 10, thorns 10, and unbreaking 10.
+* Description: The reward drops a diamond chestplate with 2 durability, blast protection 10, thorns 10, and unbreaking 10.
+* History
+  * v4.0.0: Initial addition of the reward at 95 chance
 
 ### chancecubes:Divine_Leggings
-* v4.0.0: Initial addition of the reward at 95 chance that drops diamond leggings with 2 durability, projectile protection 10, and unbreaking 10.
+* Description: The reward drops diamond leggings with 2 durability, projectile protection 10, and unbreaking 10.
+* History
+  * v4.0.0: Initial addition of the reward at 95 chance
 
 ### chancecubes:Divine_Boots
-* v4.0.0: Initial addition of the reward at 95 chance that drops diamond boots with 2 durability, fire protection 10, unbreaking 10, feather falling 10, and depth strider 10.
+* Description: The reward drops diamond boots with 2 durability, fire protection 10, unbreaking 10, feather falling 10, and depth strider 10.
+* History
+  * v4.0.0: Initial addition of the reward at 95 chance
 
 # Default Modded Rewards
 
