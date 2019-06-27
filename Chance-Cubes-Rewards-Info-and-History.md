@@ -250,7 +250,7 @@ Updated to Chance Cubes version 4.0.0
   * v2.1.0: Spawns an 11x11 box around the player
   * v4.0.0: After anvils fall, the reward clears its self and resets blocks that it replaced to their original states
   * v4.0.0: Renamed from "chancecubes:AnvilRain" to "chancecubes:Anvil_Rain"
-* Profile Config Options
+* Profile Properties
   * num_anvils: Number of anvils that try to get spawned. Min:0, Max:100. Do note, that 2 anvils are spawned regardless of this number, one over the player and one over the block, and do not count towards the total number of anvils. Also note that you are not guaranteed the number you put in due to the reward simply trying x number of random locations and ignoring duplicate locations.
 
 ### chancecubes:Bedrock
@@ -987,6 +987,13 @@ Updated to Chance Cubes version 4.0.0
 * History
   * v2.3.3: Initial addition of the reward at 40 chance
   * v4.0.0: When an armor stand spawns with a players head its the player head of a select mod supporter or helper.
+* Reward Properties
+  * names: JSON Array of Strings - List of names to be given to the armor stands and player heads
+  * head_item_stacks: JSON Array of ItemStack NBT - List of item stacks that could appear on the armor stands head
+  * chest_item_stacks: JSON Array of ItemStack NBT - List of item stacks that could appear on the armor stands chest slot
+  * leg_item_stacks: JSON Array of ItemStack NBT - List of item stacks that could appear on the armor stands leg slot
+  * boot_item_stacks: JSON Array of ItemStack NBT - List of item stacks that could appear on the armor stands boots slot
+  * hand_item_stacks:  JSON Array of ItemStack NBT - List of item stacks that could appear in either of the armor stands hand slots
 
 ### chancecubes:Village
 * Description: The reward spawns in a village.
