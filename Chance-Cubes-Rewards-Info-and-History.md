@@ -840,6 +840,8 @@ Updated to Chance Cubes version 4.0.0
 * History
   * v1.6.2: Initial addition of the reward at 0 chance
   * v4.0.0: Renamed from "chancecubes:Book_Of_Memes" to "chancecubes:Book_of_Memes"
+* Reward Properties:
+  * memes: JSON Array of Strings - Additional possible options of text that the book of memes can contain
 
 ### ~~chancecubes:Remove_Useful_Stuff~~
 * Description: The reward removes useful things like torches, slabs, chests, ect. or places a bunch of torches.
