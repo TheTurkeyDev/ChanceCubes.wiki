@@ -251,7 +251,7 @@ Updated to Chance Cubes version 4.0.0
   * v4.0.0: After anvils fall, the reward clears its self and resets blocks that it replaced to their original states
   * v4.0.0: Renamed from "chancecubes:AnvilRain" to "chancecubes:Anvil_Rain"
 * Profile Config Options
-  * num_anvils: Number of anvils that get spawned. Min:0, Max:20. Do note, that 2 anvils are spawned regardless of this number, one over the player and one over the block, and do not count towards the total number of anvils.
+  * num_anvils: Number of anvils that try to get spawned. Min:0, Max:100. Do note, that 2 anvils are spawned regardless of this number, one over the player and one over the block, and do not count towards the total number of anvils. Also note that you are not guaranteed the number you put in due to the reward simply trying x number of random locations and ignoring duplicate locations.
 
 ### chancecubes:Bedrock
 * Description: The reward replaces the Chance Cube with a piece of Bedrock
