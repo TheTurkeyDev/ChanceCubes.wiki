@@ -104,6 +104,8 @@ Updated to Chance Cubes version 4.0.0
   * v1.4.1: Chance value changed from 45 to 80.
   * v2.0.0: Chance value changed from 80 to 20.
   * v2.1.3: Reward now places a cake and has a 10% chance to turn into a Creeper when ate.
+* Profile Properties
+  * lie_chance: The percentage chance that the cake will turn into a creeper when eaten. Default 10% chance, min 0, max 100
 
 ### chancecubes:Enchanting
 * Description: The reward drops a enchantment table.
@@ -586,6 +588,8 @@ Updated to Chance Cubes version 4.0.0
   * v1.2.2: Initial addition of the reward at -70 chance
   * v1.3.4: Creepers now have a short period of invincibility
   * v1.4.1: Chance value changed from -70 to -85
+* Profile Properties
+  * charged_chance: Chance that a spawned creeper is charged. Default: 10, Min 0, Max: 100
 
 ### chancecubes:Half_Heart
 * Description: The reward set's the player to half a heart.
@@ -1098,6 +1102,9 @@ Updated to Chance Cubes version 4.0.0
 * Description: The reward gives the player renamed Chance Cubes.
 * History
   * v3.1.1: Initial addition of the reward at 70 chance
+* Profile Properties
+  * chance_syn: List of words that could replace "Chance" in "Chance Cubes"
+  * cube_syn: List of words that could replace "Cubes" in "Chance Cubes"
 
 ### chancecubes:Guardians
 * Description: The reward spawns water and gaurdians.
