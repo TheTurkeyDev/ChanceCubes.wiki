@@ -275,6 +275,8 @@ Updated to Chance Cubes version 4.0.0
   * v2.0.0: Chance value changed from -85 to -60.
   * v2.3.4: Herobrine can now change his mind and return.
   * v4.0.0: Chance value changed from -60 to -65.
+* Profile Properties
+  * is_real: Percentage chance that Herobrine is real and spawns. Default: 20, Min: 0, Max: 100
 
 ### chancecubes:Tnt_Structure
 * Description: The reward spawns falling TNT blocks with Redstone blocks falling on top of them shortly after.
@@ -1080,6 +1082,9 @@ Updated to Chance Cubes version 4.0.0
 * History
   * v3.1.0: Initial addition of the reward at -5 chance
   * v4.0.0: Reward now has a countdown with the time left above the hotbar
+* Profile Properties
+  * min: The minimum random distance that the player has to dig or build to. Default: 5, Min: 0, Max: 100
+  * max: The maximum random distance that the player has to dig or build to. Default: 25, Min: 0, Max: 100
 
 ### chancecubes:Item_Chest
 * Description: The reward spawns a chest spitting out items.
