@@ -31,9 +31,9 @@ Please note, if you are familiar with how the JSON file format works, you are be
 
 * [Reward Profiles Overview](Reward-Profiles-Overview)
 * [Enable/ Disable Rewards]()
-* [Change Reward Properties]()
 * [Sub Profiles]()
 * [Triggers]()
+* [Change Reward Properties]()
 
 # In-Game Items, Blocks, and Features.
 * [Chance Cube](Chance-Cube)
