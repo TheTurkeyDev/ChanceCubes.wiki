@@ -25,5 +25,5 @@ Before we can get into enabling rewards or changing their properties, we need to
 ``` "<PROFILE_ID>": {
         "name": "<PROFILE_NAME>",
         "description": "<PROFILE_DESCRIPTION>"
-    }```
+    } ```
 Replace <PROFILE_ID>, <PROFILE_NAME>, and <PROFILE_DESCRIPTION> with you own information. <PROFILE_ID> is simply the id that this profile will be referenced by. I would recommend making it all lower case and using _ instead of spaces. <PROFILE_NAME> is the  displayed name of your Profile. Feel free to make this whatever you'd like to. Lastly <PROFILE_DESCRIPTION> is just to give a handy short description of what the profile does. Again feel free to make this whatever you'd like. That's it! You now have a basic profile that should load up and be recognized by Chance Cubes! Now lets get onto making actually do something!
