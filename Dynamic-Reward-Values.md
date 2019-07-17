@@ -9,23 +9,23 @@ Currently 2 types of dynamic values. One is a random value from a defined range,
 ### Range
 For the defined range, this works with all value types with Integer and Float taking in their respective types while String and NBT Types work solely with integers. Boolean types will simply return true or false. The defined rage can be defined in one of two ways, with just an upper bound (exclusive) or both an upper (exclusive) and lower (inclusive) bound. Examples given below:
 
-#### Without Dynamic Value:
+Without Dynamic Value:
 
 `"delay":1`
 
-#### With Dynamic Integer Value and only upper bound:
+With Dynamic Integer Value and only upper bound:
 
 `"delay":"%%RND(5)%%" //Will produce a number from 0 - 4`
 
-#### With Dynamic Integer Value and both upper and lower bound:
+With Dynamic Integer Value and both upper and lower bound:
 
 `"delay":"%%RND(1,5)%%" //Will produce a number from 1 - 4`
 
-#### With Dynamic Float Value and only upper bound:
+With Dynamic Float Value and only upper bound:
 
 `"pitch":"%%RND(5.5)%%" //Will produce a number from 0.0 - 5.4999...`
 
-#### With Dynamic Float Value and both upper and lower bound:
+With Dynamic Float Value and both upper and lower bound:
 
 `"delay":"%%RND(1,5.5)%%" //Will produce a number from 1 - 5.499...`
 
