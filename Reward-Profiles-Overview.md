@@ -19,3 +19,10 @@ By default, Chance Cubes uses Triggers to automatically disable rewards that wou
 Sometimes also referred to as Profile Properties, Reward Properties are what allow you to change specific things about each of the reward to either make it easier or harder, or make it more balanced for a pack so that you don't have to disable the reward outright. These properties are mainly only small things that while they may change aspects of the reward, they should never change it so much that it feels like an entirely different or new reward.
 
 Now that we know the basics about Profiles, lets get into making one!
+
+## Base Profile Structure
+Before we can get into enabling rewards or changing their properties, we need to setup a profile with the essential elements so that the mod can successfully read and load the profile. First navigate to the Chance Cubes config folder and then into the Profiles folder. Now create a new file. Feel free to name it what ever you would like, just make sure its a .json filetype and extension. Now lets get to editing the file, so open it in whatever text editor you like. Profiles are in the JSON file format, so if you are experience with that, you should feel right at home. If not, not worries, its a fairly easy format to learn, in fact I would look up just a general tutorial on it as I can be learned and understood in under an hour. Now lets add the base text:
+`    "<PROFILE_ID>": {
+        "name": "<PROFILE_NAME>",
+        "description": "<PROFILE_DESCRIPTION>"
+    }`
