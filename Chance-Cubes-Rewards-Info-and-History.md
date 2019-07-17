@@ -104,7 +104,7 @@ Updated to Chance Cubes version 4.0.0
   * v1.4.1: Chance value changed from 45 to 80.
   * v2.0.0: Chance value changed from 80 to 20.
   * v2.1.3: Reward now places a cake and has a 10% chance to turn into a Creeper when ate.
-* Profile Properties
+* Reward Properties
   * lie_chance: The percentage chance that the cake will turn into a creeper when eaten. Default 10% chance, min 0, max 100
 
 ### chancecubes:Enchanting
@@ -252,7 +252,7 @@ Updated to Chance Cubes version 4.0.0
   * v2.1.0: Spawns an 11x11 box around the player
   * v4.0.0: After anvils fall, the reward clears its self and resets blocks that it replaced to their original states
   * v4.0.0: Renamed from "chancecubes:AnvilRain" to "chancecubes:Anvil_Rain"
-* Profile Properties
+* Reward Properties
   * num_anvils: Number of anvils that try to get spawned. Min:0, Max:100. Do note, that 2 anvils are spawned regardless of this number, one over the player and one over the block, and do not count towards the total number of anvils. Also note that you are not guaranteed the number you put in due to the reward simply trying x number of random locations and ignoring duplicate locations.
 
 ### chancecubes:Bedrock
@@ -275,7 +275,7 @@ Updated to Chance Cubes version 4.0.0
   * v2.0.0: Chance value changed from -85 to -60.
   * v2.3.4: Herobrine can now change his mind and return.
   * v4.0.0: Chance value changed from -60 to -65.
-* Profile Properties
+* Reward Properties
   * is_real: Percentage chance that Herobrine is real and spawns. Default: 20, Min: 0, Max: 100
 
 ### chancecubes:Tnt_Structure
@@ -590,7 +590,7 @@ Updated to Chance Cubes version 4.0.0
   * v1.2.2: Initial addition of the reward at -70 chance
   * v1.3.4: Creepers now have a short period of invincibility
   * v1.4.1: Chance value changed from -70 to -85
-* Profile Properties
+* Reward Properties
   * charged_chance: Chance that a spawned creeper is charged. Default: 10, Min 0, Max: 100
 
 ### chancecubes:Half_Heart
@@ -1082,7 +1082,7 @@ Updated to Chance Cubes version 4.0.0
 * History
   * v3.1.0: Initial addition of the reward at -5 chance
   * v4.0.0: Reward now has a countdown with the time left above the hotbar
-* Profile Properties
+* Reward Properties
   * min: The minimum random distance that the player has to dig or build to. Default: 5, Min: 0, Max: 100
   * max: The maximum random distance that the player has to dig or build to. Default: 25, Min: 0, Max: 100
 
@@ -1107,7 +1107,7 @@ Updated to Chance Cubes version 4.0.0
 * Description: The reward gives the player renamed Chance Cubes.
 * History
   * v3.1.1: Initial addition of the reward at 70 chance
-* Profile Properties
+* Reward Properties
   * chance_syn: List of words that could replace "Chance" in "Chance Cubes"
   * cube_syn: List of words that could replace "Cubes" in "Chance Cubes"
 
