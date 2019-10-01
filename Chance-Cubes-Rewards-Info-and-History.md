@@ -541,6 +541,8 @@ Updated to Chance Cubes version 4.0.0
   * v1.4.3: Added a 4% chance for the TNT to be real
   * v1.5.3: Changed the percentage for the tnt to be real from 4% to 20%
   * v4.0.0: Renamed from "chancecubes:TrollTNT" to "chancecubes:Troll_TNT"
+* Reward Properties:
+  * real_out_of: The 1 in x chance that the tnt has to be real. default: 5, min: 1, max: 1000
 
 ### chancecubes:Wither
 * Reference to the streamer KiwiFails and YouTuber Keehan
@@ -550,6 +552,8 @@ Updated to Chance Cubes version 4.0.0
   * v1.6.2: Chance that the wither stays in the world increased from 4% to 5%.
   * v2.0.0: Chance that the wither stays in the world increased from 5% to 10%.
   * v2.3.2: Added Kehaan as a possible name along with Kiwi.
+* Reward Properties:
+  * real_out_of: The 1 in x chance that the wither has to be real. default: 10, min: 1, max: MAX_INT
 
 ### chancecubes:Fake_TNT
 * Description: The reward plays the sound of tnt being primed.
@@ -608,6 +612,9 @@ Updated to Chance Cubes version 4.0.0
   * v1.6.2: Delay is now random
   * v2.0.0: Chance value changed from -50 to -30
   * v2.3.4: Added more outcome possibilities
+* Reward Properties:
+  * min_duration: The minimum amount of time before the reward triggers the second effect in ticks. default: 1000, min: 0, max: MAX_INT - 1
+  * max_duration: The maximum amount of time before the reward triggers the second effect in ticks. default: 5000, min: 1, max: MAX_INT
 
 ### chancecubes:Charged_Creeper
 * Description: The reward spawns a creeper that gets struck by lightning making it a Charged Creeper.
@@ -887,6 +894,8 @@ Updated to Chance Cubes version 4.0.0
   * v2.0.1: Initial addition of the reward at -25 chance
   * v2.1.1: Lowered the time to beat the maze from 1 minute to 45 seconds
   * v4.0.0: Reward now has a countdown with the time left above the hot bar
+* Reward Properties:
+  * time: The amount of time the player has to find the end of the maze in ticks. default: 900, min: 600, max: 4800
 
 ### chancecubes:DIY_Pie
 * Description: The reward spawns a pumpkin, sugar cane, and a chicken.
@@ -1186,6 +1195,9 @@ Updated to Chance Cubes version 4.0.0
 * Description: The reward spawns a tower of mobs riding each other with each mob in the tower being chosen randomly.
 * History
   * v4.0.0: Initial addition of the reward at 0 chance
+* Reward Properties:
+  * min_height: The minimum number of mobs in the stack. default: 7, min: 0, max: 20
+  * max_height: The maximum number of mobs in the stack. default: 13, min: 1, max: 50
 
 ### chancecubes:Monty_Hall
 * Description: The reward spawns in 3 stone with 3 buttons. When the use presses a button the player with either get a random item, a message saying "You walk away to live another day..." or a Lit TNT where they stand.
