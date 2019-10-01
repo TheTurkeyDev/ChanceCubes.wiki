@@ -326,6 +326,8 @@ Updated to Chance Cubes version 4.0.0
   * v2.0.0: Chance value changed from -35 to -30.
   * v2.3.4: Reward now gives an item if you get it right.
   * v4.0.0: Reward now has a countdown with the time left above the hotbar
+* Reward Properties
+  * ans_duration: The duration that the player has to answer the question in ticks. Default: 100, Min: 20, Max: 2400
 
 ### chancecubes:Cookie_Monster
 * Description: The reward spawns cookies and then shortly after, spawns a baby zombie named the cookie monster.
@@ -1097,6 +1099,8 @@ Updated to Chance Cubes version 4.0.0
   * v3.1.0: Initial addition of the reward at 70 chance
   * v4.0.0: Reward now has a countdown with the time left above the hotbar
   * v4.0.0: Chance value changed from 70 to 85
+* Reward Properties
+  * duration: The curation that the player has this reward go for in ticks. Default: 300, Min: 0, Max: MAX_INT
 
 ### chancecubes:Firework_Show
 * Description: The reward spawns a firework show.
@@ -1174,7 +1178,9 @@ Updated to Chance Cubes version 4.0.0
 ### chancecubes:Matching
 * Description: The reward has the player play a matching memory mini game. The player is given a short period of time to memorize 9 wool blocks then after the time is up, the wool block turn into glass and the player must break the glass in pairs to beat the game.
 * History
-  * v4.0.0: Initial addition of the reward at 0 chance that 
+  * v4.0.0: Initial addition of the reward at 0 chance that
+* Reward Properties
+  * mem_duration: The duration that the player has to memorize the board in ticks. Default: 200, Min: 60, Max: 600
 
 ### chancecubes:Mob_Tower
 * Description: The reward spawns a tower of mobs riding each other with each mob in the tower being chosen randomly.
