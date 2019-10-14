@@ -737,7 +737,9 @@ Updated to Chance Cubes version 4.0.0
   * v2.2.1: Added the Nether Biome
   * v2.3.1: Squids in Ocean Biome renamed to Mango
   * v2.3.3: Added Polar Bears to the Snow Globe Biome
-
+* Reward Properties
+  * biomes_blacklist: JSON Array of Strings - Biomes to disallow from being spawned inside the dome. Possible Values: ("trees_plains", "desert", "end", "ocean", "snow_globe", "nether")
+ 
 ### chancecubes:TNT_Throw
 * Description: The reward throws ALOT of TNT
 * History
