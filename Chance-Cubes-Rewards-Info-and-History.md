@@ -486,7 +486,7 @@ Updated to Chance Cubes version 4.0.0
   * v1.3.6: Removed
   * v4.0.0: reworked and implemented as chancecubes:Ice_Cold
 
-### chancecubes:You_saw_nothing
+### ~~chancecubes:You_saw_nothing~~
 * Description: The reward says "You didn't see anything......".
 * History
   * v1.0.0: Initial addition of the reward at 0 chance that says "You didn't see anything......".
