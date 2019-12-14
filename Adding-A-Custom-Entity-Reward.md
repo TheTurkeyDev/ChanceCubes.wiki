@@ -5,6 +5,7 @@ Before you add an entity reward, you need to have the basic reward setup. If you
 |------------|---------|----------------|-----------------|
 | entity     | NBT     |                | Inset nbt data inside this tag. This NBT data follows all normal minecraft nbt rules  |
 | delay      | Integer | 0              | The delay for the entity to wait after the Chance Cube is broken before being spawned.  |
+| copies     | Integer | 0              | The number of "copies" of this entity to spawn  |
 
 ## Example:
 ```
