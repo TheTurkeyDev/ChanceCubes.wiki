@@ -26,18 +26,18 @@ Before you add a block area reward, you need to have the basic reward setup. If 
 		"Area":
 		[
 			{
-        "xSize": 5,
-        "ySize": 3,
-        "zSize": 5,
-        "block": "minecraft:ice",
-        "xOff": -2,
-        "yOff": 0,
-        "zOff": -2,
-        "falling": false,
-        "delay": 0,
-        "causesUpdate": false,
-        "relativeToPlayer": true
-      }
+                               "xSize": 5,
+                               "ySize": 3,
+                               "zSize": 5,
+                               "block": "minecraft:ice",
+                               "xOff": -2,
+                               "yOff": 0,
+                               "zOff": -2,
+                               "falling": false,
+                               "delay": 0,
+                               "causesUpdate": false,
+                               "relativeToPlayer": true
+                       }
 
 		]
 	}
