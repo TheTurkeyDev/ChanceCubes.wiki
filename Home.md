@@ -26,6 +26,7 @@ Please note, if you are familiar with how the JSON file format works, you are be
 * [Adding A Custom Particle Reward](Adding-A-Custom-Particle-Reward)
 * [Adding A Custom Status Effect Reward](Adding-a-Custom-Status-Effect-Reward)
 * [Adding A Custom UI Title Reward](Adding-a-Custom-UI-Title-Reward)
+* [Adding a Custom Block Area Fill Reward](Adding-a-Custom-Block-Area-Reward)
 
 # Creating Custom Profiles
 **Before reading the tutorials view this example profile and try to make sense of the format this way. I highly recommend it as the file format is fairly easy to read and comprehend and makes understanding the how-to a little easier as you can see how they all fit together. [Go here to see an example Chance Cubes Profile](https://gist.github.com/Turkey2349/21d967efd00dc2395868442119dfabda)**
