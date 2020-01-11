@@ -1,6 +1,6 @@
 Updated to Chance Cubes version 5.0.0
 
-## NOTE: This is for Chance Cubes versions 5 and later! [https://github.com/Turkey2349/ChanceCubes/wiki/Chance-Cubes-Rewards-Info-and-History](For versions 4 and prior go here)
+## NOTE: This is for Chance Cubes versions 5 and later! [For versions 4 and prior go here](Chance-Cubes-Rewards-Info-and-History)
 
 # Default Vanilla Rewards
 ### chancecubes:Redstone_Diamond
