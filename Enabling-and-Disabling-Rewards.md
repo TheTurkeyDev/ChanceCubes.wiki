@@ -31,4 +31,4 @@ Note that if you only want to enable or disable rewards, you only need to includ
 }
 ```
 
-Note that [all reward descriptions and id's can be found in the wiki too](https://github.com/Turkey2349/ChanceCubes/wiki/Chance-Cubes-Rewards-Info-and-History). Also note that the giant chance cubes construction reward and clear inventory rewards are automatically disabled by the built in default profile.
+Note that [all reward descriptions and id's can be found in the wiki too](Chance-Cubes-Rewards-Info-and-History-v5.0). Also note that the giant chance cubes construction reward and clear inventory rewards are automatically disabled by the built in default profile.
