@@ -3,7 +3,7 @@ Updated to Chance Cubes version 5.0.0
 ## NOTE: This is for Chance Cubes versions 5 and later! [For versions 4 and prior go here](Chance-Cubes-Rewards-Info-and-History)
 
 # Default Vanilla Rewards
-### chancecubes:Redstone_Diamond
+### chancecubes:redstone_diamond
 * Description: The reward drops 1 redstone and 1 diamond
 * History
   * v0.1: The first chance cube reward is added under the name "Test reward 1"!
@@ -13,6 +13,7 @@ Updated to Chance Cubes version 5.0.0
   * v1.0.0: Renamed from "chancecubes:RedstoneDiamond" to "chancecubes:Redstone_Diamond"
   * v1.4.1: Chance value changed from 10 to 50.
   * v2.0.0: Chance value changed from 50 to 10.
+  * v5.0.1: Renamed from "chancecubes:Redstone_Diamond" to "chancecubes:redstone_diamond"
 
 ### ~~chancecubes:Creeper~~
 * Description: The reward spawns a creeper
@@ -32,7 +33,7 @@ Updated to Chance Cubes version 5.0.0
   * v0.1: Chance value changed from 100 to 0.
   * v1.0.2: Removed due to it being a test reward and not making much sense.
 
-### chancecubes:EXP
+### chancecubes:exp
 * Description: The reward gives a 100 point exp orb
 * History
   * v0.1: Initial addition of the reward at 0 chance
@@ -40,8 +41,11 @@ Updated to Chance Cubes version 5.0.0
   * v0.1: Chance value changed from 25 to 75.
   * v1.4.1: Chance value changed from 75 to 35.
   * v2.0.0: Chance value changed from 35 to 40.
+  * v5.0.1: Renamed from "chancecubes:EXP" to "chancecubes:exp"
+  * v5.0.1: Chance value changed from 40 to 35.
+  * v5.0.1: Experience amount is 100 with a small chance of 5000 and number of orbs is 1 to 13
 
-### chancecubes:Poison
+### chancecubes:poison
 * Description: The reward gives a poison 2 status effect to all players in a 30 block radius from the cube
 * History
   * v0.1: Initial addition of the reward at 0 chance that spawns a poision 2 splash potion
@@ -49,12 +53,16 @@ Updated to Chance Cubes version 5.0.0
   * v1.4.1: Chance value changed from -30 to -25.
   * v2.0.0: Chance value changed from -25 to -15.
   * v4.0.0: Reward is now a given poison 2 status effect for all players in a 30 block radius from the cube
+  * v5.0.1: Renamed from "chancecubes:Poison" to "chancecubes:poison"
+  * v5.0.1: Radius upped to 32 blocks
+  * v5.0.1: Duration is random from 5 - 40 seconds and level is random from 1 to 3.
 
-### chancecubes:Chat_Message
+### chancecubes:chat_message
 * Description: The reward sends a chat message that says "You have escaped the wrath of the Chance Cubes.........", "For now...."
 * History
   * v0.1: Initial addition of the reward at 0 chance
   * v4.0.0: Renamed from "chancecubes:ChatMessage" to "chancecubes:Chat_Message"
+  * v5.0.1: Renamed from "chancecubes:Chat_Message" to "chancecubes:chat_message"
 
 ### ~~chancecubes:Command~~
 * Description: The reward spawns a custom painting item
@@ -62,7 +70,7 @@ Updated to Chance Cubes version 5.0.0
   * v0.1: Initial addition of the reward at 0 chance that executes "/give %player minecraft:painting 1 0 {display:{Name:\"Wylds Bestest friend\",Lore:[\"You know you love me, \"]}}"
   * v0.1: Disabled as it was only a test.
 
-### chancecubes:Nuke
+### chancecubes:nuke
 * Reference to the Bukkit plugin essentials and the command /Nuke
 * Description: The reward causes TNT to rain down from the sky where the block was located at.
 * History
@@ -70,14 +78,16 @@ Updated to Chance Cubes version 5.0.0
   * v0.1: changed reward name from "Nuke" to "chancecubes:Nuke"
   * v1.4.1: Chance value changed from -90 to -85.
   * v2.0.0: Chance value changed from -85 to -75
+  * v5.0.1: Renamed from "chancecubes:Nuke" to "chancecubes:nuke"
 
-### chancecubes:5_Prongs
+### chancecubes:5_prongs
 * Description: The reward spawns 4 Chance Cubes and 1 Icosahedron atop 5 prongs of quartz blocks.
 * History
   * v0.1: Initial addition of the reward at 30 chance
   * v0.1: changed reward name from "5 Prongs" to "chancecubes:5 Prongs"
   * v1.1.0: changed reward name from "chancecubes:5 Prongs" to "chancecubes:5_Prongs"
   * v1.4.1: Chance value changed from 30 to -10.
+  * v5.0.1: Renamed from "chancecubes:5_Prongs" to "chancecubes:5_prongs"
 
 ### ~~chancecubes:Particles~~
 * Description: The reward spawns in a lot of smoke particles.
@@ -90,14 +100,15 @@ Updated to Chance Cubes version 5.0.0
 * History
   * v0.1: Initial addition of the reward at 15 chance
   * v1.4.1: Decrease from 16 blocks to 4 blocks per.
+  * v5.0.1: Reward now only drops 1 random color, but 16 of it.
 
-### chancecubes:Beacon
+### ~~chancecubes:Beacon~~
 * Description: The reward spawns a falling beacon block.
 * History
   * v0.1: Initial addition of the reward at 100 chance
   * v2.0.0: Chance value changed from 100 to 90.
 
-### chancecubes:Cake
+### chancecubes:cake
 * Reference to the game portal
 * Description: The reward spawns a cake and asks "But it is a lie?" and has a 10% chance to turn into a Creeper when the player eats it.
 * History
@@ -106,75 +117,88 @@ Updated to Chance Cubes version 5.0.0
   * v1.4.1: Chance value changed from 45 to 80.
   * v2.0.0: Chance value changed from 80 to 20.
   * v2.1.3: Reward now places a cake and has a 10% chance to turn into a Creeper when ate.
+  * v5.0.1: Renamed from "chancecubes:Cake" to "chancecubes:cake"
 * Reward Properties
   * lie_chance: The percentage chance that the cake will turn into a creeper when eaten. Default 10% chance, min 0, max 100
 
-### chancecubes:Enchanting
+### chancecubes:enchanting
 * Description: The reward drops a enchantment table.
 * History
   * v0.1: Initial addition of the reward at 80 chance
   * v1.4.1: Chance value changed from 80 to 95.
   * v2.0.0: Chance value changed from 95 to 80.
+  * v5.0.1: Renamed from "chancecubes:Enchanting" to "chancecubes:enchanting"
 
-### chancecubes:BookShelves
+### chancecubes:bookshelves
 * Description: The reward drops 64 book shelves.
 * History
   * v0.1: Initial addition of the reward at 80 chance
   * v1.3.3 Reduced the number of book shelves from 64 to 8
   * v1.4.1: Chance value changed from 80 to 50.
   * v2.0.0: Chance value changed from 50 to 60.
+  * v5.0.1: Renamed from "chancecubes:BookShelves" to "chancecubes:bookshelves"
 
-### chancecubes:OresGolore
+### chancecubes:ores_galore
 * Description: The reward drops 1 of each vanilla processed ore.
 * History
   * v0.1: Initial addition of the reward at 65 chance.
   * v2.0.0: Chance value changed from 65 to 50.
+  * v5.0.1: Renamed from "chancecubes:OresGolore" to "chancecubes:ores_galore"
 
-### chancecubes:Roosevelt's_Stick
+### chancecubes:roosevelts_stick
 * Reference to President Roosevelt's foreign policy: "speak softly, and carry a big stick."
 * Description: The reward drops a stick with sharpness 5 that is named "A Big Stick".
 * History
   * v0.1: Initial addition of the reward at 60 chance
   * v1.4.1: Chance value changed from 60 to 90.
   * v2.0.0: Chance value changed from 90 to 70
+  * v5.0.1: Renamed from "chancecubes:Roosevelt's_Stick" to "chancecubes:roosevelts_stick"
 
-### chancecubes:Half_Fishingrod
+### chancecubes:half_fishing_rod
 * Description: The reward drops 1, half-used, fishing rod.
 * History
   * v0.1: Initial addition of the reward at -10 chance
   * v1.4.1: Chance value changed from -10 to 5.
+  * v5.0.1: Renamed from "chancecubes:Half_Fishingrod" to "chancecubes:half_fishing_rod"
+  * v5.0.1: Now drops with 20 durability
 
-### chancecubes:Notch
+### chancecubes:notch
 * Reference to the creator of Minecraft, Notch.
 * Description: The reward drops 1 golden apple named "Notch"
 * History
   * v0.1: Initial addition of the reward at 100 chance
   * v2.0.0: Chance value changed from 100 to 70.
+  * v5.0.1: Renamed from "chancecubes:Notch" to "chancecubes:notch"
 
-### chancecubes:Nether_Star
+### chancecubes:nether_star
 * Description: The reward drops 1 nether star named "North Star"
 * History
   * v0.1: Initial addition of the reward at 100 chance
+  * v5.0.1: Renamed from "chancecubes:Nether_Star" to "chancecubes:nether_star"
 
-### chancecubes:Have_Another
+### chancecubes:have_another
 * Description: The reward drops another 3 Chance Cubes with the message "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
 * History
   * v0.1: Initial addition of the reward at 0 chance that drops another Chance Cube.
   * v1.1.1: Now gives the player 3 Chance Cubes
   * v1.4.3: Reward message changed to "I hear you like Chance Cubes.", "So I put some Chance Cubes in your Chance Cubes!"
+  * v5.0.1: Renamed from "chancecubes:Have_Another" to "chancecubes:have_another"
+  * v5.0.1: Chance value changed from 0 to -10
 
-### chancecubes:Icsahedron
+### chancecubes:icosahedron
 * Description: The reward drops a Chance Icosahedron.
 * History
   * v0.1: Initial addition of the reward at 21 chance
   * v1.0.2: Chance value changed from 21 to 0
+  * v5.0.1: Renamed from "chancecubes:Icsahedron" to "chancecubes:icosahedron
 
-### chancecubes:Saplings
+### chancecubes:saplings
 * Description: The reward drops 16 of each sapling with the message "Seems you have purchesed the saplings DLC".
 * History
   * v0.1: Initial addition of the reward at 10 chance that drops 16 of each sapling.
   * v1.4.1: Chance value changed from 10 to 35
   * v1.6.1: Added the message "Seems you have purchesed the saplings DLC".
+  * v5.0.1: Renamed from "chancecubes:Saplings" to "chancecubes:saplings
 
 ### chancecubes:Farmer
 * Description: The reward drops an iron hoe, a bucket, and 16 wheat seeds with the message "Time to Farm".
