@@ -15,6 +15,7 @@ From there we need to add `rewards_to_disable` and `rewards_to_enable` to disabl
         "rewards_to_disable": [
 
         ],
+}
 ```
 
 Note that if you only want to enable or disable rewards, you only need to include the relevant section. Now simply add the rewards you wish to enable or disable! For example if we want to disable the Wait for it reward and the reward that spawns TNT inside of diamond blocks, we would get this:
@@ -27,6 +28,7 @@ Note that if you only want to enable or disable rewards, you only need to includ
             "chancecubes:tnt_diamond",
             "chancecubes:wait_for_it"
         ],
+}
 ```
 
 Note that [all reward descriptions and id's can be found in the wiki too](https://github.com/Turkey2349/ChanceCubes/wiki/Chance-Cubes-Rewards-Info-and-History). Also note that the giant chance cubes construction reward and clear inventory rewards are automatically disabled by the built in default profile.
