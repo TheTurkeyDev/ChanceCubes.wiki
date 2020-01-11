@@ -1,7 +1,7 @@
 Welcome to the ChanceCubes wiki!
 
 # Rewards and History:
-* [Reward List with descriptions and updates and more!](Chance-Cubes-Rewards-Info-and-History)
+* [Reward List with descriptions and updates and more!](Chance-Cubes-Rewards-Info-and-History-v5.0)
 * [Version Release History](Mod-Version-History-and-Info)
 
 # Creating Custom Rewards
