@@ -200,34 +200,38 @@ Updated to Chance Cubes version 5.0.0
   * v1.6.1: Added the message "Seems you have purchesed the saplings DLC".
   * v5.0.1: Renamed from "chancecubes:Saplings" to "chancecubes:saplings
 
-### chancecubes:Farmer
+### chancecubes:farmer
 * Description: The reward drops an iron hoe, a bucket, and 16 wheat seeds with the message "Time to Farm".
 * History
-  * v0.1: Initial addition of the reward at 35 chance 
+  * v0.1: Initial addition of the reward at 35 chance
+  * v5.0.1: Renamed from "chancecubes:Farmer" to "chancecubes:farmer"
 
-### chancecubes:Rancher
+### chancecubes:rancher
 * Description: The reward drops 32 fences, a cow, chicken, and pig spawn egg.
 * History
   * v0.1: Initial addition of the reward at 55 chance
   * v1.4.1: Chance value changed from 55 to 60
+  * v5.0.1: Renamed from "chancecubes:Rancher" to "chancecubes:rancher"
 
-### chancecubes:Fighter
+### chancecubes:fighter
 * Description: The reward drops an iron sword, plus iron armor with the message "SPARTAAA!!!".
 * History
   * v0.1: Initial addition of the reward at 21 chance.
   * v1.0.2: Chance value changed from 21 to 20
   * v1.4.1: Chance value changed from 20 to 30
   * v2.0.0: Chance value changed from 30 to 25
+  * v5.0.1: Renamed from "chancecubes:Fighter" to "chancecubes:fighter"
 
-### chancecubes:Explorer
+### chancecubes:explorer
 * Description: The reward drops a compass, clock, 64 torches and an iron pickaxe with the message "Lets go on a journey!".
 * History
   * v0.1: Initial addition of the reward at 21 chance.
   * v1.0.2: Chance value changed from 21 to 25
   * v1.4.1: Chance value changed from 25 to 45
   * v2.0.0: Chance value changed from 45 to 30
+  * v5.0.1: Renamed from "chancecubes:Explorer" to "chancecubes:explorer"
 
-### chancecubes:Mitas
+### chancecubes:mitas
 * Reference to King Mitas
 * Description: The reward drops an assortment of golden items.
 * History
@@ -235,8 +239,9 @@ Updated to Chance Cubes version 5.0.0
   * v1.0.2: Chance value changed from 21 to 60
   * v1.4.1: Chance value changed from 60 to 75
   * v2.0.0: Chance value changed from 75 to 50
+  * v5.0.1: Renamed from "chancecubes:Mitas" to "chancecubes:mitas"
 
-### chancecubes:Horde
+### chancecubes:horde
 * Reference to any zombie game like l4d2
 * Description: The reward spawns a horde of zombies with the message "Release the horde!".
 * History
@@ -244,6 +249,7 @@ Updated to Chance Cubes version 5.0.0
   * v1.4.1: Chance value changed from -40 to -65
   * v1.6.2: Chance value changed from -65 to -35
   * v2.0.0: Chance value changed from -35 to -25
+  * v5.0.1: Renamed from "chancecubes:Horde" to "chancecubes:horde"
 
 ### ~~chancecubes:Insta-Damage~~
 * Description: The reward spawns a few insta-damage potions.
@@ -253,15 +259,16 @@ Updated to Chance Cubes version 5.0.0
   * v2.0.0: Chance value changed from -25 to -15
   * v2.1.2: Reward removed due to being too deadly and just not fitting the mod
 
-### chancecubes:Rain
+### chancecubes:rain
 * Description: The reward makes it rain in the world and sets it to night.
 * History
   * v0.1: Initial addition of the reward at -15 chance that makes it rain in the world.
   * v1.4.1: Chance value changed from -5 to 0
   * v2.0.0: Chance value changed from 0 to -5
   * v2.0.0: Reward also changes the time to night
+  * v5.0.1: Renamed from "chancecubes:Rain" to "chancecubes:rain"
 
-### chancecubes:Divine_Sword
+### chancecubes:divine_sword
 * Description: The reward drops a diamond sword with 2 durability, sharpness 10, unbreaking 10 and the name "The Divine Sword".
 * History
   * v0.1: Initial addition of the reward at 90 chance that drops a diamond sword with 2 durability and sharpness 10, unbreaking 10
@@ -269,8 +276,10 @@ Updated to Chance Cubes version 5.0.0
   * v1.4.1: Chance value changed from 90 to 100
   * v2.0.0: Chance value changed from 100 to 85
   * v4.0.0: Renamed from "chancecubes:Divine" to "chancecubes:Divine_Sword"
+  * v5.0.1: Chance value changed from 85 to 95
+  * v5.0.1: Renamed from "chancecubes:Divine_Sword" to "chancecubes:divine_sword"
 
-### chancecubes:Anvil_Rain
+### chancecubes:anvil_rain
 * Description: The reward Spawns an 11x11 box of cobble stone around the player and drops anvils from the sky.
 * History
   * v0.1: Initial addition of the reward at -90 chance that drops anvils from the sky
@@ -278,10 +287,11 @@ Updated to Chance Cubes version 5.0.0
   * v2.1.0: Spawns an 11x11 box around the player
   * v4.0.0: After anvils fall, the reward clears its self and resets blocks that it replaced to their original states
   * v4.0.0: Renamed from "chancecubes:AnvilRain" to "chancecubes:Anvil_Rain"
+  * v5.0.1: Renamed from "chancecubes:Anvil_Rain" to "chancecubes:anvil_rain"
 * Reward Properties
   * num_anvils: Number of anvils that try to get spawned. Min:0, Max:100. Do note, that 2 anvils are spawned regardless of this number, one over the player and one over the block, and do not count towards the total number of anvils. Also note that you are not guaranteed the number you put in due to the reward simply trying x number of random locations and ignoring duplicate locations.
 
-### chancecubes:Bedrock
+### chancecubes:bedrock
 * Description: The reward replaces the Chance Cube with a piece of Bedrock
 * History
   * v0.1: Initial addition of the reward at -80 chance that replaces the block above the Chance Cube with a piece of Bedrock
@@ -289,8 +299,9 @@ Updated to Chance Cubes version 5.0.0
   * v1.4.1: Chance value changed from -80 to -50.
   * v2.0.0: Chance value changed from - 50 to -20.
   * v4.0.0: Renamed from "chancecubes:BedRock" to "chancecubes:Bedrock"
+  * v5.0.1: Renamed from "chancecubes:Bedrock" to "chancecubes:bedrock"
 
-### chancecubes:Herobrine
+### chancecubes:herobrine
 * Description: The reward sends a chat message saying Herobine has joined the game followed by a message from Herobrine. Herobrine then has a 10% chance to spawn into the world, or else he then leaves the game.
 * History
   * v0.1: Initial addition of the reward at -60 chance that has a 2% chance for him to actually spawn in the world.
@@ -301,10 +312,11 @@ Updated to Chance Cubes version 5.0.0
   * v2.0.0: Chance value changed from -85 to -60.
   * v2.3.4: Herobrine can now change his mind and return.
   * v4.0.0: Chance value changed from -60 to -65.
+  * v5.0.1: Renamed from "chancecubes:Herobrine" to "chancecubes:herobrine"
 * Reward Properties
   * is_real: Percentage chance that Herobrine is real and spawns. Default: 20, Min: 0, Max: 100
 
-### chancecubes:Tnt_Structure
+### chancecubes:tnt_structure
 * Description: The reward spawns falling TNT blocks with Redstone blocks falling on top of them shortly after.
 * History
   * v0.1: Initial addition of the reward at -40 chance that has a TNT blocks fall with Redstone blocks on top.
@@ -312,13 +324,15 @@ Updated to Chance Cubes version 5.0.0
   * v1.4.3: Delay between the tnt and redstone decreased from 3 to 1.5 seconds
   * v2.0.0: Chance value changed from -40 to -30
   * v2.3.4: TNT now auto ignites when the redstone falls on it
+  * v5.0.1: Renamed from "chancecubes:Tnt_Structure" to "chancecubes:tnt_structure"
 
-### chancecubes:Surrounded
+### chancecubes:surrounded
 * Description: The reward surrounds the player with Enderman.
 * History
   * v0.1: Initial addition of the reward at -15 chance that surrounds the player with Enderman that disappear shortly after spawning.
   * v1.4.1: Chance value changed from -15 to -45
   * v2.0.0: Enderman no longer despawn/ get removed
+  * v5.0.1: Renamed from "chancecubes:Surrounded" to "chancecubes:surrounded"
 
 ### ~~chancecubes:House~~
 * Description: The reward spawns a house from a schematic file.
@@ -326,12 +340,13 @@ Updated to Chance Cubes version 5.0.0
   * v0.1: Initial addition of the reward at 75 chance that spawns a house from a schematic file
   * v0.1: Disabled the reward due to hard coded schematic rewards not working
 
-### chancecubes:Random_Teleport
+### chancecubes:random_teleport
 * Description: The reward teleports the player to a random location within 20 - 50 blocks.
 * History
   * v0.1: Initial addition of the reward at -35 chance
   * v1.4.1: Chance value changed from -35 to -30
   * v2.0.0: Chance value changed from -30 to -15
+  * v5.0.1: Renamed from "chancecubes:Random_Teleport" to "chancecubes:random_teleport"
 
 ### chancecubes:Troll_Hole
 * Reference to the Lucky Blocks reward that opens a hole below the player.
@@ -341,8 +356,9 @@ Updated to Chance Cubes version 5.0.0
   * v1.4.1: Chance value changed from -20 to -30
   * v2.0.0: Chance value changed from -30 to -20
   * v4.0.0: Renamed from "chancecubes:TrollHole" to "chancecubes:Troll_Hole"
+  * v5.0.1: Renamed from "chancecubes:Random_Teleport" to "chancecubes:troll_hole"
 
-### chancecubes:Math
+### chancecubes:math
 * Description: The reward forces the player to answer a math question and the player gets 7 seconds to respond or they are killed.
 * History
   * v0.1: Initial addition of the reward at -5 chance that forces the player to answer a math question.... or die.
@@ -352,6 +368,7 @@ Updated to Chance Cubes version 5.0.0
   * v2.0.0: Chance value changed from -35 to -30.
   * v2.3.4: Reward now gives an item if you get it right.
   * v4.0.0: Reward now has a countdown with the time left above the hotbar
+  * v5.0.1: Renamed from "chancecubes:Math" to "chancecubes:math"
 * Reward Properties
   * ans_duration: The duration that the player has to answer the question in ticks. Default: 100, Min: 20, Max: 2400
 
