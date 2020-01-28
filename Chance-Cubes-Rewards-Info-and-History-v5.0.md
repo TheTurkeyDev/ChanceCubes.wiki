@@ -2,6 +2,8 @@ Updated to Chance Cubes version 5.0.0
 
 ## NOTE: This is for Chance Cubes versions 5 and later! [For versions 4 and prior go here](Chance-Cubes-Rewards-Info-and-History)
 
+Also note I am still working on updating this as it is very time consuming!
+
 # Default Vanilla Rewards
 ### chancecubes:redstone_diamond
 * Description: The reward drops 1 redstone and 1 diamond
