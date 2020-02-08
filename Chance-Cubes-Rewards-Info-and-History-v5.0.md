@@ -994,7 +994,7 @@ Also note I am still working on updating this as it is very time consuming!
 * History
   * v2.2.1: Initial addition of the reward at -5 chance
 
-### chancecubes:question:
+### chancecubes:question
 * Description: The reward asks the player a question and kills them if they get it wrong.
 * History
   * v2.2.1: Initial addition of the reward at -30 chance
@@ -1231,7 +1231,8 @@ Also note I am still working on updating this as it is very time consuming!
 * Description: The reward spawns an 11x5x11 grid of carpet around the player.
 * History
   * v4.0.0: Initial addition of the reward at 7 chance that 
-### chancecubes:Matching
+
+### chancecubes:matching
 * Description: The reward has the player play a matching memory mini game. The player is given a short period of time to memorize 9 wool blocks then after the time is up, the wool block turn into glass and the player must break the glass in pairs to beat the game.
 * History
   * v4.0.0: Initial addition of the reward at 0 chance that
@@ -1261,7 +1262,7 @@ Also note I am still working on updating this as it is very time consuming!
 * History
   * v4.0.0: Initial addition of the reward at -10 chance that 
 
-~~~ ### chancecubes:mob_abilities_effects ~~~
+### ~~ chancecubes:mob_abilities_effects ~~
 * Description: The reward spawns a random mob with a random special effect.
 * History
   * v4.0.0: Initial addition of the reward at -15 chance
