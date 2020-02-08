@@ -1262,7 +1262,7 @@ Also note I am still working on updating this as it is very time consuming!
 * History
   * v4.0.0: Initial addition of the reward at -10 chance that 
 
-### ~~ chancecubes:mob_abilities_effects ~~
+### ~~chancecubes:mob_abilities_effects~~
 * Description: The reward spawns a random mob with a random special effect.
 * History
   * v4.0.0: Initial addition of the reward at -15 chance
