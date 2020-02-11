@@ -15,7 +15,10 @@ Before you add an entity reward, you need to have the basic reward setup. If you
 		"chance": 0,
 		"Entity":
 		[
-			{"id":"zombie", "CustomName":"Chance Cube Zombie","CustomNameVisible":1}
+			{
+                                "entity":{"id":"zombie", "CustomName":"Chance Cube Zombie","CustomNameVisible":1}, 
+                                "delay":5
+                        }
 		]
 	}
 }
