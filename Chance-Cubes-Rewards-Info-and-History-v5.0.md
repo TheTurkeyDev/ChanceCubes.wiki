@@ -1038,6 +1038,11 @@ Also note I am still working on updating this as it is very time consuming!
   * v2.3.3: Initial addition of the reward at 0 chance
   * v2.3.5: Added more facts.
 
+### chancecubes:cuteness
+* Description: The reward spawns in 20 bunnies (rabbits) with the name fluffy. Also inlcudes a chat message that says "cuteness overload!".
+* History
+  * v2.3.3: Initial addition of the reward at 10 chance
+
 ### chancecubes:silvermite_stacks
 * Description: The reward spawns a stacks of silverfish and endermites.
 * History
