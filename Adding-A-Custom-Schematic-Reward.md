@@ -21,7 +21,7 @@ Before you add a block reward, you need to have the basic reward setup. If you h
 		"chance": 0,
 		"Schematic":
 		[
-			{"fileName":"house.ccs", "XOffSet":0, "YOffSet":0, "ZOffSet":0, "falling":true, "delay":3, "RelativeToPlayer":true, "IncludeAirBlocks": false, "spacingDelay":0.1}
+			{"fileName":"house.ccs", "xOffSet":0, "yOffSet":0, "zOffSet":0, "falling":true, "delay":3, "relativeToPlayer":true, "includeAirBlocks": false, "spacingDelay":0.1}
 		]
 	}
 }
