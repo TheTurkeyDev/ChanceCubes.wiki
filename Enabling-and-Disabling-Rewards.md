@@ -15,6 +15,7 @@ From there we need to add `rewards_to_disable` and `rewards_to_enable` to disabl
         "rewards_to_disable": [
 
         ]
+    }
 }
 ```
 
@@ -28,6 +29,7 @@ Note that if you only want to enable or disable rewards, you only need to includ
             "chancecubes:tnt_diamond",
             "chancecubes:wait_for_it"
         ]
+   }
 }
 ```
 
