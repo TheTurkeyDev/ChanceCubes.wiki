@@ -1093,7 +1093,7 @@ Also note I am still working on updating this as it is very time consuming!
 * History
   * v2.3.4: Initial addition of the reward for the Giant Chance Cube
 
-### chancecubes:invizible_silverfish
+### chancecubes:heads_or_tails
 * Description: The reward flips a coin and depending on the users guess, will give an item or spawn TNT.
 * History
   * v3.0.1: Initial addition of the reward at 0 chance
