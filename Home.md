@@ -7,7 +7,7 @@ Welcome to the ChanceCubes wiki!
 # Creating Custom Rewards
 Please note, if you are familiar with how the JSON file format works, you are better off referencing the sample custom reward file and looking at each rewards required and optional tags then you are actually reading everything i have written. If you are not familiar with the JSON file format, however, feel free to read what i have written as i have done my best job trying to explain how you can create your own custom reward
 
-**Before reading the tutorials view this example config and try to make sense of the format this way. I highly recommend it as the file format is fairly easy to read and comprehend and is much easier to read that the tutorials as they can get fairly confusing. [Go here to see an example chance cubes custom reward config](https://gist.github.com/Turkey2349/c38a77df810eef9963504e736099863f)**
+**Before reading the tutorials view this example config and try to make sense of the format this way. I highly recommend it as the file format is fairly easy to read and comprehend and is much easier to read that the tutorials as they can get fairly confusing. [Go here to see an example chance cubes custom reward config](https://gist.github.com/theturkeydev/c38a77df810eef9963504e736099863f)**
 
 
 * [Custom Reward Setup](Creating-a-Custom-Reward)
